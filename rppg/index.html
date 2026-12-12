@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#090f18">
+<title>CaroBrain · 摄像头脉搏</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script src="./vendor/qrcode.js"></script>
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="../">CaroBrain<span data-t="sub">摄像头脉搏</span></a>
+  <div class="util">
+    <label class="pick"><span data-t="method">算法</span>
+      <select id="method"><option value="pos">POS</option></select>
+    </label>
+    <button id="lang" type="button">EN</button>
+  </div>
+</header>
+<main>
+  <section class="stage">
+    <video id="cam" playsinline muted></video>
+    <canvas id="overlay"></canvas>
+    <button id="start" type="button" data-t="start">点击开启摄像头</button>
+    <p id="status" role="status"></p>
+  </section>
+  <section class="readout">
+    <div class="big">
+      <div class="label" data-t="hr">心率</div>
+      <div class="value"><b id="bpm">—</b><span>bpm</span></div>
+      <div id="conf" class="conf" data-level="none"><i></i><span id="confText">—</span></div>
+    </div>
+    <div class="small">
+      <div><div class="label" data-t="hrv">心率变异 RMSSD</div><b id="hrv">—</b><span>ms</span></div>
+      <div><div class="label" data-t="fps">采样帧率</div><b id="fps">—</b><span>fps</span></div>
+      <div><div class="label" data-t="window">分析窗</div><b id="win">0</b><span>/ 10 s</span></div>
+    </div>
+    <div class="plot"><div class="label" data-t="wave">脉搏波形 · 7 s</div><canvas id="wave"></canvas></div>
+    <div class="plot"><div class="label" data-t="trend">心率趋势 · 60 s</div><canvas id="trend"></canvas></div>
+    <div class="scan" id="scan" hidden><canvas id="qr" width="132" height="132"></canvas><div><div class="label" data-t="scan">手机扫码打开</div><p data-t="scanNote">用手机相机扫码，在手机浏览器里打开本页。运算在手机上完成，视频不上传。</p><p id="scanWarn" class="warn" hidden data-t="scanLocal">当前是本机地址，手机无法访问。部署到 https 网址后再扫码。</p></div></div>
+  </section>
+</main>
+<footer data-t="note">仅用于研究演示，不是医疗器械，读数不能用于诊断。视频只在本机浏览器内处理，不上传。</footer>
+</body>
+</html>

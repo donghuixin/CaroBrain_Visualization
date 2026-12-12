@@ -1,0 +1,1 @@
+{"models":[{"id":"facephys","label":"FacePhys","onnx":"facephys_rlap.onnx","meta":"facephys_rlap.json","state":"facephys_rlap.state.bin"}]}

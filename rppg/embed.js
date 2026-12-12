@@ -4,7 +4,7 @@ import { createPulseEngine } from './engine.js';
 import { FS } from './dsp.js';
 
 const STATUS = { loading: '正在加载人脸检测…', collecting: '保持面部在画面内，正在积累数据…', measuring: '测量中，请保持静止',
-  lost: '未检测到人脸，请正对摄像头', nodetector: '人脸检测不可用：请把脸放在框内', denied: '无法打开摄像头，请允许摄像头权限' };
+  lost: '未检测到人脸，请正对摄像头', slow: '画面帧率太低，无法测量：请切到“颈动脉 CFD”视图或换一台设备', nodetector: '人脸检测不可用：请把脸放在框内', denied: '无法打开摄像头，请允许摄像头权限' };
 const LEVEL = { high: '置信度高', mid: '置信度中', low: '置信度低', none: '—' };
 const HOLD_MS = 6000;      // keep the last good heart rate this long after the signal drops
 
@@ -20,12 +20,13 @@ if (host) {
       <canvas id="pxWave" aria-label="摄像头脉搏波形"></canvas>
       <label>算法<select id="pxMethod"><option value="pos">POS</option></select></label>
       <p id="pxStatus"></p>
+      <p id="pxDiag"></p>
       <p class="pxNote">实测心率只改变心动周期的时长。压力和流量曲线仍是通用模型按时间缩放的结果，没有按该心率重新求解。视频只在本机处理，不上传。</p>
     </div>`;
   host.prepend(section);
   const $ = id => document.getElementById(id);
-  const el = { on: $('pxOn'), body: $('pxBody'), video: $('pxVideo'), box: $('pxBox'), bpm: $('pxBpm'), level: $('pxLevel'), wave: $('pxWave'), method: $('pxMethod'), status: $('pxStatus') };
-  let lastGood = 0;
+  const el = { on: $('pxOn'), body: $('pxBody'), video: $('pxVideo'), box: $('pxBox'), bpm: $('pxBpm'), level: $('pxLevel'), wave: $('pxWave'), method: $('pxMethod'), status: $('pxStatus'), diag: $('pxDiag') };
+  let lastGood = 0, slow = 0, fellBack = false;
 
   function drive(bpm) {
     if (bpm) { globalThis.caroPulse = { bpm: Math.round(bpm), period: 60 / bpm }; lastGood = performance.now(); }
@@ -46,9 +47,15 @@ if (host) {
     video: el.video,
     onUpdate(u) {
       el.status.textContent = STATUS[u.status] ?? '';
+      el.diag.textContent = `采样 ${u.fps ? u.fps.toFixed(0) : '—'} 帧/秒 · 已积累 ${u.span.toFixed(0)}/5 秒` + (u.resets ? ` · 中断 ${u.resets} 次` : '');
       el.level.dataset.level = u.level; el.level.textContent = LEVEL[u.level];
       if (u.bpm) { el.bpm.textContent = Math.round(u.bpm); el.bpm.classList.remove('stale'); } else el.bpm.classList.add('stale');
       drawWave(u.wave); drive(u.bpm);
+      // The neural model expects about 30 frames a second. When rendering leaves the camera fewer than 20,
+      // fall back to POS, which tolerates sparse sampling better.
+      slow = el.method.value !== 'pos' && u.fps !== null && u.fps >= 10 && u.fps < 20 ? slow + 1 : 0;
+      if (slow >= 6) { slow = 0; el.method.value = 'pos'; el.method.onchange(); fellBack = true; }
+      if (fellBack && el.method.value === 'pos') el.status.textContent += ' · 帧率不足，已改用 POS';
     },
     onFrame({ width, height, region, tracked }) {
       if (!width) return;
@@ -58,29 +65,37 @@ if (host) {
       c.lineWidth = Math.max(4, width / 120); c.strokeStyle = tracked ? '#4fd08a' : '#f2c14e'; c.strokeRect(region.x, region.y, region.w, region.h);
     },
   });
-  // A button in the action bar, always visible: on phones the cycle panel starts collapsed and hides the switch.
-  const actions = document.getElementById('actions'), panel = document.getElementById('analysis');
+  // The entry point: a green button centred above the playback bar, visible on every screen size
+  // (on phones the cycle panel starts collapsed and hides the switch).
+  const panel = document.getElementById('analysis');
   const quick = document.createElement('button');
-  quick.id = 'pxQuick'; quick.title = '摄像头心率'; quick.setAttribute('aria-label', '用摄像头测量心率');
-  quick.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 20S4 14.5 4 9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 8 2.2C20 14.5 12 20 12 20Z"/><path d="M7 12h3l1.5-3 2 5 1.5-2h2"/></svg><span>心率</span>';
-  // Wide screens: in the action bar. Phones: in the header, where there is room.
-  const narrow = matchMedia('(max-width:800px)');
-  const place = () => { if (narrow.matches) document.querySelector('header .util')?.prepend(quick); else actions?.prepend(quick); };
-  place(); narrow.addEventListener('change', place);
+  quick.id = 'pxQuick'; quick.type = 'button';
+  quick.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 20S4 14.5 4 9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 8 2.2C20 14.5 12 20 12 20Z"/><path d="M7 12h3l1.5-3 2 5 1.5-2h2"/></svg><span id="pxQuickText">摄像头自测同步</span>';
+  document.body.append(quick);
+  const quickText = quick.querySelector('span');
+  const label = () => { quickText.textContent = !el.on.checked ? '摄像头自测同步' : globalThis.caroPulse ? `同步中 ${globalThis.caroPulse.bpm} bpm · 停止` : '测量中 · 停止'; };
+  addEventListener('caropulse', label);
   quick.onclick = () => {
     const turnOn = !el.on.checked;
     if (turnOn && panel?.classList.contains('minimized')) panel.querySelector('.head')?.click();   // expand the cycle panel
     el.on.checked = turnOn; el.on.onchange();
     if (turnOn) section.scrollIntoView({ block: 'start' });
   };
-  engine.methods().then(list => { for (const m of list) { const o = document.createElement('option'); o.value = m.id; o.textContent = m.label; el.method.append(o); } });
-  el.method.onchange = () => engine.setMethod(el.method.value).catch(error => { console.warn(error); el.method.value = 'pos'; });
+  // FacePhys is the default when it is shipped; its files are fetched only when the camera is first switched on.
+  const DEFAULT_METHOD = 'facephys';
+  let methodApplied = false;
+  const listed = engine.methods().then(list => {
+    for (const m of list) { const o = document.createElement('option'); o.value = m.id; o.textContent = m.label; el.method.append(o); }
+    if (list.some(m => m.id === DEFAULT_METHOD)) el.method.value = DEFAULT_METHOD;
+  });
+  el.method.addEventListener('input', () => { fellBack = false; });   // a manual choice clears the fallback note
+  el.method.onchange = () => { methodApplied = true; return engine.setMethod(el.method.value).catch(error => { console.warn(error); el.method.value = 'pos'; return engine.setMethod('pos'); }); };
   el.on.onchange = async () => {
-    quick.classList.toggle('active', el.on.checked);
+    quick.classList.toggle('active', el.on.checked); label();
     if (el.on.checked) {
       el.body.hidden = false; el.status.textContent = STATUS.loading;
-      try { await engine.start(); }
-      catch (error) { console.warn(error); el.status.textContent = STATUS.denied; el.on.checked = false; quick.classList.remove('active'); }
+      try { await engine.start(); await listed; if (!methodApplied) el.method.onchange(); }
+      catch (error) { console.warn(error); el.status.textContent = STATUS.denied; el.on.checked = false; quick.classList.remove('active'); label(); }
     } else {
       engine.stop(); el.body.hidden = true; el.bpm.textContent = '—'; lastGood = 0; delete globalThis.caroPulse; dispatchEvent(new Event('caropulse'));
     }

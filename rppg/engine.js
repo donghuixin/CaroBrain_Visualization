@@ -2,7 +2,7 @@
 // Opens the front camera, tracks the face, and reports heart rate about twice a second.
 import { resample, pos, bandpass, heartRate, beats, rmssd, confidence, FS } from './dsp.js';
 
-const WINDOW_S = 10, KEEP_S = 20, GAP_S = 0.5;
+const WINDOW_S = 10, KEEP_S = 20, GAP_S = 1.5, DETECT_S = 0.3, MIN_FPS = 10;
 const query = new URLSearchParams(location.search);
 
 // onUpdate({status, bpm, level, quality, hrv, fps, span, wave}) ; onFrame({width, height, region, tracked})
@@ -10,7 +10,7 @@ export function createPulseEngine({ video, onUpdate = () => {}, onFrame = () => 
   const samples = { t: [], rgb: [] };
   const probe = document.createElement('canvas'); probe.width = probe.height = 32;
   const pctx = probe.getContext('2d', { willReadFrequently: true });
-  let detector = null, detectorFailed = query.get('roi') === 'center', face = null, faceSeen = 0, frames = 0, lastEstimate = 0;
+  let detector = null, detectorFailed = query.get('roi') === 'center', face = null, faceSeen = 0, frames = 0, lastEstimate = 0, lastDetect = -1, resets = 0;
   let shown = [], method = null, running = false, stream = null, manifest = null, token = 0;
 
   async function loadDetector() {
@@ -45,20 +45,23 @@ export function createPulseEngine({ video, onUpdate = () => {}, onFrame = () => 
 
   function frame(now, meta) {
     if (!running) return;
-    const time = meta?.mediaTime ?? now / 1000, w = video.videoWidth, h = video.videoHeight;
+    // Wall-clock time of the callback. The video's own mediaTime is not used: some browsers report a
+    // constant value for live camera streams, which would stop sampling after the first frame.
+    const time = (now ?? performance.now()) / 1000, w = video.videoWidth, h = video.videoHeight;
     frames++;
-    if (detector && frames % 3 === 1) {
+    if (detector && time - lastDetect >= DETECT_S) {
+      lastDetect = time;
       try {
         const found = detector.detectForVideo(video, performance.now()).detections[0]?.boundingBox;
         if (found) { face = { x: found.originX, y: found.originY, w: found.width, h: found.height }; faceSeen = time; }
-        else if (time - faceSeen > 1) face = null;
+        else if (time - faceSeen > 1.5) face = null;
       } catch (error) { console.warn(error); detector = null; detectorFailed = true; }
     }
     const region = w ? skinRegion(w, h) : null, colour = region ? meanColour(region) : null;
     if (colour) {
       const last = samples.t[samples.t.length - 1];
-      if (last !== undefined && (time - last > GAP_S || time < last)) reset();     // never interpolate across a gap
-      if (samples.t[samples.t.length - 1] !== time) { samples.t.push(time); samples.rgb.push(colour); method?.push?.(video, face ?? region, time); }
+      if (last !== undefined && (time - last > GAP_S || time < last)) { reset(); resets++; }     // never interpolate across a long gap
+      if (!(time <= samples.t[samples.t.length - 1])) { samples.t.push(time); samples.rgb.push(colour); method?.push?.(video, face ?? region, time); }
       while (samples.t.length && time - samples.t[0] > KEEP_S) { samples.t.shift(); samples.rgb.shift(); }
     }
     onFrame({ width: w, height: h, region, tracked: !!face });
@@ -71,9 +74,11 @@ export function createPulseEngine({ video, onUpdate = () => {}, onFrame = () => 
   }
   function estimate(tracking) {
     const n = samples.t.length, span = n > 1 ? samples.t[n - 1] - samples.t[0] : 0;
-    const base = { bpm: null, level: 'none', quality: 0, hrv: null, wave: null, fps: span > 1 ? n / span : null, span: Math.min(WINDOW_S, span) };
+    const base = { bpm: null, level: 'none', quality: 0, hrv: null, wave: null, fps: span > 1 ? n / span : null, span: Math.min(WINDOW_S, span), resets };
     if (!tracking) return onUpdate({ ...base, status: detectorFailed ? 'nodetector' : detector ? 'lost' : 'loading' });
     if (span < 5) return onUpdate({ ...base, status: detectorFailed ? 'nodetector' : 'collecting' });
+    // Below about 10 samples a second the pulse band is not sampled densely enough: report that instead of a number.
+    if (base.fps < MIN_FPS) return onUpdate({ ...base, status: 'slow' });
     const neural = method?.wave?.();
     if (method && !neural) return onUpdate({ ...base, status: 'collecting' });
     const u = resample(samples.t, samples.rgb), bvp = neural ?? bandpass(pos(u.r, u.g, u.b));

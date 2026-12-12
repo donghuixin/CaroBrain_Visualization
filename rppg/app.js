@@ -35,7 +35,7 @@ el.lang.onclick = () => { language = language === 'zh' ? 'en' : 'zh'; applyLangu
 applyLanguage();
 
 // ---------- state
-const WINDOW_S = 10, KEEP_S = 20, GAP_S = 0.5;
+const WINDOW_S = 10, KEEP_S = 20, GAP_S = 1.5;
 const samples = { t: [], rgb: [] };      // mean skin colour per accepted frame
 const trend = [];                         // {t, bpm, level}
 let detector = null, detectorFailed = false, face = null, faceSeen = 0, frameCount = 0, lastEstimate = 0, shown = [];
@@ -76,7 +76,7 @@ function meanColour(region) {
 function reset() { samples.t.length = samples.rgb.length = 0; shown = []; method?.reset?.(); }
 
 function onFrame(now, meta) {
-  const time = meta?.mediaTime ?? now / 1000, w = el.cam.videoWidth, h = el.cam.videoHeight;
+  const time = (now ?? performance.now()) / 1000, w = el.cam.videoWidth, h = el.cam.videoHeight;
   frameCount++;
   if (detector && frameCount % 3 === 1) {
     try {
@@ -89,7 +89,7 @@ function onFrame(now, meta) {
   if (colour) {
     const last = samples.t[samples.t.length - 1];
     if (last !== undefined && (time - last > GAP_S || time < last)) reset();   // never interpolate across a gap
-    if (samples.t[samples.t.length - 1] !== time) { samples.t.push(time); samples.rgb.push(colour); method?.push?.(el.cam, face ?? region, time); }
+    if (!(time <= samples.t[samples.t.length - 1])) { samples.t.push(time); samples.rgb.push(colour); method?.push?.(el.cam, face ?? region, time); }
     while (samples.t.length && time - samples.t[0] > KEEP_S) { samples.t.shift(); samples.rgb.shift(); }
   }
   drawOverlay(w, h, region);
@@ -175,7 +175,7 @@ async function loadMethods() {
     for (const entry of manifest.models ?? []) {
       const option = document.createElement('option'); option.value = entry.id; option.textContent = entry.label; el.method.append(option);
     }
-    const wanted = new URLSearchParams(location.search).get('method');
+    const wanted = new URLSearchParams(location.search).get('method') ?? 'facephys';   // FacePhys by default
     el.method.onchange = async () => {
       const entry = (manifest.models ?? []).find(m => m.id === el.method.value);
       method = null; reset();

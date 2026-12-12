@@ -21,6 +21,12 @@ The interface identifies the curves as example model outputs, not measurements.
 
 ## Hosting
 
-Static, locally bundled runtime assets. GitHub Pages: deploy from `main`, `/ (root)`.
-Custom domain: `brain.jingqilin.site`; DNS CNAME `brain` to `ljqljqljq8.github.io`.
-Enable HTTPS once GitHub has issued the certificate.
+This GitHub repository is private. The current account does not support GitHub
+Pages for private repositories. Website hosting is prepared separately through
+Sites, with the intended custom domain `brain.jingqilin.site`.
+
+The hosting package uses standard glTF buffers smaller than 25 MiB, with all
+405 original buffer views verified byte-identical. No geometry, materials or
+morph targets are changed. The original GLB remains in this private repository.
+DNS must use the target returned by the hosting provider, not the GitHub Pages
+target used by the owner's personal homepage. Public access is pending approval.

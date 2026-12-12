@@ -29,4 +29,8 @@ The hosting package uses standard glTF buffers smaller than 25 MiB, with all
 405 original buffer views verified byte-identical. No geometry, materials or
 morph targets are changed. The original GLB remains in this private repository.
 DNS must use the target returned by the hosting provider, not the GitHub Pages
-target used by the owner's personal homepage. Public access is pending approval.
+target used by the owner's personal homepage.
+
+Published: **https://brain.jingqilin.site/** — public access with active HTTPS.
+GitHub remains private. The website is hosted by Sites / Cloudflare, separately
+from GitHub Pages. Pushing this repository alone does not redeploy the Site.

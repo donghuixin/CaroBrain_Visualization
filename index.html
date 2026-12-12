@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CaroBrain · 头颈与脑血管</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script></head>
+<body>
+<main id="stage" aria-label="三维血管观测">
+<canvas id="view" aria-label="拖动旋转，滚轮缩放，右键平移，双击聚焦"></canvas>
+<div id="tags"></div><div id="landmarks" class="atlasOnly"></div>
+<div id="load"><i></i>正在建立三维视图</div>
+</main>
+<header>
+<div class="logo"><svg viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round"><path d="M19 34C3 31 3 15 13 11Q14 4 20 6L20 18Q20 23 13 22M20 35L20 24Q21 18 27 17M24 6Q32 7 31 14C40 20 35 33 26 33M12 12Q11 16 15 17M31 13L28 12M26 27Q32 26 30 22"/></g></svg>CaroBrain</div>
+<nav id="modes" aria-label="解剖场景"><a href="#head">完整头颈</a><a href="#brain">独立脑区</a><a href="#cfd">颈动脉 CFD</a></nav>
+<div class="util"><button id="about">数据与方法</button><button class="square" id="full" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button></div>
+</header>
+<nav id="views" aria-label="镜头预设"></nav>
+<aside id="left">
+<div class="eyebrow"><i></i><span id="case"></span></div>
+<h1 id="title">脑内全景</h1><div id="detail"></div>
+<div class="panel controls" id="controls">
+<div class="head">显示设置<button id="closePanel" aria-label="收起显示设置">−</button></div>
+<div id="settings">
+<section class="atlasOnly" id="layers">
+<label class="layer red"><span>动脉</span><input type="range" aria-label="动脉不透明度调节" min="0" max="100" id="red"><output id="redPct"></output></label>
+<label class="layer blue"><span>静脉</span><input type="range" aria-label="静脉不透明度调节" min="0" max="100" id="blue"><output id="bluePct"></output></label>
+<label class="layer cortex"><span>脑组织</span><input type="range" aria-label="脑组织不透明度调节" min="0" max="100" id="cortex"><output id="cortexPct"></output></label>
+<label class="layer skeleton"><span>骨骼</span><input type="range" aria-label="骨骼不透明度调节" min="0" max="100" id="skeleton"><output id="skeletonPct"></output></label>
+<label class="layer muscles"><span>肌肉</span><input type="range" aria-label="肌肉不透明度调节" min="0" max="100" id="muscles"><output id="musclesPct"></output></label>
+<label class="layer organs"><span>软组织</span><input type="range" aria-label="软组织不透明度调节" min="0" max="100" id="organs"><output id="organsPct"></output></label>
+<label><span>迷走神经</span><input type="checkbox" id="nerve"></label>
+<label><span>颈部标注</span><input type="checkbox" id="showNames" checked></label>
+</section>
+<section class="brain">
+<label>脑组织 <output id="tissueValue"></output></label><input type="range" id="tissue" aria-label="脑组织不透明度" min="0" max="100" value="49">
+<label><span>动脉表面</span><input type="checkbox" id="artery" checked></label>
+<label>血管模型<select id="display"><option value="clean">连续修复</option><option value="source">MRA 分割</option></select></label>
+<label id="fineBox" hidden><span>弱信号细支</span><input type="checkbox" id="fine"></label>
+<label><span>随流量着色</span><input type="checkbox" id="pulse" checked></label>
+<label><span>解剖标注</span><input type="checkbox" id="labels" checked></label>
+</section>
+<section class="cfd">
+<div class="group" id="phase"><button data-phase="2" class="active">全周期</button><button data-phase="0">收缩期</button><button data-phase="1">舒张期</button></div>
+<label>管壁 <output id="wallValue"></output></label><input type="range" id="wall" min="0" max="100" value="46" aria-label="管壁不透明度">
+<label>着色<select id="paint"><option value="vel">流速</option><option value="wss">壁面剪切应力</option><option value="press">压力</option></select></label>
+<div class="scale"><div></div><div class="ticks"><span id="min">0</span><span id="max"></span></div></div>
+</section>
+<section><label><span>示踪粒子</span><input id="particles" type="checkbox" checked></label>
+<label>粒子密度<output id="amountValue"></output></label><input type="range" id="amount" aria-label="粒子密度" min="0" max="100" value="78">
+<label><span>剖切</span><input type="checkbox" id="section"></label><input type="range" aria-label="剖切高度" id="slice" value="64" min="0" max="100" hidden></section>
+</div></div>
+</aside>
+<aside class="panel" id="analysis">
+<div class="head"><span id="scopeTitle">周期观测</span><button id="hideprobe" aria-label="折叠观测曲线">−</button></div>
+<div id="analysisBody">
+<section id="heart">
+<select id="site" aria-label="观测血管"></select>
+<div class="readings"><span>流量 · mL/s<b id="qr">—</b></span><span>压力 · mmHg<b id="pr">—</b></span></div>
+<canvas id="wave" aria-label="流量和压力随时间变化，拖动调相位"></canvas>
+<div class="ticks"><span>0 s</span><span id="stamp"></span><span>1 s</span></div></section>
+<section class="atlasOnly" id="stationPanel">
+<div class="cap">颈部测量环 <output id="atlasAt"></output></div>
+<input type="range" id="station" min="12" max="86" value="46" aria-label="颈部测量环位置">
+<div class="cap">示例管径 <b id="atlasD"></b></div>
+<div class="cap">直径变化 <output id="atlasDelta"></output></div>
+<label>搏动显示<select id="gain"><option value="1">1×</option><option value="3" selected>3×</option></select></label>
+</section>
+<section class="cfd">
+<div class="group" id="branch"><button class="active" data-branch="0">路径 01</button><button data-branch="1">路径 02</button></div>
+<div id="numbers"><span>流速<b id="u"></b>m/s</span><span>压力<b id="p"></b>kPa</span></div>
+<div class="trackTitle">沿程流速 <output id="distance"></output></div>
+<canvas id="plot" aria-label="拖动选择流速采样点"></canvas>
+<input type="range" aria-label="观测环沿程位置" id="probe" min="0" max="1000" value="470">
+<div class="series"><span>● 收缩期</span><span>● 舒张期</span><span id="currentLine" style="color:#fff3b3">● 当前</span></div>
+</section></div></aside>
+<div id="actions">
+<button id="rotate" aria-label="自动旋转" title="自动旋转"><svg viewBox="0 0 24 24"><path d="M7 9H3V5m0 4a10 8 0 1 1 0 6M9 15l5-3-5-3z"/></svg></button>
+<button id="home" aria-label="复位镜头" title="复位镜头"><svg viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/><circle cx="12" cy="12" r="4"/></svg></button>
+<button id="clean" title="沉浸视图 · H" aria-label="切换沉浸视图"><svg viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+</div>
+<div id="bar" class="panel">
+<button id="play" aria-label="暂停示踪" title="播放或暂停示踪"><span></span></button>
+<div id="signal"><b id="mode">轨迹示意</b><small id="signalNote">沿 MRA 中心线</small></div><div id="scrub"><label>心动相位 <output id="phaseValue">0%</output></label><input id="clock" aria-label="心动相位" type="range" min="0" max="1000" step="1" value="0"></div>
+<select id="rate" aria-label="示踪播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option></select>
+<span id="ruler">20 mm</span>
+</div>
+<footer>拖动旋转 · 滚轮缩放 · 双击聚焦</footer>
+<dialog id="info">
+<form method="dialog"><button aria-label="关闭说明">×</button></form>
+<div class="eyebrow">CAROBRAIN &nbsp; / &nbsp; V1</div><h2>数据与方法</h2>
+<h3>完整头颈 · 图谱</h3>
+<p>采用 <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" target="_blank" rel="noreferrer">Z-Anatomy</a>（CC BY-SA 4.0）及 BodyParts3D（DBCLS，CC BY-SA 2.1 Japan）衍生的双侧头颈图谱。右侧部分深层颈肌由对应左侧结构镜像补齐。颈部示例尺寸来自图谱中心线，颈总动脉基准内径设为 6.5 mm。仅左颈动脉沿一维压力相位扩张，直径增幅上限设为 8%。显示增益不影响读数。测量环沿中心线移动，曲线对应所选一维血管段的固定观测点。</p>
+<p>完整头颈、IXI165 和 K012 是独立数据来源。切换视图时共用心动相位。<a href="./atlas-license.txt" target="_blank" rel="noreferrer">图谱完整署名与许可</a></p>
+<h3>脑内全景 · 脑底动脉 · Willis 环</h3>
+<p>同一受试者 IXI165-HH-1589 的 T1 与 TOF-MRA 经刚体配准。脑组织由局部强度与连通区域提取。红色表面是 MRA 高信号血管的近似轮廓，细支图层根据邻近弱信号延伸。小血管可能不连续，未判定 Willis 环完整性。标注为区域定位。</p>
+<p>默认显示连续修复模型。沿 MRA 骨架平滑并调整局部管径，补绘交通支、短缺口和下端延长段。切换到「MRA 分割」可查看补建前的分割表面。脑内粒子表示走向及相对流量，细支继承所属区域的相位，不用于测径。</p>
+<h3>整周期 · 33 段动脉</h3><p>采用 <a href="https://doi.org/10.1016/j.jbiomech.2006.07.008" target="_blank" rel="noreferrer">Alastruey 等的动脉网络</a>与 openBF 示例参数，自编一维线性弹性波求解器，三元 Windkessel 出口。每周期 1 秒，256 个相位。压力和流量来自通用模型，不能视为 IXI165 或 K012 本人的测量。红蓝曲线分别使用独立纵轴。</p>
+<h3>颈动脉 · 局部 CFD</h3>
+<p>独立病例 K012 左侧，来自 Eulzer、Richter、Probst、Hundertmark 与 Lawonn 的公开数据。全周期使用一维颈总动脉流量归一化权重重建两组三维速度场之间的变化，经时变场积分获得粒子轨迹。压力取一维压力叠加局部压差，剪切应力与中心线速率按两场近似，管壁位移为视觉增强。未逐时刻重算三维 Navier–Stokes。收缩期和舒张期另可查看公开 CFD 快照与稳态流线。流速单位按配套论文采用 m/s，原始压力和 WSS 按 Pa 解释。</p>
+<p>上图横轴为时间，下图横轴为沿程距离。观测环表示中心线的局部内接球半径，读数是四面体内插值到中心线的点值。独立病例之间不传递血流边界条件。</p>
+<p><a target="_blank" rel="noreferrer" href="https://brain-development.org/ixi-dataset/">IXI Dataset</a> · <a target="_blank" rel="noreferrer" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>　<a target="_blank" rel="noreferrer" href="https://zenodo.org/records/23593571">Zenodo 23593571</a> · <a target="_blank" rel="noreferrer" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>　均经处理供本地研究展示，不用于诊断。</p>
+</dialog>
+<script type="module" src="./viewer.js"></script></body></html>

@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>CaroBrain · 头颈与脑血管</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+<title>CaroBrain · 头颈与脑血管</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./rppg/embed.css">
 <script type="importmap">{"imports":{"three":"./three.module.js"}}</script></head>
 <body class="atlas">
 <main id="stage" aria-label="三维血管观测">
@@ -56,7 +56,7 @@
 <select id="site" aria-label="观测血管"></select>
 <div class="readings"><span>流量 · mL/s<b id="qr">—</b></span><span>压力 · mmHg<b id="pr">—</b></span></div>
 <canvas id="wave" aria-label="流量和压力随时间变化，拖动调相位"></canvas>
-<div class="ticks"><span>0 s</span><span id="stamp"></span><span>1 s</span></div></section>
+<div class="ticks"><span>0 s</span><span id="stamp"></span><span id="cycleEnd">1 s</span></div></section>
 <section class="atlasOnly" id="stationPanel">
 <div class="cap">颈部测量环 <output id="atlasAt"></output></div>
 <input type="range" id="station" min="12" max="86" value="46" aria-label="颈部测量环位置">
@@ -99,4 +99,4 @@
 <p>上图横轴为时间，下图横轴为沿程距离。观测环表示中心线的局部内接球半径，读数是四面体内插值到中心线的点值。独立病例之间不传递血流边界条件。</p>
 <p><a target="_blank" rel="noreferrer" href="https://brain-development.org/ixi-dataset/">IXI Dataset</a> · <a target="_blank" rel="noreferrer" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>　<a target="_blank" rel="noreferrer" href="https://zenodo.org/records/23593571">Zenodo 23593571</a> · <a target="_blank" rel="noreferrer" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>　均经处理供本地研究展示，不用于诊断。</p>
 </dialog>
-<script type="module" src="./viewer.js"></script></body></html>
+<script type="module" src="./viewer.js"></script><script type="module" src="./rppg/embed.js"></script></body></html>

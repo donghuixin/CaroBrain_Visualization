@@ -420,7 +420,7 @@ async function init(){
   $('qr').textContent=q.toFixed(2);$('pr').textContent=p.toFixed(1);
   $('clock').value=Math.round(1000*state.frac);
   $('phaseValue').textContent=(100*state.frac).toFixed(0)+'%';
-  $('stamp').textContent=(state.frac*model.period).toFixed(3)+' s';
+  $('stamp').textContent=(state.frac*(globalThis.caroPulse?.period||model.period)).toFixed(3)+' s';
   styleRange($('clock'));
   const el=$('wave');
   if(el.width!==480){el.width=480;el.height=221}
@@ -487,6 +487,13 @@ async function init(){
   }else{$('min').textContent=low;$('max').textContent=high+' '+unit}
   uniforms.range.value.set(low,high);
  }
+ // Heart rate shown in the bar: the camera measurement when rppg/embed.js provides one, else the model's 60 bpm.
+ function pulseLabel(){
+  const live=globalThis.caroPulse;
+  $('mode').textContent=cycle()?(live?live.bpm+' bpm · 摄像头':'60 bpm · '+(isCF()?'重建':'1D')):'流场示踪';
+  $('cycleEnd').textContent=+(live?.period||model.period).toFixed(2)+' s';
+ }
+ addEventListener('caropulse',pulseLabel);
  function sync(){
   for(const id of ['tissue','amount','wall']){
    uniforms[id==='amount'?'density':id].value=Number($(id).value)/100;
@@ -513,7 +520,7 @@ async function init(){
   }
   $('heart').hidden=$('scrub').hidden=!cycle();
   $('scopeTitle').textContent=cycle()?'周期观测':'中心线采样';
-  $('mode').textContent=cycle()?'60 bpm · '+(isCF()?'重建':'1D'):'流场示踪';
+  pulseLabel();
   $('signalNote').textContent=cycle()?(isCF()?'1D 驱动 · CFD':'33 段动脉网络'):(state.phase?'舒张期':'收缩期')+' · 稳态示踪';
   if(isCF())$('detail').textContent=cycle()?'周期重建 · CFD 双场约束':'K012 左侧 · CFD 快照';
   $('site').disabled=isCF();
@@ -569,7 +576,7 @@ async function init(){
   if(state.playing){
    const delta=dt*Number($('rate').value);
    if(cycle()){
-    state.frac=(state.frac+delta/model.period)%1;
+    state.frac=(state.frac+delta/(globalThis.caroPulse?.period||model.period))%1;
     waveState();
     if(!state.lastUI||ms-state.lastUI>30){
       state.lastUI=ms;timeSeries();measure();updateScale();

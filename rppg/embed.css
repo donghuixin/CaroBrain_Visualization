@@ -1,22 +1,27 @@
-#pulseCam{border-top:0;margin-top:0;padding-top:2px}
-#pulseCam+section{border-top:1px solid var(--edge);margin-top:10px}
-.pxRow{display:flex;gap:12px;align-items:center;margin:6px 0 8px}
-.pxView{position:relative;width:96px;height:72px;flex:none;border-radius:8px;overflow:hidden;background:#05080d;border:1px solid var(--edge)}
-.pxView video,.pxView canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
-.pxRead b{font:600 30px/1 Consolas,monospace;color:#fff;margin-right:5px}.pxRead b.stale{color:#6f7c8d}
-.pxRead span{font-size:11px;color:#a1b1c6}.pxRead small{display:block;margin-top:5px;font-size:11px;color:#a1b1c6}
-.pxRead small:before{content:"";display:inline-block;width:6px;height:6px;border-radius:6px;background:#55606f;margin-right:6px;vertical-align:1px}
-.pxRead small[data-level=high]:before{background:#4fd08a}.pxRead small[data-level=mid]:before{background:#f2c14e}.pxRead small[data-level=low]:before{background:#ff635f}
-#pxWave{display:block;width:100%;height:44px}
-#pxStatus{margin:4px 0;font-size:11.5px;color:#dfe7f2;min-height:17px}
-.pxNote{margin:6px 0 2px;font-size:11px;line-height:1.5;color:#98a6b7}
-#pxQuick{position:absolute;left:50%;bottom:100px;transform:translateX(-50%);z-index:1;display:flex;align-items:center;gap:8px;padding:10px 20px;border-radius:26px;
-background:#1fa567;color:#fff;font-weight:600;font-size:14px;letter-spacing:.3px;box-shadow:0 6px 22px #1fa56755,inset 0 0 0 1px #7ff0b855;white-space:nowrap}
+/* RPPG heart-rate sync: green start button and the translucent strip that replaces it while measuring */
+#pxQuick,#pxHud{position:absolute;left:50%;bottom:100px;transform:translateX(-50%);z-index:3}
+#pxQuick{display:flex;align-items:center;gap:8px;padding:10px 20px;border-radius:26px;background:#1fa567;color:#fff;font-weight:600;font-size:14px;letter-spacing:.3px;
+box-shadow:0 6px 22px #1fa56755,inset 0 0 0 1px #7ff0b855;white-space:nowrap}
 #pxQuick:hover{background:#25b874;color:#fff}#pxQuick svg{width:18px;height:18px}
-#pxQuick.active{background:#12472f;box-shadow:inset 0 0 0 1px #4fd08a;color:#bff5d8}
-.clean #pxQuick{display:none}
-@media(max-height:735px) and (min-width:801px){#pxQuick{bottom:84px}}
-@media(max-width:800px){#pxQuick{bottom:142px;font-size:13px;padding:9px 16px}}
-/* phones: the expanded cycle panel covers the centre, so the active button moves to the free left side */
-@media(max-width:800px){#pxQuick.active{left:14px;transform:none;padding:9px 12px}}
-#pxDiag{margin:2px 0;font:11px/1.4 Consolas,monospace;color:#98a6b7}
+#pxQuick[hidden],#pxHud[hidden]{display:none}
+#pxHud{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:16px;width:min(560px,calc(100vw - 28px));
+background:#0b131dA6;border:1px solid #4fd08a55;backdrop-filter:blur(10px);box-shadow:0 10px 36px #02050a55}
+.pxView{position:relative;width:96px;height:72px;flex:none;border-radius:10px;overflow:hidden;background:#05080d}
+.pxView video,.pxView canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+.pxView video{opacity:.85}
+.pxRead{flex:none;min-width:86px}
+.pxRead b{font:600 34px/1 Consolas,"SF Mono",monospace;color:#fff;margin-right:5px;font-variant-numeric:tabular-nums}.pxRead b.stale{color:#7d8a9a}
+.pxRead span{font-size:11px;color:#a1b1c6}.pxRead small{display:block;margin-top:6px;font-size:11px;color:#a1b1c6;min-height:16px}
+.pxRead small[data-level=high]:before,.pxRead small[data-level=mid]:before,.pxRead small[data-level=low]:before{content:"";display:inline-block;width:6px;height:6px;border-radius:6px;margin-right:6px;vertical-align:1px}
+.pxRead small[data-level=high]:before{background:#4fd08a}.pxRead small[data-level=mid]:before{background:#f2c14e}.pxRead small[data-level=low]:before{background:#ff635f}
+.pxMid{flex:1;min-width:0}
+#pxWave{display:block;width:100%;height:46px}
+#pxStatus{margin:3px 0 0;font-size:11px;line-height:1.4;color:#c9d5e2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pxStop{flex:none;align-self:stretch;padding:0 14px;border-radius:10px;background:#ff635f26;color:#ff9a8f;font-weight:600;font-size:13px;box-shadow:inset 0 0 0 1px #ff827266}
+#pxStop:hover{background:#ff635f40;color:#fff}
+.clean #pxQuick,.clean #pxHud{display:none}
+@media(max-height:735px) and (min-width:801px){#pxQuick,#pxHud{bottom:84px}}
+@media(max-width:800px){
+ #pxQuick,#pxHud{bottom:142px}#pxQuick{font-size:13px;padding:9px 16px}
+ #pxHud{gap:9px;padding:8px}.pxView{width:72px;height:54px}.pxRead{min-width:66px}.pxRead b{font-size:26px}#pxWave{height:36px}#pxStop{padding:0 10px}
+}

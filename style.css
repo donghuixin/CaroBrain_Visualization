@@ -39,3 +39,12 @@ body:not(.atlas) .atlasOnly,body.atlas .brain,body.cf #views,.clean #landmarks,.
 }
 @media(max-width:355px){#modes a{padding:5px}#views button{padding:4px 8px}}
 
+
+/* view switch: make the three scenes read as tabs that can be clicked */
+#modes{gap:8px}
+#modes a{color:#dfe8f4;background:#c8dcff12;border-color:#a9c2e640;box-shadow:0 1px 0 #ffffff0a inset}
+#modes a:hover{color:#fff;background:#c8dcff24;border-color:#a9c2e680}
+#modes a.active{color:#fff;background:linear-gradient(180deg,#ff6f63,#e9544c);border-color:#ffb0a6;box-shadow:0 4px 18px #ff5a4f55}
+#modes a.active:before{background:#fff;box-shadow:none}
+@media(min-width:961px){#modes a{font-size:15px;padding:9px 22px}}
+@media(max-width:550px){#modes{gap:5px}}

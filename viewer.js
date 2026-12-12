@@ -197,7 +197,7 @@ async function init(){
  const renderer=new T.WebGLRenderer({canvas:$('view'),antialias:true,alpha:true,powerPreference:'high-performance'});
  renderer.autoClear=false;
  const camera=new T.OrthographicCamera(-1,1,1,-1,.15,2300);
- const ctl=new OrbitControls(camera,$('view'));ctl.enableDamping=true;ctl.dampingFactor=.12;ctl.autoRotateSpeed=.66;
+ const ctl=new OrbitControls(camera,$('view'));ctl.enableDamping=true;ctl.dampingFactor=.12;ctl.autoRotateSpeed=.8;
  ctl.minZoom=.32;ctl.maxZoom=14;ctl.zoomSpeed=1.12;ctl.screenSpacePanning=true;
  const neuro=new T.Scene(),t1=new T.Scene(),cfd=new T.Scene();
  const primary=surface(b,'arteries',blood),extra=surface(b,'fine',blood),shell=surface(b,'brain',cortex,b.ao,true);
@@ -288,7 +288,16 @@ async function init(){
   state.anim={from,startDir,fromH:state.extent/camera.zoom,to,dir:dir.normalize(),extent,swap,start:performance.now()};
   ctl.enabled=false;
  }
- function stopOrbit(){ctl.autoRotate=false;$('rotate').classList.remove('active')}
+ // Idle rotation: the model turns slowly by itself so visitors see it is a 3D scene they can move.
+ // Any interaction or view change pauses it; it resumes after a few seconds unless switched off with the rotate button.
+ let spin=true,spinTimer=0;
+ function resumeOrbit(delay=5000){
+  clearTimeout(spinTimer);
+  if(spin)spinTimer=setTimeout(()=>{if(spin){ctl.autoRotate=true;$('rotate').classList.add('active')}},delay);
+ }
+ function stopOrbit(){ctl.autoRotate=false;$('rotate').classList.remove('active');resumeOrbit()}
+ ctl.addEventListener('start',()=>{clearTimeout(spinTimer);ctl.autoRotate=false;$('rotate').classList.remove('active')});
+ ctl.addEventListener('end',()=>resumeOrbit());
  function updateView(i){
   state.view=i;
   document.body.classList.toggle('cf',isCF());document.body.classList.toggle('atlas',isHead());
@@ -553,7 +562,7 @@ async function init(){
  $('home').onclick=()=>{
    const p=presets[state.view];stopCamera();animate(V(...p.target),V(...p.dir),p.height);
  };
- $('rotate').onclick=()=>{ctl.autoRotate=!ctl.autoRotate;$('rotate').classList.toggle('active',ctl.autoRotate)};
+ $('rotate').onclick=()=>{spin=!ctl.autoRotate;clearTimeout(spinTimer);ctl.autoRotate=spin;$('rotate').classList.toggle('active',spin)};
  $('clean').onclick=()=>document.body.classList.toggle('clean');
  $('about').onclick=()=>$('info').showModal();
  $('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('clean').click()}};
@@ -569,7 +578,7 @@ async function init(){
  window.addEventListener('resize',resized);
  ctl.addEventListener('change',frame);
  addEventListener('hashchange',()=>preset(address()));
- preset(address(),true);resized();
+ preset(address(),true);resized();resumeOrbit(1500);
  let last=0;
  function tick(ms){
   const dt=last===0?0:Math.max(0,Math.min(.12,(ms-last)*.001));last=ms;

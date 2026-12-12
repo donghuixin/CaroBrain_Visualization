@@ -15,3 +15,5 @@ The repository is private. The public site is hosted separately on Sites. The de
 ## Recovery
 
 The prior production state is preserved by the Git tag `production-v1-20261212` at `a0595ae4514224f886ede8ecfcd98091778a41a0` and the separate Sites saved version 1. Only the current runtime is included in the Sites package. Legacy assets and configuration remain in the private repository. Public rollback is done by redeploying the prior saved Sites version, independently of GitHub.
+
+- [摄像头脉搏演示](rppg/README.md)：纯前端 rPPG 心率估计，位于 `rppg/`，尚未并入公开站点。

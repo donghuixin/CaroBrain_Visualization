@@ -83,4 +83,14 @@ function close() {
   delete globalThis.caroPulse; dispatchEvent(new Event('caropulse'));
 }
 start.onclick = open;
+
+// On phones the two bottom panels open over the centre. Move the button or strip to the free side instead of overlapping:
+// display settings open -> right side, cycle panel open -> left side, both collapsed -> centre.
+const controls = document.getElementById('controls'), analysis = document.getElementById('analysis'), phone = matchMedia('(max-width:800px)');
+function place() {
+  const side = !phone.matches ? '' : controls && !controls.classList.contains('minimized') ? 'right' : analysis && !analysis.classList.contains('minimized') ? 'left' : '';
+  for (const node of [start, hud]) { if (side) node.dataset.side = side; else delete node.dataset.side; }
+}
+for (const node of [controls, analysis]) if (node) new MutationObserver(place).observe(node, { attributes: true, attributeFilter: ['class'] });
+phone.addEventListener('change', place); place();
 el.stop.onclick = close;

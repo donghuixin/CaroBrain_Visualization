@@ -20,8 +20,18 @@ background:#0b131dA6;border:1px solid #4fd08a55;backdrop-filter:blur(10px);box-s
 #pxStop{flex:none;align-self:stretch;padding:0 14px;border-radius:10px;background:#ff635f26;color:#ff9a8f;font-weight:600;font-size:13px;box-shadow:inset 0 0 0 1px #ff827266}
 #pxStop:hover{background:#ff635f40;color:#fff}
 .clean #pxQuick,.clean #pxHud{display:none}
-@media(max-height:735px) and (min-width:801px){#pxQuick,#pxHud{bottom:84px}}
+#pxQuick{bottom:94px}
+@media(max-height:735px) and (min-width:801px){#pxQuick,#pxHud{bottom:80px}}
 @media(max-width:800px){
- #pxQuick,#pxHud{bottom:142px}#pxQuick{font-size:13px;padding:9px 16px}
- #pxHud{gap:9px;padding:8px}.pxView{width:72px;height:54px}.pxRead{min-width:66px}.pxRead b{font-size:26px}#pxWave{height:36px}#pxStop{padding:0 10px}
+ /* centred in the row of the two collapsed panel buttons */
+ #pxQuick{bottom:89px;font-size:13px;padding:10px 13px;gap:6px}#pxQuick svg{width:16px;height:16px}
+ #pxHud{bottom:140px;gap:9px;padding:8px}.pxView{width:72px;height:54px}.pxRead{min-width:66px}.pxRead b{font-size:26px}#pxWave{height:36px}#pxStop{padding:0 10px}
+ /* a panel is open: sit above the other panel's button, on the free side */
+ #pxQuick[data-side],#pxHud[data-side]{transform:none;bottom:140px}
+ #pxQuick[data-side=right],#pxHud[data-side=right]{left:auto;right:14px}
+ #pxQuick[data-side=left],#pxHud[data-side=left]{left:14px}
+ #pxHud[data-side=right]{width:calc(100vw - 195px - 42px)}#pxHud[data-side=left]{width:calc(100vw - 205px - 42px)}
+ #pxHud[data-side]{flex-wrap:wrap;gap:6px 8px}#pxHud[data-side] .pxView{width:60px;height:45px}#pxHud[data-side] .pxRead{min-width:0;flex:1}
+ #pxHud[data-side] .pxMid{flex:0 0 100%;order:3}#pxHud[data-side] #pxStop{order:4;flex:0 0 100%;padding:7px 0}
 }
+@media(max-width:375px){#pxQuick svg{display:none}#pxQuick{padding:10px 11px}}

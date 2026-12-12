@@ -24,15 +24,28 @@
 
 - `node rppg/test/dsp.test.mjs`：合成肤色序列（脉搏幅度 0.4%，亮度扰动 2%，帧间隔不均匀）上，50–160 bpm 的估计误差不超过 2 bpm；只用绿色通道会被亮度扰动带偏；纯噪声时置信度为低。
 - 无头 Chrome 加合成视频（72 bpm）端到端读数为 72 bpm。
-- **没有在真人和真实摄像头上测过，也没有和指夹或心电参考对比。**
+- **两种算法都没有在真人和真实摄像头上测过，也没有和指夹或心电参考对比。**
 - RMSSD 偏差大：30 fps 下对完全规则的合成脉搏仍读出十几到几十毫秒，只能看趋势。
 
-## 神经网络方法（未接入）
+## 神经网络方法：FacePhys
 
-页面预留了算法切换：`models/manifest.json` 的 `models` 非空时，会加载 `model.js` 并在下拉框里列出。目前清单为空，`model.js` 尚未编写。候选是 open-rppg（MIT）里的 FacePhys 权重（约 3.1 MB，Keras + JAX，36×36 输入，逐帧带状态），需要先转成 ONNX 才能在浏览器里用 onnxruntime-web 运行。
+右上角“算法”可在 POS 和 FacePhys 之间切换，也可用 `?method=facephys` 直接选中。模型在浏览器里用 onnxruntime-web（WebAssembly，单线程）逐帧运行：每帧把整个人脸框缩到 36×36 送入，连同上一帧以来的时间间隔和 46 个状态张量，输出一个脉搏采样。之后的带通、心率和置信度计算与 POS 相同。设备算不过来时会跳帧，时间间隔随之加长。
+
+- 权重来自 open-rppg 0.1.1 的 `FacePhys.rlap.weights.h5`（MIT），约 122 万参数。
+- `models/facephys_rlap.onnx` 3.3 MB，初始状态 `facephys_rlap.state.bin` 2.0 MB。
+- 转换脚本在 `tools/`：`make_torch_port.py` 把原模型的 Keras 后端从 JAX 换成 PyTorch（只改后端相关的几行），`reference_jax.py` 用原始 JAX 模型生成参考输出，`export_facephys.py` 导出 ONNX 并对照。
+- 对照结果：90 帧随机输入（含不等的帧间隔），ONNX 与原始 JAX 输出的相关系数 0.9999996，最大绝对差 0.0066（输出幅度约 ±1.7）。差异应来自原模型卷积层的半精度设置，导出时改成了单精度。
+- 无头 Chrome 加 72 bpm 合成视频：读数 72 bpm，能跟上 30 fps。**手机上的速度和真人效果没有测过。**
+
+## 手机扫码
+
+电脑上打开页面时，右侧会显示本页地址的二维码。手机扫码后在手机浏览器里打开同一页面，人脸检测和推理都在手机上完成。前提是页面部署在手机能访问的 https 地址；localhost 地址手机打不开，页面会给出提示。首次加载约 26 MB（两个 WebAssembly 运行库和模型），托管端开启压缩后会小很多。
 
 ## 第三方文件
 
+- `vendor/ort/`：onnxruntime-web 1.22.0，MIT。
+- `vendor/qrcode.js`：qrcode-generator 1.4.4，MIT。
+- `models/facephys_rlap.*`：由 open-rppg（MIT，Kegang Wang）的 FacePhys 权重转换，许可见 `licenses/open-rppg.txt`。
 - `vendor/mediapipe/`：@mediapipe/tasks-vision 0.10.14，Apache-2.0。
 - `models/blaze_face_short_range.tflite`：MediaPipe BlazeFace 短距模型，Apache-2.0。
 - POS：Wang, den Brinker, Stuijk, de Haan, “Algorithmic Principles of Remote PPG”, IEEE Trans. Biomed. Eng. 64(7), 2017。

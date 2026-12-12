@@ -6,13 +6,15 @@ const el = { cam: $('cam'), overlay: $('overlay'), start: $('start'), status: $(
 
 const TEXT = {
   zh: { sub: '摄像头脉搏', method: '算法', start: '点击开启摄像头', hr: '心率', hrv: '心率变异 RMSSD', fps: '采样帧率', window: '分析窗',
-    wave: '脉搏波形 · 7 s', trend: '心率趋势 · 60 s',
+    wave: '脉搏波形 · 7 s', trend: '心率趋势 · 60 s', scan: '手机扫码打开',
+    scanNote: '用手机相机扫码，在手机浏览器里打开本页。运算在手机上完成，视频不上传。', scanLocal: '当前是本机地址，手机无法访问。部署到 https 网址后再扫码。',
     note: '仅用于研究演示，不是医疗器械，读数不能用于诊断。视频只在本机浏览器内处理，不上传。',
     loading: '正在加载人脸检测…', collecting: '保持面部在画面内，正在积累数据…', measuring: '测量中，请保持静止并避免说话',
     lost: '未检测到人脸，请正对摄像头', nodetector: '人脸检测不可用，改用画面中央区域：请把脸放在框内',
     denied: '无法打开摄像头：请允许摄像头权限，并通过 https 或 localhost 访问', high: '置信度高', mid: '置信度中', low: '置信度低' },
   en: { sub: 'Camera pulse', method: 'Method', start: 'Tap to start camera', hr: 'Heart rate', hrv: 'HRV (RMSSD)', fps: 'Sample rate', window: 'Window',
-    wave: 'Pulse waveform · 7 s', trend: 'Heart rate trend · 60 s',
+    wave: 'Pulse waveform · 7 s', trend: 'Heart rate trend · 60 s', scan: 'Open on your phone',
+    scanNote: 'Scan with the phone camera to open this page in the phone browser. Processing runs on the phone; video is not uploaded.', scanLocal: 'This is a local address that a phone cannot reach. Scan after deploying to an https address.',
     note: 'Research demo only. Not a medical device; readings are not for diagnosis. Video is processed in this browser and never uploaded.',
     loading: 'Loading face detection…', collecting: 'Keep your face in view. Collecting data…', measuring: 'Measuring. Hold still and avoid talking',
     lost: 'No face found. Face the camera', nodetector: 'Face detection unavailable. Using the centre of the frame: keep your face inside the box',
@@ -87,7 +89,7 @@ function onFrame(now, meta) {
   if (colour) {
     const last = samples.t[samples.t.length - 1];
     if (last !== undefined && (time - last > GAP_S || time < last)) reset();   // never interpolate across a gap
-    if (samples.t[samples.t.length - 1] !== time) { samples.t.push(time); samples.rgb.push(colour); method?.push?.(el.cam, region, time); }
+    if (samples.t[samples.t.length - 1] !== time) { samples.t.push(time); samples.rgb.push(colour); method?.push?.(el.cam, face ?? region, time); }
     while (samples.t.length && time - samples.t[0] > KEEP_S) { samples.t.shift(); samples.rgb.shift(); }
   }
   drawOverlay(w, h, region);
@@ -107,7 +109,9 @@ function estimate(time, tracking) {
   if (span < 5) { setStatus(detectorFailed ? 'nodetector' : 'collecting'); stale(); return; }
   setStatus(detectorFailed ? 'nodetector' : 'measuring');
   const u = resample(samples.t, samples.rgb);
-  const bvp = method?.wave?.() ?? bandpass(pos(u.r, u.g, u.b));
+  const neural = method?.wave?.();
+  if (method && !neural) { setStatus('collecting'); stale(); return; }
+  const bvp = neural ?? bandpass(pos(u.r, u.g, u.b));
   const recent = bvp.slice(-WINDOW_S * FS), hr = heartRate(recent), level = confidence(hr.quality);
   drawWave(bvp.slice(-7 * FS));
   el.conf.dataset.level = level; el.confText.textContent = t(level);
@@ -171,11 +175,13 @@ async function loadMethods() {
     for (const entry of manifest.models ?? []) {
       const option = document.createElement('option'); option.value = entry.id; option.textContent = entry.label; el.method.append(option);
     }
+    const wanted = new URLSearchParams(location.search).get('method');
     el.method.onchange = async () => {
       const entry = (manifest.models ?? []).find(m => m.id === el.method.value);
       method = null; reset();
       if (entry) { try { method = await createEstimator(entry); } catch (error) { console.warn(error); el.method.value = 'pos'; } }
     };
+    if (wanted && [...el.method.options].some(o => o.value === wanted)) { el.method.value = wanted; el.method.onchange(); }
   } catch { /* no neural models shipped */ }
 }
 
@@ -190,3 +196,15 @@ el.start.onclick = async () => {
   await loadDetector();
 };
 loadMethods();
+
+// QR code of this page's own address, for opening it on a phone
+(function drawQr() {
+  if (typeof qrcode !== 'function') return;
+  const url = new URL(location.href); url.searchParams.delete('roi');
+  const code = qrcode(0, 'M'); code.addData(url.href); code.make();
+  const canvas = $('qr'), c = canvas.getContext('2d'), n = code.getModuleCount(), quiet = 3, cell = Math.floor(canvas.width / (n + 2 * quiet)), off = Math.floor((canvas.width - cell * n) / 2);
+  c.fillStyle = '#fff'; c.fillRect(0, 0, canvas.width, canvas.height); c.fillStyle = '#0b1220';
+  for (let r = 0; r < n; r++) for (let q = 0; q < n; q++) if (code.isDark(r, q)) c.fillRect(off + q * cell, off + r * cell, cell, cell);
+  $('scanWarn').hidden = !['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+  $('scan').hidden = false;
+})();

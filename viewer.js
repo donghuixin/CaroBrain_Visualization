@@ -501,6 +501,9 @@ async function init(){
   const live=globalThis.caroPulse;
   $('mode').textContent=cycle()?(live?live.bpm+' bpm · RPPG':'60 bpm · '+(isCF()?'重建':'1D')):'流场示踪';
   $('cycleEnd').textContent=+(live?.period||model.period).toFixed(2)+' s';
+  // the speed selector is locked to 1x while the heart rate drives the cycle
+  if(live&&!$('rate').disabled){$('rate').dataset.before=$('rate').value;$('rate').value='1';$('rate').disabled=true}
+  else if(!live&&$('rate').disabled){$('rate').disabled=false;$('rate').value=$('rate').dataset.before||'1'}
  }
  addEventListener('caropulse',pulseLabel);
  function sync(){
@@ -581,11 +584,13 @@ async function init(){
  preset(address(),true);resized();resumeOrbit(1500);
  let last=0;
  function tick(ms){
-  const dt=last===0?0:Math.max(0,Math.min(.12,(ms-last)*.001));last=ms;
+  const real=last===0?0:Math.max(0,Math.min(1,(ms-last)*.001)),dt=Math.min(.12,real);last=ms;
   if(state.playing){
-   const delta=dt*Number($('rate').value);
+   const delta=dt*Number($('rate').value),live=globalThis.caroPulse;
    if(cycle()){
-    state.frac=(state.frac+delta/(globalThis.caroPulse?.period||model.period))%1;
+    // With RPPG sync the phase follows real elapsed time at 1x, so cycles per minute equal the measured heart rate
+    // even when frames are slow; otherwise the capped step and the speed selector apply.
+    state.frac=(state.frac+(live?real/live.period:delta/model.period))%1;
     waveState();
     if(!state.lastUI||ms-state.lastUI>30){
       state.lastUI=ms;timeSeries();measure();updateScale();

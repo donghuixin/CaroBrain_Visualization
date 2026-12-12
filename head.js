@@ -125,7 +125,7 @@ export function createAtlas(data,uniforms,streaks,choose){
    svg.append(line,dot);annotations.append(btn);btn.onclick=()=>choose(+site);
    controls.push({site:+site,btn,line,dot});
  }
- let current=5,fraction=.46,zoom=4,gain=3,showLabels=true;
+ let current=5,fraction=.46,zoom=4,gain=5,showLabels=true;
  function point(site,at){
    const list=paths[site],z=at*list.at(-1).length;
    let k=1;while(k<list.length-1&&list[k].length<z)k++;
@@ -172,7 +172,7 @@ export function createAtlas(data,uniforms,streaks,choose){
      btn.hidden=hide;line.style.display=dot.style.display=hide?'none':'';
      if(hide)continue;
      const side=site===5?(x>centerX?1:-1):site===right?1:-1;
-     const title=segments[site][1]+(site===current&&gain===3?' · 3×':'');
+     const title=segments[site][1]+(site===current&&gain>1?' · '+gain+'×':'');
      if(btn.textContent!==title)btn.textContent=title;
      const reach=Math.min(w*(small?.33:.207),zoom===4?218:260);
      const min=small?61:Math.min(w*.36,309);

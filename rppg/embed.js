@@ -13,7 +13,7 @@ if (host) {
   const section = document.createElement('section');
   section.id = 'pulseCam';
   section.innerHTML = `
-    <label><span>摄像头心率</span><input type="checkbox" id="pxOn" aria-label="用摄像头测量心率并驱动心动周期"></label>
+    <label><span>RPPG 心率同步</span><input type="checkbox" id="pxOn" aria-label="用摄像头测量心率（RPPG）并同步心动周期"></label>
     <div id="pxBody" hidden>
       <div class="pxRow"><div class="pxView"><video id="pxVideo" playsinline muted></video><canvas id="pxBox"></canvas></div>
         <div class="pxRead"><b id="pxBpm">—</b><span>bpm</span><small id="pxLevel" data-level="none">—</small></div></div>
@@ -70,10 +70,10 @@ if (host) {
   const panel = document.getElementById('analysis');
   const quick = document.createElement('button');
   quick.id = 'pxQuick'; quick.type = 'button';
-  quick.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 20S4 14.5 4 9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 8 2.2C20 14.5 12 20 12 20Z"/><path d="M7 12h3l1.5-3 2 5 1.5-2h2"/></svg><span id="pxQuickText">摄像头自测同步</span>';
+  quick.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 20S4 14.5 4 9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 8 2.2C20 14.5 12 20 12 20Z"/><path d="M7 12h3l1.5-3 2 5 1.5-2h2"/></svg><span id="pxQuickText">RPPG心率同步</span>';
   document.body.append(quick);
   const quickText = quick.querySelector('span');
-  const label = () => { quickText.textContent = !el.on.checked ? '摄像头自测同步' : globalThis.caroPulse ? `同步中 ${globalThis.caroPulse.bpm} bpm · 停止` : '测量中 · 停止'; };
+  const label = () => { quickText.textContent = !el.on.checked ? 'RPPG心率同步' : globalThis.caroPulse ? `同步中 ${globalThis.caroPulse.bpm} bpm · 停止` : '测量中 · 停止'; };
   addEventListener('caropulse', label);
   quick.onclick = () => {
     const turnOn = !el.on.checked;

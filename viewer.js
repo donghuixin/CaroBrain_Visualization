@@ -490,7 +490,7 @@ async function init(){
  // Heart rate shown in the bar: the camera measurement when rppg/embed.js provides one, else the model's 60 bpm.
  function pulseLabel(){
   const live=globalThis.caroPulse;
-  $('mode').textContent=cycle()?(live?live.bpm+' bpm · 摄像头':'60 bpm · '+(isCF()?'重建':'1D')):'流场示踪';
+  $('mode').textContent=cycle()?(live?live.bpm+' bpm · RPPG':'60 bpm · '+(isCF()?'重建':'1D')):'流场示踪';
   $('cycleEnd').textContent=+(live?.period||model.period).toFixed(2)+' s';
  }
  addEventListener('caropulse',pulseLabel);

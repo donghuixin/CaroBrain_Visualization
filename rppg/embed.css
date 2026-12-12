@@ -1,0 +1,12 @@
+#pulseCam{border-top:0;margin-top:0;padding-top:2px}
+#pulseCam+section{border-top:1px solid var(--edge);margin-top:10px}
+.pxRow{display:flex;gap:12px;align-items:center;margin:6px 0 8px}
+.pxView{position:relative;width:96px;height:72px;flex:none;border-radius:8px;overflow:hidden;background:#05080d;border:1px solid var(--edge)}
+.pxView video,.pxView canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+.pxRead b{font:600 30px/1 Consolas,monospace;color:#fff;margin-right:5px}.pxRead b.stale{color:#6f7c8d}
+.pxRead span{font-size:11px;color:#a1b1c6}.pxRead small{display:block;margin-top:5px;font-size:11px;color:#a1b1c6}
+.pxRead small:before{content:"";display:inline-block;width:6px;height:6px;border-radius:6px;background:#55606f;margin-right:6px;vertical-align:1px}
+.pxRead small[data-level=high]:before{background:#4fd08a}.pxRead small[data-level=mid]:before{background:#f2c14e}.pxRead small[data-level=low]:before{background:#ff635f}
+#pxWave{display:block;width:100%;height:44px}
+#pxStatus{margin:4px 0;font-size:11.5px;color:#dfe7f2;min-height:17px}
+.pxNote{margin:6px 0 2px;font-size:11px;line-height:1.5;color:#98a6b7}

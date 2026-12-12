@@ -10,3 +10,6 @@
 #pxWave{display:block;width:100%;height:44px}
 #pxStatus{margin:4px 0;font-size:11.5px;color:#dfe7f2;min-height:17px}
 .pxNote{margin:6px 0 2px;font-size:11px;line-height:1.5;color:#98a6b7}
+#pxQuick{display:flex;align-items:center;gap:6px;color:#ff8b80}#pxQuick span{font-size:12px;font-weight:600}
+#pxQuick.active{color:var(--accent);background:#ff716018}
+header #pxQuick{border:1px solid #ff827244;border-radius:20px;padding:6px 12px}

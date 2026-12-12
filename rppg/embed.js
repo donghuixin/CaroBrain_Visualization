@@ -58,13 +58,29 @@ if (host) {
       c.lineWidth = Math.max(4, width / 120); c.strokeStyle = tracked ? '#4fd08a' : '#f2c14e'; c.strokeRect(region.x, region.y, region.w, region.h);
     },
   });
+  // A button in the action bar, always visible: on phones the cycle panel starts collapsed and hides the switch.
+  const actions = document.getElementById('actions'), panel = document.getElementById('analysis');
+  const quick = document.createElement('button');
+  quick.id = 'pxQuick'; quick.title = '摄像头心率'; quick.setAttribute('aria-label', '用摄像头测量心率');
+  quick.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 20S4 14.5 4 9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 8 2.2C20 14.5 12 20 12 20Z"/><path d="M7 12h3l1.5-3 2 5 1.5-2h2"/></svg><span>心率</span>';
+  // Wide screens: in the action bar. Phones: in the header, where there is room.
+  const narrow = matchMedia('(max-width:800px)');
+  const place = () => { if (narrow.matches) document.querySelector('header .util')?.prepend(quick); else actions?.prepend(quick); };
+  place(); narrow.addEventListener('change', place);
+  quick.onclick = () => {
+    const turnOn = !el.on.checked;
+    if (turnOn && panel?.classList.contains('minimized')) panel.querySelector('.head')?.click();   // expand the cycle panel
+    el.on.checked = turnOn; el.on.onchange();
+    if (turnOn) section.scrollIntoView({ block: 'start' });
+  };
   engine.methods().then(list => { for (const m of list) { const o = document.createElement('option'); o.value = m.id; o.textContent = m.label; el.method.append(o); } });
   el.method.onchange = () => engine.setMethod(el.method.value).catch(error => { console.warn(error); el.method.value = 'pos'; });
   el.on.onchange = async () => {
+    quick.classList.toggle('active', el.on.checked);
     if (el.on.checked) {
       el.body.hidden = false; el.status.textContent = STATUS.loading;
       try { await engine.start(); }
-      catch (error) { console.warn(error); el.status.textContent = STATUS.denied; el.on.checked = false; }
+      catch (error) { console.warn(error); el.status.textContent = STATUS.denied; el.on.checked = false; quick.classList.remove('active'); }
     } else {
       engine.stop(); el.body.hidden = true; el.bpm.textContent = '—'; lastGood = 0; delete globalThis.caroPulse; dispatchEvent(new Event('caropulse'));
     }

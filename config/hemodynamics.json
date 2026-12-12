@@ -1,0 +1,19 @@
+{
+  "kind": "illustrative_rc_model",
+  "label": "示例模型 · 非实测",
+  "meanInletFlowMlS": 5.6,
+  "resistanceMmHgSPerMl": 16,
+  "complianceMlPerMmHg": 0.035,
+  "venousPressureMmHg": 5,
+  "sampleCount": 1000,
+  "branchFractions": {"cca":1,"ica":0.7,"eca":0.3,"aca":0.21,"mca":0.49,"m2a":0.294,"m2b":0.196},
+  "equation": "C dP/dt = Qin - (P-Pv)/R",
+  "assumptions": [
+    "Parameters are authored demonstration settings, not patient measurements or fitted physiological ranges.",
+    "One shared RC pressure compartment, no resolved axial pressure gradient or wave propagation.",
+    "Fixed branch flow splits conserve flow at the represented junctions; unrepresented branches are omitted.",
+    "Wall displacement is separately prescribed by motion.json; this is not fluid-structure interaction.",
+    "Particles illustrate integrated branch flow over baseline lumen volumes; no CFD or individual blood-cell trajectories."
+  ],
+  "references": ["https://leifh.folk.ntnu.no/teaching/tkt4150/._main026.html"]
+}

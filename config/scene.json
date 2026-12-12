@@ -1,0 +1,6093 @@
+{
+  "title": "头颈解剖 · 颈部搏动",
+  "model": "./assets/neck.glb",
+  "units": {
+    "geometry": "m",
+    "readouts": "mm",
+    "source_to_local_blender_translation_m": [
+      0,
+      0,
+      -1.48
+    ],
+    "gltf_axes": "x=left, y=superior, z=anterior"
+  },
+  "structures": [
+    {
+      "name": "Sternocleidomastoid muscle.l_Blood",
+      "label": "胸锁乳突肌",
+      "group": "muscles",
+      "source": "Sternocleidomastoid muscle.l",
+      "dynamic": false
+    },
+    {
+      "name": "Sternohyoid muscle.l_Blood",
+      "label": "胸骨舌骨肌",
+      "group": "muscles",
+      "source": "Sternohyoid muscle.l",
+      "dynamic": false
+    },
+    {
+      "name": "Omohyoid muscle.l_Blood",
+      "label": "肩胛舌骨肌",
+      "group": "muscles",
+      "source": "Omohyoid muscle.l",
+      "dynamic": false
+    },
+    {
+      "name": "Thyrohyoid muscle.l_Blood",
+      "label": "甲状舌骨肌",
+      "group": "muscles",
+      "source": "Thyrohyoid muscle.l",
+      "dynamic": false
+    },
+    {
+      "name": "Trachea_Blood",
+      "label": "气管",
+      "group": "organs",
+      "source": "Trachea",
+      "dynamic": false
+    },
+    {
+      "name": "Thyroid cartilage_Blood",
+      "label": "甲状软骨",
+      "group": "organs",
+      "source": "Thyroid cartilage",
+      "dynamic": false
+    },
+    {
+      "name": "Thyroid gland_Blood",
+      "label": "甲状腺",
+      "group": "organs",
+      "source": "Thyroid gland",
+      "dynamic": false
+    },
+    {
+      "name": "Mandible_Blood",
+      "label": "下颌骨",
+      "group": "bones",
+      "source": "Mandible",
+      "dynamic": false
+    },
+    {
+      "name": "Hyoid bone_Blood",
+      "label": "舌骨",
+      "group": "bones",
+      "source": "Hyoid bone",
+      "dynamic": false
+    },
+    {
+      "name": "Atlas (C1)_Blood",
+      "label": "寰椎",
+      "group": "bones",
+      "source": "Atlas (C1)",
+      "dynamic": false
+    },
+    {
+      "name": "Axis (C2)_Blood",
+      "label": "枢椎",
+      "group": "bones",
+      "source": "Axis (C2)",
+      "dynamic": false
+    },
+    {
+      "name": "Vertebra C3_Blood",
+      "label": "第3颈椎",
+      "group": "bones",
+      "source": "Vertebra C3",
+      "dynamic": false
+    },
+    {
+      "name": "Vertebra C4_Blood",
+      "label": "第4颈椎",
+      "group": "bones",
+      "source": "Vertebra C4",
+      "dynamic": false
+    },
+    {
+      "name": "Vertebra C5_Blood",
+      "label": "第5颈椎",
+      "group": "bones",
+      "source": "Vertebra C5",
+      "dynamic": false
+    },
+    {
+      "name": "Vertebra C6_Blood",
+      "label": "第6颈椎",
+      "group": "bones",
+      "source": "Vertebra C6",
+      "dynamic": false
+    },
+    {
+      "name": "Vertebra C7_Blood",
+      "label": "第7颈椎",
+      "group": "bones",
+      "source": "Vertebra C7",
+      "dynamic": false
+    },
+    {
+      "name": "Internal jugular vein.l_Blood",
+      "label": "颈内静脉",
+      "group": "veins",
+      "source": "Internal jugular vein.l",
+      "dynamic": false
+    },
+    {
+      "name": "Vagus nerve (X).l_Blood",
+      "label": "迷走神经",
+      "group": "nerves",
+      "source": "Vagus nerve (X).l",
+      "dynamic": false
+    },
+    {
+      "name": "Facial artery.l_Blood",
+      "label": "面动脉近端",
+      "group": "arteries",
+      "source": "Facial artery.l",
+      "dynamic": false
+    },
+    {
+      "name": "Carotid_L",
+      "label": "左侧颈动脉",
+      "group": "arteries",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": true
+    },
+    {
+      "name": "Fascia_fibre_00",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_01",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_02",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_03",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_04",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_05",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_06",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_07",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_08",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_09",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_10",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_11",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_12",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_13",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_14",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_15",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_16",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_17",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_18",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_19",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_20",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Fascia_fibre_21",
+      "label": "结缔组织纤维",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_00",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_01",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_02",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_03",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_04",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_05",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_06",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_07",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_08",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_09",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_10",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_11",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_12",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_13",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_14",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_15",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_16",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_17",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_18",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_19",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_20",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_21",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_22",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_23",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_24",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_25",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_26",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Adipose_context_27",
+      "label": "少量脂肪组织",
+      "group": "fascia",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Longus colli muscle.l_Blood",
+      "label": "颈长肌",
+      "group": "muscles",
+      "source": "Longus colli muscle.l",
+      "dynamic": false
+    },
+    {
+      "name": "Longus capitis muscle.l_Blood",
+      "label": "头长肌",
+      "group": "muscles",
+      "source": "Longus capitis muscle.l",
+      "dynamic": false
+    },
+    {
+      "name": "Scalenus anterior muscle.l_Blood",
+      "label": "前斜角肌",
+      "group": "muscles",
+      "source": "Scalenus anterior muscle.l",
+      "dynamic": false
+    },
+    {
+      "name": "Scalenus medius muscle.l_Blood",
+      "label": "中斜角肌",
+      "group": "muscles",
+      "source": "Scalenus medius muscle.l",
+      "dynamic": false
+    },
+    {
+      "name": "Head_brain_left_head",
+      "label": "脑组织",
+      "group": "brain",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_brain_right_head",
+      "label": "脑组织",
+      "group": "brain",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_artery_left_head",
+      "label": "头颈动脉网络（静态）",
+      "group": "arteries",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_artery_right_head",
+      "label": "头颈动脉网络（静态）",
+      "group": "arteries",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_vein_left_head",
+      "label": "头颈静脉网络（静态）",
+      "group": "veins",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_vein_right_head",
+      "label": "头颈静脉网络（静态）",
+      "group": "veins",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_artery_midline_head",
+      "label": "头颈动脉网络（静态）",
+      "group": "arteries",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_vein_left_neck",
+      "label": "头颈静脉网络（静态）",
+      "group": "veins",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_vein_right_neck",
+      "label": "头颈静脉网络（静态）",
+      "group": "veins",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_vein_midline_head",
+      "label": "头颈静脉网络（静态）",
+      "group": "veins",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_artery_left_neck",
+      "label": "头颈动脉网络（静态）",
+      "group": "arteries",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_artery_right_neck",
+      "label": "头颈动脉网络（静态）",
+      "group": "arteries",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_muscle_left_neck",
+      "label": "头面部与颈部肌肉",
+      "group": "muscles",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_muscle_right_neck",
+      "label": "头面部与颈部肌肉",
+      "group": "muscles",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_brain_midline_head",
+      "label": "脑组织",
+      "group": "brain",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_cornea_left_head",
+      "label": "眼球",
+      "group": "eyes",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_cornea_right_head",
+      "label": "眼球",
+      "group": "eyes",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_muscle_left_head",
+      "label": "头面部与颈部肌肉",
+      "group": "muscles",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_muscle_right_head",
+      "label": "头面部与颈部肌肉",
+      "group": "muscles",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_bone_midline_head",
+      "label": "颅骨与牙齿",
+      "group": "bones",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_bone_left_head",
+      "label": "颅骨与牙齿",
+      "group": "bones",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_bone_right_head",
+      "label": "颅骨与牙齿",
+      "group": "bones",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_iris_left_head",
+      "label": "眼球",
+      "group": "eyes",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_iris_right_head",
+      "label": "眼球",
+      "group": "eyes",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_bone_left_neck",
+      "label": "颅骨与牙齿",
+      "group": "bones",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_bone_right_neck",
+      "label": "颅骨与牙齿",
+      "group": "bones",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_artery_midline_neck",
+      "label": "头颈动脉网络（静态）",
+      "group": "arteries",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_organ_left_head",
+      "label": "头面部软组织",
+      "group": "organs",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_organ_right_head",
+      "label": "头面部软组织",
+      "group": "organs",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_sclera_left_head",
+      "label": "眼球",
+      "group": "eyes",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_sclera_right_head",
+      "label": "眼球",
+      "group": "eyes",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_organ_left_neck",
+      "label": "头面部软组织",
+      "group": "organs",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_organ_right_neck",
+      "label": "头面部软组织",
+      "group": "organs",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "name": "Head_organ_midline_neck",
+      "label": "头面部软组织",
+      "group": "organs",
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    }
+  ],
+  "sources": [
+    "Z-Anatomy / BodyParts3D"
+  ],
+  "hotspots": [
+    {
+      "id": "cca",
+      "label": "颈总动脉",
+      "english": "Common carotid artery",
+      "position": [
+        24,
+        -25,
+        3
+      ],
+      "description": "沿颈部上行，在分叉处分为颈内与颈外动脉。示例尺寸以此处为准。"
+    },
+    {
+      "id": "ica",
+      "label": "颈内动脉",
+      "english": "Internal carotid artery",
+      "position": [
+        33,
+        41,
+        1.4
+      ],
+      "description": "向颅底上行，参与脑部供血。颈段通常不发出分支。"
+    },
+    {
+      "id": "eca",
+      "label": "颈外动脉",
+      "english": "External carotid artery",
+      "position": [
+        39,
+        48,
+        3.5
+      ],
+      "description": "发出分支，供应面部、头皮及颈部部分组织。"
+    },
+    {
+      "id": "aca",
+      "label": "脑前动脉",
+      "english": "Anterior cerebral artery · ACA",
+      "position": [
+        5,
+        136,
+        28
+      ],
+      "description": "头部图谱中的脑血管定位。当前保持静态；本版仅演示左侧颈部颈动脉搏动。"
+    },
+    {
+      "id": "mca",
+      "label": "脑中动脉",
+      "english": "Middle cerebral artery · MCA",
+      "position": [
+        35,
+        136,
+        18
+      ],
+      "description": "头部图谱中的脑血管定位。当前保持静态；本版仅演示左侧颈部颈动脉搏动。"
+    }
+  ],
+  "scope": "Bilateral head and neck anatomy; only the reconstructed left cervical carotid segment pulsates. Cranial and other atlas vessels remain static.",
+  "tissue_context": {
+    "muscle_texture": "AI-generated tissue albedo, existing anatomical mesh retained",
+    "SCM_retraction_mm": 18,
+    "fascia_and_fat": "Illustrative modeled context; not image segmentation",
+    "source_atlas_tissues": [
+      "Sternocleidomastoid muscle.l",
+      "Sternohyoid muscle.l",
+      "Omohyoid muscle.l",
+      "Thyrohyoid muscle.l",
+      "Trachea",
+      "Thyroid gland",
+      "Thyroid cartilage",
+      "Vagus nerve (X).l"
+    ],
+    "IJV_retraction_mm": {
+      "lateral": 6,
+      "posterior": 3
+    }
+  },
+  "cameraPresets": [
+    {
+      "position": [
+        0.38,
+        0.19,
+        0.85
+      ],
+      "target": [
+        0,
+        0.085,
+        0.004
+      ]
+    },
+    {
+      "position": [
+        0.22,
+        0.025,
+        0.25
+      ],
+      "target": [
+        0.026,
+        0.005,
+        0
+      ]
+    },
+    {
+      "position": [
+        0.18,
+        0.055,
+        0.095
+      ],
+      "target": [
+        0.032,
+        0.028,
+        0.003
+      ]
+    },
+    {
+      "position": [
+        0.102,
+        -0.022,
+        0.06
+      ],
+      "target": [
+        0.025,
+        -0.025,
+        0.002
+      ]
+    },
+    {
+      "position": [
+        0.09,
+        0.025,
+        0.09
+      ],
+      "target": [
+        0.025,
+        -0.028,
+        0.002
+      ]
+    },
+    {
+      "position": [
+        0.28,
+        0.245,
+        0.36
+      ],
+      "target": [
+        0,
+        0.15,
+        -0.008
+      ]
+    }
+  ],
+  "stillViews": [
+    [
+      "01_overview",
+      [
+        0.32,
+        -0.7,
+        0.16
+      ],
+      [
+        0,
+        0.004,
+        0.085
+      ],
+      0.8,
+      [],
+      0
+    ],
+    [
+      "02_bifurcation",
+      [
+        0.18,
+        -0.055,
+        0.06
+      ],
+      [
+        0.032,
+        -0.003,
+        0.023
+      ],
+      0.145,
+      [
+        "muscles",
+        "bones",
+        "veins",
+        "brain",
+        "eyes"
+      ],
+      0.22
+    ],
+    [
+      "03_cross_section",
+      [
+        0.1,
+        -0.1,
+        0.1
+      ],
+      [
+        0.024,
+        -0.004,
+        -0.028
+      ],
+      0.08,
+      [
+        "muscles",
+        "bones",
+        "veins",
+        "brain",
+        "eyes",
+        "organs",
+        "nerves",
+        "fascia"
+      ],
+      0.22
+    ]
+  ],
+  "head_source_structures": [
+    {
+      "key": "h000",
+      "name": " Posterior transverse collateral sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 102,
+      "triangles": 184,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h001",
+      "name": " Posterior transverse collateral sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 102,
+      "triangles": 184,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h002",
+      "name": "Accessory branch of middle meningeal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 410,
+      "triangles": 800,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h003",
+      "name": "Accessory branch of middle meningeal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 410,
+      "triangles": 800,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h004",
+      "name": "Angular artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 3350,
+      "triangles": 6560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h005",
+      "name": "Angular artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 3350,
+      "triangles": 6560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h006",
+      "name": "Angular gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 759,
+      "triangles": 1511,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h007",
+      "name": "Angular gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 759,
+      "triangles": 1511,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h008",
+      "name": "Angular vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 1220,
+      "triangles": 2400,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h009",
+      "name": "Angular vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 1220,
+      "triangles": 2400,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h012",
+      "name": "Anterior cerebral artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 250,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h013",
+      "name": "Anterior communicating artery",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 55,
+      "triangles": 106,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h014",
+      "name": "Anterior deep temporal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1150,
+      "triangles": 2240,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h015",
+      "name": "Anterior deep temporal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1150,
+      "triangles": 2240,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h016",
+      "name": "Anterior division of retromandibular vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 170,
+      "triangles": 320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h017",
+      "name": "Anterior division of retromandibular vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 170,
+      "triangles": 320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h018",
+      "name": "Anterior ethmoidal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1050,
+      "triangles": 2080,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h019",
+      "name": "Anterior ethmoidal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1050,
+      "triangles": 2080,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h020",
+      "name": "Anterior inferior cerebellar artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1290,
+      "triangles": 2560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h021",
+      "name": "Anterior inferior cerebellar artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1290,
+      "triangles": 2560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h022",
+      "name": "Anterior intercavernous sinus",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 170,
+      "triangles": 320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h023",
+      "name": "Anterior occipital sulcus*.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 184,
+      "triangles": 364,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h024",
+      "name": "Anterior occipital sulcus*.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 184,
+      "triangles": 364,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h025",
+      "name": "Anterior quadrangular lobule.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 3270,
+      "triangles": 6520,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h026",
+      "name": "Anterior quadrangular lobule.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 3270,
+      "triangles": 6520,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h027",
+      "name": "Anterior septal branches of anterior ethmoidal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 810,
+      "triangles": 1600,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h028",
+      "name": "Anterior septal branches of anterior ethmoidal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 810,
+      "triangles": 1600,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h029",
+      "name": "Anterior spinal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 490,
+      "triangles": 960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h030",
+      "name": "Anterior spinal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 490,
+      "triangles": 960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h031",
+      "name": "Anterior temporal branch.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2920,
+      "triangles": 5760,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h032",
+      "name": "Anterior temporal branch.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2920,
+      "triangles": 5760,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h033",
+      "name": "Artery of central sulcus.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1290,
+      "triangles": 2560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h034",
+      "name": "Artery of central sulcus.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1290,
+      "triangles": 2560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h035",
+      "name": "Artery of precentral sulcus.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 3520,
+      "triangles": 6880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h036",
+      "name": "Artery of precentral sulcus.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 3520,
+      "triangles": 6880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h037",
+      "name": "Artery of pterygoid canal.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 410,
+      "triangles": 800,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h038",
+      "name": "Artery of pterygoid canal.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 410,
+      "triangles": 800,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h039",
+      "name": "Ascending pharyngeal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1710,
+      "triangles": 3360,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h040",
+      "name": "Ascending pharyngeal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1710,
+      "triangles": 3360,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h041",
+      "name": "Basilar artery",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 250,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h042",
+      "name": "Basilar venous plexus",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 28386,
+      "triangles": 56192,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h043",
+      "name": "Biventral lobule.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 4464,
+      "triangles": 8902,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h044",
+      "name": "Biventral lobule.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 4464,
+      "triangles": 8902,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h045",
+      "name": "Branch to angular gyrus.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 250,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h046",
+      "name": "Branch to angular gyrus.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 250,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h047",
+      "name": "Buccal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 410,
+      "triangles": 800,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h048",
+      "name": "Buccal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 410,
+      "triangles": 800,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h049",
+      "name": "Bucinator.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 444,
+      "triangles": 884,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h052",
+      "name": "Bucinator.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 444,
+      "triangles": 884,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h053",
+      "name": "Calcarine sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 437,
+      "triangles": 872,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h054",
+      "name": "Calcarine sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 437,
+      "triangles": 872,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h055",
+      "name": "Callosomarginal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 4220,
+      "triangles": 8320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h056",
+      "name": "Callosomarginal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 4220,
+      "triangles": 8320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h057",
+      "name": "Cavernous sinus.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 4962,
+      "triangles": 9728,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h058",
+      "name": "Cavernous sinus.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 4962,
+      "triangles": 9728,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h059",
+      "name": "Central lobule",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 505,
+      "triangles": 1006,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h060",
+      "name": "Central retinal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 58380,
+      "triangles": 115200,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h061",
+      "name": "Central retinal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 58380,
+      "triangles": 115200,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h062",
+      "name": "Central sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 722,
+      "triangles": 1440,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h063",
+      "name": "Central sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 722,
+      "triangles": 1440,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h064",
+      "name": "Cingulate gyrus (Posteroventral part*).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 153,
+      "triangles": 298,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h065",
+      "name": "Cingulate gyrus (Posteroventral part*).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 153,
+      "triangles": 298,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h066",
+      "name": "Cingulate gyrus and sulcus (Middle anterior part).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 370,
+      "triangles": 736,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h067",
+      "name": "Cingulate gyrus and sulcus (Middle anterior part).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 370,
+      "triangles": 736,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h068",
+      "name": "Cingulate gyrus and sulcus (Middle posterior part).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 302,
+      "triangles": 600,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h069",
+      "name": "Cingulate gyrus and sulcus (Middle posterior part).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 302,
+      "triangles": 600,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h070",
+      "name": "Cingulate gyrus and sulcus (Posterior dorsal part).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 207,
+      "triangles": 410,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h071",
+      "name": "Cingulate gyrus and sulcus (Posterior dorsal part).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 207,
+      "triangles": 410,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h072",
+      "name": "Cingulate sulcus (Marginal part*).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 274,
+      "triangles": 544,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h073",
+      "name": "Cingulate sulcus (Marginal part*).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 274,
+      "triangles": 544,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h074",
+      "name": "Circular sulcus of insula.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 401,
+      "triangles": 798,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h075",
+      "name": "Circular sulcus of insula.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 401,
+      "triangles": 798,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h076",
+      "name": "Collateral sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 575,
+      "triangles": 1142,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h077",
+      "name": "Collateral sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 575,
+      "triangles": 1142,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h078",
+      "name": "Common facial vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 170,
+      "triangles": 320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h079",
+      "name": "Common facial vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 170,
+      "triangles": 320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h080",
+      "name": "Cornea.l",
+      "group": "eyes",
+      "kind": "cornea",
+      "vertices": 1346,
+      "triangles": 2688,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h081",
+      "name": "Cornea.r",
+      "group": "eyes",
+      "kind": "cornea",
+      "vertices": 1346,
+      "triangles": 2688,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h082",
+      "name": "Corrugator supercilii.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 141,
+      "triangles": 278,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h083",
+      "name": "Corrugator supercilii.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 141,
+      "triangles": 278,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h084",
+      "name": "Culmen",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1194,
+      "triangles": 2378,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h085",
+      "name": "Cuneus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 475,
+      "triangles": 946,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h086",
+      "name": "Cuneus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 475,
+      "triangles": 946,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h087",
+      "name": "Declive",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1067,
+      "triangles": 2125,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h088",
+      "name": "Deep part of masseter.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 497,
+      "triangles": 994,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h089",
+      "name": "Deep part of masseter.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 497,
+      "triangles": 994,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h090",
+      "name": "Depressor anguli oris.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 299,
+      "triangles": 594,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h091",
+      "name": "Depressor anguli oris.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 299,
+      "triangles": 594,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h092",
+      "name": "Depressor labii inferioris.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 418,
+      "triangles": 832,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h093",
+      "name": "Depressor labii inferioris.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 418,
+      "triangles": 832,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h094",
+      "name": "Depressor septi nasi.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 140,
+      "triangles": 276,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h097",
+      "name": "Depressor septi nasi.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 140,
+      "triangles": 276,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h098",
+      "name": "Descending palatine artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 970,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h099",
+      "name": "Descending palatine artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 970,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h100",
+      "name": "Distal lateral striate branches.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2650,
+      "triangles": 5120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h101",
+      "name": "Distal lateral striate branches.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2650,
+      "triangles": 5120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h102",
+      "name": "Ethmoid bone",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 5082,
+      "triangles": 10130,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h103",
+      "name": "External carotid artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 490,
+      "triangles": 960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h104",
+      "name": "External jugular vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 570,
+      "triangles": 1120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h105",
+      "name": "External jugular vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 570,
+      "triangles": 1120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h106",
+      "name": "Facial artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 79,
+      "triangles": 136,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h107",
+      "name": "Facial artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 730,
+      "triangles": 1440,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h108",
+      "name": "Facial vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 970,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h109",
+      "name": "Facial vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 970,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h110",
+      "name": "Flocculus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1869,
+      "triangles": 3660,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h111",
+      "name": "Flocculus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1869,
+      "triangles": 3660,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h112",
+      "name": "Folium of vermis",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 410,
+      "triangles": 812,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h113",
+      "name": "Frontal bone",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 3902,
+      "triangles": 7776,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h114",
+      "name": "Frontal branch of superficial temporal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1290,
+      "triangles": 2560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h115",
+      "name": "Frontal branch of superficial temporal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1290,
+      "triangles": 2560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h116",
+      "name": "Frontal branches of callosomarginal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 570,
+      "triangles": 1120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h117",
+      "name": "Frontal branches of callosomarginal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 570,
+      "triangles": 1120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h118",
+      "name": "Frontalis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 2933,
+      "triangles": 5874,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h121",
+      "name": "Frontalis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 2933,
+      "triangles": 5874,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h122",
+      "name": "Genioglossus muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 1875,
+      "triangles": 3746,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h123",
+      "name": "Genioglossus muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 1875,
+      "triangles": 3746,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h124",
+      "name": "Gracile lobule.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 3488,
+      "triangles": 6961,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h125",
+      "name": "Gracile lobule.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 3488,
+      "triangles": 6961,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h126",
+      "name": "Greater palatine artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 570,
+      "triangles": 1120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h127",
+      "name": "Greater palatine artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 570,
+      "triangles": 1120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h128",
+      "name": "Hyoglossus muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 714,
+      "triangles": 1424,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h129",
+      "name": "Hyoglossus muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 714,
+      "triangles": 1424,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h130",
+      "name": "Inferior alveolar artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1450,
+      "triangles": 2880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h131",
+      "name": "Inferior alveolar artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1450,
+      "triangles": 2880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h132",
+      "name": "Inferior head of lateral pterygoid muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 164,
+      "triangles": 326,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h133",
+      "name": "Inferior head of lateral pterygoid muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 164,
+      "triangles": 326,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h134",
+      "name": "Inferior labial artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 650,
+      "triangles": 1280,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h135",
+      "name": "Inferior labial artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 650,
+      "triangles": 1280,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h136",
+      "name": "Inferior labial veins.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 1710,
+      "triangles": 3360,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h137",
+      "name": "Inferior labial veins.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 1710,
+      "triangles": 3360,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h138",
+      "name": "Inferior nasal concha bone.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 238,
+      "triangles": 476,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h139",
+      "name": "Inferior nasal concha bone.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 238,
+      "triangles": 476,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h140",
+      "name": "Inferior oblique muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 576,
+      "triangles": 1148,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h141",
+      "name": "Inferior oblique muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 576,
+      "triangles": 1148,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h142",
+      "name": "Inferior occipital gyrus and sulcus*.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 449,
+      "triangles": 894,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h143",
+      "name": "Inferior occipital gyrus and sulcus*.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 449,
+      "triangles": 894,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h144",
+      "name": "Inferior ophthalmic vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 250,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h145",
+      "name": "Inferior ophthalmic vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 250,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h146",
+      "name": "Inferior petrosal sinus.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 490,
+      "triangles": 960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h147",
+      "name": "Inferior petrosal sinus.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 490,
+      "triangles": 960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h148",
+      "name": "Inferior rectus muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 870,
+      "triangles": 1736,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h149",
+      "name": "Inferior rectus muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 870,
+      "triangles": 1736,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h150",
+      "name": "Inferior sagittal sinus",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 970,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h151",
+      "name": "Inferior semilunar lobule.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 3901,
+      "triangles": 7787,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h152",
+      "name": "Inferior semilunar lobule.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 3901,
+      "triangles": 7787,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h153",
+      "name": "Inferior temporal gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 750,
+      "triangles": 1498,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h154",
+      "name": "Inferior temporal gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 750,
+      "triangles": 1498,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h155",
+      "name": "Infra-orbital artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 330,
+      "triangles": 640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h156",
+      "name": "Infra-orbital artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 330,
+      "triangles": 640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h157",
+      "name": "Insula (Subcentral gyrus and ant. and post. sulci*).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 372,
+      "triangles": 740,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h158",
+      "name": "Insula (Subcentral gyrus and ant. and post. sulci*).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 372,
+      "triangles": 740,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h159",
+      "name": "Insular branches of middle cerebral artery (M2).r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 500,
+      "triangles": 960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h160",
+      "name": "Internal carotid artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 810,
+      "triangles": 1600,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h161",
+      "name": "Internal jugular vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 319,
+      "triangles": 616,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h162",
+      "name": "Internal jugular vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 970,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h163",
+      "name": "Iris.l",
+      "group": "eyes",
+      "kind": "iris",
+      "vertices": 1734,
+      "triangles": 3248,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h164",
+      "name": "Iris.r",
+      "group": "eyes",
+      "kind": "iris",
+      "vertices": 1734,
+      "triangles": 3248,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h165",
+      "name": "Lacrimal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1230,
+      "triangles": 2400,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h166",
+      "name": "Lacrimal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1230,
+      "triangles": 2400,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h167",
+      "name": "Lacrimal bone.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 296,
+      "triangles": 588,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h168",
+      "name": "Lacrimal bone.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 296,
+      "triangles": 588,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h169",
+      "name": "Lat_Fis-ant-Horizont.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 89,
+      "triangles": 174,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h170",
+      "name": "Lat_Fis-ant-Horizont.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 89,
+      "triangles": 174,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h171",
+      "name": "Lat_Fis-ant-Vertical.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 99,
+      "triangles": 194,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h172",
+      "name": "Lat_Fis-ant-Vertical.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 99,
+      "triangles": 194,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h173",
+      "name": "Lat_Fis-post.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 242,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h174",
+      "name": "Lat_Fis-post.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 242,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h175",
+      "name": "Lateral frontobasal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1620,
+      "triangles": 3200,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h176",
+      "name": "Lateral frontobasal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1620,
+      "triangles": 3200,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h177",
+      "name": "Lateral occipital artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1210,
+      "triangles": 2400,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h178",
+      "name": "Lateral occipital artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1210,
+      "triangles": 2400,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h179",
+      "name": "Lateral occipital gyrus (Middle occipital gyrus*).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 429,
+      "triangles": 854,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h180",
+      "name": "Lateral occipital gyrus (Middle occipital gyrus*).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 429,
+      "triangles": 854,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h181",
+      "name": "Lateral occipitotemporal gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 470,
+      "triangles": 866,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h182",
+      "name": "Lateral occipitotemporal gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 470,
+      "triangles": 866,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h183",
+      "name": "Lateral pontine branches of basilar artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 980,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h184",
+      "name": "Lateral pontine branches of basilar artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 980,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h189",
+      "name": "Lateral rectus muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 802,
+      "triangles": 1600,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h190",
+      "name": "Lateral rectus muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 802,
+      "triangles": 1600,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h191",
+      "name": "Levator anguli oris.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 165,
+      "triangles": 330,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h194",
+      "name": "Levator anguli oris.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 165,
+      "triangles": 330,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h195",
+      "name": "Levator labii superioris.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 272,
+      "triangles": 540,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h198",
+      "name": "Levator labii superioris.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 272,
+      "triangles": 540,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h199",
+      "name": "Levator nasolabialis.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 88,
+      "triangles": 172,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h202",
+      "name": "Levator nasolabialis.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 88,
+      "triangles": 172,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h203",
+      "name": "Levator palpebrae superioris.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 1079,
+      "triangles": 2152,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h204",
+      "name": "Levator palpebrae superioris.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 1079,
+      "triangles": 2152,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h205",
+      "name": "Lingual gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 841,
+      "triangles": 1658,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h206",
+      "name": "Lingual gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 841,
+      "triangles": 1658,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h207",
+      "name": "Lingual vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 330,
+      "triangles": 640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h208",
+      "name": "Lingual vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 330,
+      "triangles": 640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h209",
+      "name": "Lingula of cerebellum",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 530,
+      "triangles": 1028,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h210",
+      "name": "Longissimus capitis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 785,
+      "triangles": 1574,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h211",
+      "name": "Longissimus capitis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 785,
+      "triangles": 1574,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h214",
+      "name": "Longus capitis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 988,
+      "triangles": 1980,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h215",
+      "name": "Lower canine.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 640,
+      "triangles": 1276,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h216",
+      "name": "Lower canine.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 640,
+      "triangles": 1276,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h217",
+      "name": "Lower first molar tooth.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 2260,
+      "triangles": 4508,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h218",
+      "name": "Lower first molar tooth.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 2260,
+      "triangles": 4508,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h219",
+      "name": "Lower first premolar.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 613,
+      "triangles": 1222,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h220",
+      "name": "Lower first premolar.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 613,
+      "triangles": 1222,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h221",
+      "name": "Lower lateral incisor.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 522,
+      "triangles": 1040,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h222",
+      "name": "Lower lateral incisor.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 522,
+      "triangles": 1040,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h223",
+      "name": "Lower medial incisor.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 494,
+      "triangles": 984,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h224",
+      "name": "Lower medial incisor.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 494,
+      "triangles": 984,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h225",
+      "name": "Lower second molar tooth.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 840,
+      "triangles": 1676,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h226",
+      "name": "Lower second molar tooth.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 840,
+      "triangles": 1676,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h227",
+      "name": "Lower second premolar.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 592,
+      "triangles": 1180,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h228",
+      "name": "Lower second premolar.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 592,
+      "triangles": 1180,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h229",
+      "name": "Lunate sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 195,
+      "triangles": 382,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h230",
+      "name": "Lunate sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 195,
+      "triangles": 382,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h237",
+      "name": "Maxilla.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 2399,
+      "triangles": 4798,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h238",
+      "name": "Maxilla.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 2399,
+      "triangles": 4798,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h239",
+      "name": "Maxillary artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2730,
+      "triangles": 5280,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h240",
+      "name": "Maxillary artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2730,
+      "triangles": 5280,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h241",
+      "name": "Maxillary veins.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 810,
+      "triangles": 1600,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h242",
+      "name": "Maxillary veins.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 810,
+      "triangles": 1600,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h243",
+      "name": "Medial occipital artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1450,
+      "triangles": 2880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h244",
+      "name": "Medial occipital artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1450,
+      "triangles": 2880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h245",
+      "name": "Medial occipitotemporal gyrus (Parahippocampal*).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 477,
+      "triangles": 858,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h246",
+      "name": "Medial occipitotemporal gyrus (Parahippocampal*).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 477,
+      "triangles": 858,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h247",
+      "name": "Medial pontine branches of basilar artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 660,
+      "triangles": 1280,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h248",
+      "name": "Medial pontine branches of basilar artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 660,
+      "triangles": 1280,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h249",
+      "name": "Medial pterygoid muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 249,
+      "triangles": 496,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h252",
+      "name": "Medial pterygoid muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 249,
+      "triangles": 496,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h253",
+      "name": "Medial rectus muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 628,
+      "triangles": 1252,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h254",
+      "name": "Medial rectus muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 628,
+      "triangles": 1252,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h255",
+      "name": "Medulla oblongata.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 3042,
+      "triangles": 6080,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h256",
+      "name": "Medulla oblongata.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 3042,
+      "triangles": 6080,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h257",
+      "name": "Mentalis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 85,
+      "triangles": 166,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h258",
+      "name": "Mentalis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 85,
+      "triangles": 166,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h259",
+      "name": "Midbrain.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 3049,
+      "triangles": 6092,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h260",
+      "name": "Midbrain.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 3049,
+      "triangles": 6092,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h263",
+      "name": "Middle cerebral artery (M1-segment).r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 410,
+      "triangles": 800,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h264",
+      "name": "Middle cerebral artery (M3 segment).l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1050,
+      "triangles": 2080,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h265",
+      "name": "Middle cerebral artery (M3-segment).r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1050,
+      "triangles": 2080,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h266",
+      "name": "Middle frontal gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1141,
+      "triangles": 2277,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h267",
+      "name": "Middle frontal gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1141,
+      "triangles": 2277,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h268",
+      "name": "Middle meningeal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 410,
+      "triangles": 800,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h269",
+      "name": "Middle meningeal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 410,
+      "triangles": 800,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h270",
+      "name": "Middle temporal gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 657,
+      "triangles": 1312,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h271",
+      "name": "Middle temporal gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 657,
+      "triangles": 1312,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h272",
+      "name": "Mylohyoid branch of inferior alveolar artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 910,
+      "triangles": 1760,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h273",
+      "name": "Mylohyoid branch of inferior alveolar artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 910,
+      "triangles": 1760,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h274",
+      "name": "Nasal bone.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 148,
+      "triangles": 292,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h275",
+      "name": "Nasal bone.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 148,
+      "triangles": 292,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h277",
+      "name": "Nasalis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 352,
+      "triangles": 704,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h280",
+      "name": "Nasalis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 352,
+      "triangles": 704,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h281",
+      "name": "Nodule of vermis",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 512,
+      "triangles": 1012,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h282",
+      "name": "Obliquus inferior capitis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 272,
+      "triangles": 540,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h283",
+      "name": "Obliquus inferior capitis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 272,
+      "triangles": 540,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h284",
+      "name": "Obliquus superior capitis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 325,
+      "triangles": 654,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h287",
+      "name": "Obliquus superior capitis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 325,
+      "triangles": 654,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h288",
+      "name": "Occipital artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 3850,
+      "triangles": 7520,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h289",
+      "name": "Occipital artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 3850,
+      "triangles": 7520,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h290",
+      "name": "Occipital bone",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 3757,
+      "triangles": 7531,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h291",
+      "name": "Occipital pole.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 479,
+      "triangles": 954,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h292",
+      "name": "Occipital pole.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 479,
+      "triangles": 954,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h293",
+      "name": "Occipital sinus",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 330,
+      "triangles": 640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h294",
+      "name": "Occipital vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 1460,
+      "triangles": 2880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h295",
+      "name": "Occipital vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 1460,
+      "triangles": 2880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h296",
+      "name": "Occipitalis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 1297,
+      "triangles": 2602,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h299",
+      "name": "Occipitalis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 1297,
+      "triangles": 2602,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h300",
+      "name": "Occipitotemporal sulcus (Lateral part*).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 245,
+      "triangles": 487,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h301",
+      "name": "Occipitotemporal sulcus (Lateral part*).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 245,
+      "triangles": 487,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h302",
+      "name": "Ophthalmic artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 490,
+      "triangles": 960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h303",
+      "name": "Ophthalmic artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 490,
+      "triangles": 960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h304",
+      "name": "Orbicularis oris muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 940,
+      "triangles": 1880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h305",
+      "name": "Orbicularis oris muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 940,
+      "triangles": 1880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h306",
+      "name": "Orbital gyri (Frontomarginal gyrus and sulcus*).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 330,
+      "triangles": 656,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h307",
+      "name": "Orbital gyri (Frontomarginal gyrus and sulcus*).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 330,
+      "triangles": 656,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h308",
+      "name": "Orbital gyri.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 756,
+      "triangles": 1512,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h309",
+      "name": "Orbital gyri.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 756,
+      "triangles": 1512,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h310",
+      "name": "Orbital part of  inferior frontal gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 95,
+      "triangles": 186,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h311",
+      "name": "Orbital part of  inferior frontal gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 95,
+      "triangles": 186,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h312",
+      "name": "Orbital sulci (H-shaped orbital sulci*).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 383,
+      "triangles": 762,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h313",
+      "name": "Orbital sulci (H-shaped orbital sulci*).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 383,
+      "triangles": 762,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h314",
+      "name": "Orbital sulci (Lateral Orbital sulcus*).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 102,
+      "triangles": 200,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h315",
+      "name": "Orbital sulci (Lateral Orbital sulcus*).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 102,
+      "triangles": 200,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h316",
+      "name": "Orbitofrontal branches of anterior cerebral artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1300,
+      "triangles": 2560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h317",
+      "name": "Orbitofrontal branches of anterior cerebral artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1300,
+      "triangles": 2560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h318",
+      "name": "Palatine bone.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 732,
+      "triangles": 1460,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h319",
+      "name": "Palatine bone.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 732,
+      "triangles": 1460,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h320",
+      "name": "Palatopharyngeus muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 7642,
+      "triangles": 15282,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h321",
+      "name": "Palatopharyngeus muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 7642,
+      "triangles": 15282,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h322",
+      "name": "Paracentral gyrus and sulcus*.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 377,
+      "triangles": 746,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h323",
+      "name": "Paracentral gyrus and sulcus*.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 377,
+      "triangles": 746,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h324",
+      "name": "Parietal bone.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 3443,
+      "triangles": 6886,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h325",
+      "name": "Parietal bone.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 3386,
+      "triangles": 6780,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h326",
+      "name": "Parietal branches of middle cerebral artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1140,
+      "triangles": 2240,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h327",
+      "name": "Parietal branches of middle cerebral artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1140,
+      "triangles": 2240,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h328",
+      "name": "Parieto-occipital artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2350,
+      "triangles": 4640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h329",
+      "name": "Parieto-occipital artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2350,
+      "triangles": 4640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h330",
+      "name": "Peduncle of flocculus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1216,
+      "triangles": 2368,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h331",
+      "name": "Peduncle of flocculus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1216,
+      "triangles": 2368,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h332",
+      "name": "Pericallosal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 9070,
+      "triangles": 17920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h333",
+      "name": "Pericallosal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 9070,
+      "triangles": 17920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h334",
+      "name": "Postcentral arterial branch.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1380,
+      "triangles": 2720,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h335",
+      "name": "Postcentral gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 578,
+      "triangles": 1153,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h336",
+      "name": "Postcentral gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 578,
+      "triangles": 1153,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h337",
+      "name": "Posterior auricular vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 570,
+      "triangles": 1120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h338",
+      "name": "Posterior auricular vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 570,
+      "triangles": 1120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h341",
+      "name": "Posterior cerebral artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 9480,
+      "triangles": 18720,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h342",
+      "name": "Posterior cerebral artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 9480,
+      "triangles": 18720,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h343",
+      "name": "Posterior communicating artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 250,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h344",
+      "name": "Posterior communicating artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 250,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h345",
+      "name": "Posterior deep temporal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1070,
+      "triangles": 2080,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h346",
+      "name": "Posterior deep temporal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1070,
+      "triangles": 2080,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h347",
+      "name": "Posterior division of retromandibular vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 170,
+      "triangles": 320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h348",
+      "name": "Posterior division of retromandibular vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 170,
+      "triangles": 320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h349",
+      "name": "Posterior ethmoidal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 170,
+      "triangles": 320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h350",
+      "name": "Posterior ethmoidal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 170,
+      "triangles": 320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h351",
+      "name": "Posterior inferior cerebellar artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 10610,
+      "triangles": 20960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h352",
+      "name": "Posterior inferior cerebellar artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 10610,
+      "triangles": 20960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h353",
+      "name": "Posterior septal branches of sphenopalatine artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1130,
+      "triangles": 2240,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h354",
+      "name": "Posterior septal branches of sphenopalatine artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1130,
+      "triangles": 2240,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h355",
+      "name": "Posterior superior alveolar artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 730,
+      "triangles": 1440,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h356",
+      "name": "Posterior superior alveolar artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 730,
+      "triangles": 1440,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h357",
+      "name": "Precentral gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 767,
+      "triangles": 1532,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h358",
+      "name": "Precentral gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 767,
+      "triangles": 1532,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h359",
+      "name": "Precuneus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 652,
+      "triangles": 1300,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h360",
+      "name": "Precuneus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 652,
+      "triangles": 1300,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h361",
+      "name": "Procerus muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 273,
+      "triangles": 546,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h362",
+      "name": "Procerus muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 273,
+      "triangles": 546,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h363",
+      "name": "Rectus posterior major capitis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 396,
+      "triangles": 788,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h364",
+      "name": "Rectus posterior major capitis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 396,
+      "triangles": 788,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h365",
+      "name": "Rectus posterior minor capitis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 214,
+      "triangles": 432,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h366",
+      "name": "Rectus posterior minor capitis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 214,
+      "triangles": 432,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h367",
+      "name": "Right common carotid artery",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 250,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h368",
+      "name": "Risorius muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 296,
+      "triangles": 592,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h369",
+      "name": "Risorius muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 296,
+      "triangles": 592,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h370",
+      "name": "Sphenoid bone",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 3650,
+      "triangles": 7308,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h371",
+      "name": "Inferior frontal sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 413,
+      "triangles": 742,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h372",
+      "name": "Inferior frontal sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 413,
+      "triangles": 742,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h373",
+      "name": "Inferior temporal sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 125,
+      "triangles": 246,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h374",
+      "name": "Inferior temporal sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 125,
+      "triangles": 246,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h375",
+      "name": "Intraparietal sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 428,
+      "triangles": 852,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h376",
+      "name": "Intraparietal sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 428,
+      "triangles": 852,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h377",
+      "name": "Long posterior ciliary arteries.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1230,
+      "triangles": 2400,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h378",
+      "name": "Long posterior ciliary arteries.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1230,
+      "triangles": 2400,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h379",
+      "name": "Olfactory sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 275,
+      "triangles": 548,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h380",
+      "name": "Olfactory sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 275,
+      "triangles": 548,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h381",
+      "name": "Opercular part of inferior frontal gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 372,
+      "triangles": 740,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h382",
+      "name": "Opercular part of inferior frontal gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 372,
+      "triangles": 740,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h383",
+      "name": "Orbital part of orbicularis oculi.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 1195,
+      "triangles": 2390,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h384",
+      "name": "Orbital part of orbicularis oculi.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 1195,
+      "triangles": 2390,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h385",
+      "name": "Palpebral part of orbicularis oculi.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 415,
+      "triangles": 830,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h386",
+      "name": "Palpebral part of orbicularis oculi.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 415,
+      "triangles": 830,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h387",
+      "name": "Paracentral sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 338,
+      "triangles": 668,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h388",
+      "name": "Paracentral sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 338,
+      "triangles": 668,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h389",
+      "name": "Parieto-occipital sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 824,
+      "triangles": 1636,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h390",
+      "name": "Parieto-occipital sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 824,
+      "triangles": 1636,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h391",
+      "name": "Parotid gland.l",
+      "group": "organs",
+      "kind": "organ",
+      "vertices": 854,
+      "triangles": 1704,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h392",
+      "name": "Parotid gland.r",
+      "group": "organs",
+      "kind": "organ",
+      "vertices": 854,
+      "triangles": 1704,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h393",
+      "name": "Pons.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 5088,
+      "triangles": 10171,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h394",
+      "name": "Pons.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 5088,
+      "triangles": 10171,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h395",
+      "name": "Postcentral arterial branch.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1380,
+      "triangles": 2720,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h396",
+      "name": "Postcentral sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 595,
+      "triangles": 1189,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h397",
+      "name": "Postcentral sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 595,
+      "triangles": 1189,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h398",
+      "name": "Posterior intercavernous sinus",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 410,
+      "triangles": 800,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h399",
+      "name": "Posterior lateral nasal branches of sphenopalatine artery..l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 4350,
+      "triangles": 8640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h400",
+      "name": "Posterior lateral nasal branches of sphenopalatine artery..r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 4350,
+      "triangles": 8640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h401",
+      "name": "Posterior parietal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2600,
+      "triangles": 5120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h402",
+      "name": "Posterior parietal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2600,
+      "triangles": 5120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h403",
+      "name": "Posterior quadrangular lobule.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1816,
+      "triangles": 3618,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h404",
+      "name": "Posterior quadrangular lobule.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1816,
+      "triangles": 3618,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h405",
+      "name": "Posterior temporal branch.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1220,
+      "triangles": 2400,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h406",
+      "name": "Posterior temporal branch.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1220,
+      "triangles": 2400,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h407",
+      "name": "Precentral sulcus (inferior part)*.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 391,
+      "triangles": 780,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h408",
+      "name": "Precentral sulcus (inferior part)*.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 391,
+      "triangles": 780,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h409",
+      "name": "Precentral sulcus (Superior part)*.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 286,
+      "triangles": 568,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h410",
+      "name": "Precentral sulcus (Superior part)*.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 286,
+      "triangles": 568,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h411",
+      "name": "Prefrontal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1780,
+      "triangles": 3520,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h412",
+      "name": "Prefrontal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1780,
+      "triangles": 3520,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h416",
+      "name": "Proximal lateral striate branches.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2220,
+      "triangles": 4320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h417",
+      "name": "Proximal lateral striate branches.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2220,
+      "triangles": 4320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h418",
+      "name": "Pyramis of vermis",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 593,
+      "triangles": 1182,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h419",
+      "name": "Rectus anterior capitis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 200,
+      "triangles": 396,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h422",
+      "name": "Rectus anterior capitis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 200,
+      "triangles": 396,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h423",
+      "name": "Rectus lateralis capitis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 182,
+      "triangles": 360,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h426",
+      "name": "Rectus lateralis capitis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 182,
+      "triangles": 360,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h431",
+      "name": "Retromandibular vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 170,
+      "triangles": 320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h432",
+      "name": "Retromandibular vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 170,
+      "triangles": 320,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h433",
+      "name": "Sclera.l",
+      "group": "eyes",
+      "kind": "sclera",
+      "vertices": 2305,
+      "triangles": 4544,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h434",
+      "name": "Sclera.r",
+      "group": "eyes",
+      "kind": "sclera",
+      "vertices": 2305,
+      "triangles": 4544,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h435",
+      "name": "Septal branches of posterior ethmoidal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 810,
+      "triangles": 1600,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h436",
+      "name": "Septal branches of posterior ethmoidal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 810,
+      "triangles": 1600,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h437",
+      "name": "Short posterior ciliary arteries.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 740,
+      "triangles": 1440,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h438",
+      "name": "Short posterior ciliary arteries.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 740,
+      "triangles": 1440,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h439",
+      "name": "Sigmoid sinus.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 250,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h440",
+      "name": "Sigmoid sinus.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 250,
+      "triangles": 480,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h443",
+      "name": "Spinalis capitis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 1275,
+      "triangles": 2560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h444",
+      "name": "Spinalis capitis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 1275,
+      "triangles": 2560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h445",
+      "name": "Splenius capitis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 2390,
+      "triangles": 4693,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h446",
+      "name": "Splenius capitis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 2390,
+      "triangles": 4693,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h449",
+      "name": "Sternocleidomastoid muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 2216,
+      "triangles": 4363,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h450",
+      "name": "Straight gyrus (Gyrus rectus).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 256,
+      "triangles": 508,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h451",
+      "name": "Straight gyrus (Gyrus rectus).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 256,
+      "triangles": 508,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h452",
+      "name": "Straight sinus",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 650,
+      "triangles": 1280,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h453",
+      "name": "Submandibular gland.l",
+      "group": "organs",
+      "kind": "organ",
+      "vertices": 198,
+      "triangles": 392,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h454",
+      "name": "Submandibular gland.r",
+      "group": "organs",
+      "kind": "organ",
+      "vertices": 198,
+      "triangles": 392,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h455",
+      "name": "Subparietal sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 283,
+      "triangles": 561,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h456",
+      "name": "Subparietal sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 283,
+      "triangles": 561,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h457",
+      "name": "Sulcus interm_prim-Jensen.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 182,
+      "triangles": 360,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h458",
+      "name": "Sulcus interm_prim-Jensen.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 182,
+      "triangles": 360,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h459",
+      "name": "Superficial part of masseter.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 702,
+      "triangles": 1404,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h460",
+      "name": "Superficial part of masseter.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 702,
+      "triangles": 1404,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h461",
+      "name": "Superficial temporal artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 7420,
+      "triangles": 14560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h462",
+      "name": "Superficial temporal artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 7420,
+      "triangles": 14560,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h463",
+      "name": "Superficial temporal veins.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 980,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h464",
+      "name": "Superficial temporal veins.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 980,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h465",
+      "name": "Superior cerebellar artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 3080,
+      "triangles": 6080,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h466",
+      "name": "Superior cerebellar artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 3080,
+      "triangles": 6080,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h467",
+      "name": "Superior cerebellar peduncle.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 4344,
+      "triangles": 8474,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h468",
+      "name": "Superior cerebellar peduncle.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 4344,
+      "triangles": 8474,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h469",
+      "name": "Superior frontal gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1872,
+      "triangles": 3735,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h470",
+      "name": "Superior frontal gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1872,
+      "triangles": 3735,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h471",
+      "name": "Superior frontal sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 647,
+      "triangles": 1290,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h472",
+      "name": "Superior frontal sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 647,
+      "triangles": 1290,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h473",
+      "name": "Superior head of lateral pterygoid muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 115,
+      "triangles": 226,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h474",
+      "name": "Superior head of lateral pterygoid muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 115,
+      "triangles": 226,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h475",
+      "name": "Superior labial artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 330,
+      "triangles": 640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h476",
+      "name": "Superior labial artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 330,
+      "triangles": 640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h477",
+      "name": "Superior labial vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 330,
+      "triangles": 640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h478",
+      "name": "Superior labial vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 330,
+      "triangles": 640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h479",
+      "name": "Superior oblique muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 877,
+      "triangles": 1750,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h480",
+      "name": "Superior oblique muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 877,
+      "triangles": 1750,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h481",
+      "name": "Superior occipital gyri.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 337,
+      "triangles": 670,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h482",
+      "name": "Superior occipital gyri.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 337,
+      "triangles": 670,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h483",
+      "name": "Superior ophthalmic vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 330,
+      "triangles": 640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h484",
+      "name": "Superior ophthalmic vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 330,
+      "triangles": 640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h485",
+      "name": "Superior parietal lobule.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 603,
+      "triangles": 1199,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h486",
+      "name": "Superior parietal lobule.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 603,
+      "triangles": 1199,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h487",
+      "name": "Superior petrosal sinus.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 490,
+      "triangles": 960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h488",
+      "name": "Superior petrosal sinus.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 490,
+      "triangles": 960,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h489",
+      "name": "Superior rectus muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 644,
+      "triangles": 1284,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h490",
+      "name": "Superior rectus muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 644,
+      "triangles": 1284,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h491",
+      "name": "Superior sagittal sinus",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 1770,
+      "triangles": 3520,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h492",
+      "name": "Superior semilunar lobule.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 4368,
+      "triangles": 8688,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h493",
+      "name": "Superior semilunar lobule.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 4368,
+      "triangles": 8688,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h494",
+      "name": "Superior temporal gyrus (Lateral part).l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 538,
+      "triangles": 1072,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h495",
+      "name": "Superior temporal gyrus (Lateral part).r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 538,
+      "triangles": 1072,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h496",
+      "name": "Superior temporal sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1189,
+      "triangles": 2374,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h497",
+      "name": "Superior temporal sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1189,
+      "triangles": 2374,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h498",
+      "name": "Supra-orbital artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2340,
+      "triangles": 4640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h499",
+      "name": "Supra-orbital artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2340,
+      "triangles": 4640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h500",
+      "name": "Supramarginal gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 756,
+      "triangles": 1510,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h501",
+      "name": "Supramarginal gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 756,
+      "triangles": 1510,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h502",
+      "name": "Supratrochlear artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1640,
+      "triangles": 3200,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h503",
+      "name": "Supratrochlear artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1640,
+      "triangles": 3200,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h504",
+      "name": "Temporal bone.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 7051,
+      "triangles": 14094,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h505",
+      "name": "Temporal bone.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 7051,
+      "triangles": 14094,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h506",
+      "name": "Temporal branches of middle cerebral artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1460,
+      "triangles": 2880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h507",
+      "name": "Temporal branches of middle cerebral artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1460,
+      "triangles": 2880,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h508",
+      "name": "Temporal plane.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 280,
+      "triangles": 556,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h509",
+      "name": "Temporal plane.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 280,
+      "triangles": 556,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h510",
+      "name": "Temporal pole.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 274,
+      "triangles": 523,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h511",
+      "name": "Temporal pole.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 274,
+      "triangles": 523,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h512",
+      "name": "Temporalis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 5126,
+      "triangles": 10260,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h521",
+      "name": "Temporalis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 5126,
+      "triangles": 10260,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h522",
+      "name": "Temporo-occipital branch.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2350,
+      "triangles": 4640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h523",
+      "name": "Temporo-occipital branch.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 2350,
+      "triangles": 4640,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h524",
+      "name": "Temporoparietalis muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 5974,
+      "triangles": 11972,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h525",
+      "name": "Temporoparietalis muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 5974,
+      "triangles": 11972,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h526",
+      "name": "Tongue",
+      "group": "organs",
+      "kind": "organ",
+      "vertices": 343,
+      "triangles": 682,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h527",
+      "name": "Tonsil of cerebellum.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1821,
+      "triangles": 3638,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h528",
+      "name": "Tonsil of cerebellum.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1821,
+      "triangles": 3638,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h529",
+      "name": "Transverse facial artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1130,
+      "triangles": 2240,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h530",
+      "name": "Transverse facial artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1130,
+      "triangles": 2240,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h531",
+      "name": "Transverse frontopolar gyrus and sulcus*.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 123,
+      "triangles": 242,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h532",
+      "name": "Transverse frontopolar gyrus and sulcus*.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 123,
+      "triangles": 242,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h533",
+      "name": "Transverse occipital sulcus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 345,
+      "triangles": 686,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h534",
+      "name": "Transverse occipital sulcus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 345,
+      "triangles": 686,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h535",
+      "name": "Transverse sinus.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 570,
+      "triangles": 1120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h536",
+      "name": "Transverse sinus.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 570,
+      "triangles": 1120,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h537",
+      "name": "Transverse temporal gyri.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 119,
+      "triangles": 234,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h538",
+      "name": "Transverse temporal gyri.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 119,
+      "triangles": 234,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h539",
+      "name": "Triangular part of inferior frontal gyrus.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 254,
+      "triangles": 504,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h540",
+      "name": "Triangular part of inferior frontal gyrus.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 254,
+      "triangles": 504,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h541",
+      "name": "Tuber of vermis",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 591,
+      "triangles": 1178,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h542",
+      "name": "Upper canine.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 737,
+      "triangles": 1470,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h543",
+      "name": "Upper canine.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 737,
+      "triangles": 1470,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h544",
+      "name": "Upper first molar tooth.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 1090,
+      "triangles": 2176,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h545",
+      "name": "Upper first molar tooth.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 1090,
+      "triangles": 2176,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h546",
+      "name": "Upper first premolar.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 844,
+      "triangles": 1684,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h547",
+      "name": "Upper first premolar.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 844,
+      "triangles": 1684,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h548",
+      "name": "Upper lateral incisor.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 729,
+      "triangles": 1454,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h549",
+      "name": "Upper lateral incisor.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 729,
+      "triangles": 1454,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h550",
+      "name": "Upper medial incisor.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 686,
+      "triangles": 1368,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h551",
+      "name": "Upper medial incisor.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 686,
+      "triangles": 1368,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h552",
+      "name": "Upper second molar tooth.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 924,
+      "triangles": 1844,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h553",
+      "name": "Upper second molar tooth.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 924,
+      "triangles": 1844,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h554",
+      "name": "Upper second premolar.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 779,
+      "triangles": 1554,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h555",
+      "name": "Upper second premolar.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 779,
+      "triangles": 1554,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h556",
+      "name": "Uvula of vermis",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1118,
+      "triangles": 2176,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h557",
+      "name": "Vertebral artery.l",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1370,
+      "triangles": 2720,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h558",
+      "name": "Vertebral artery.r",
+      "group": "arteries",
+      "kind": "artery",
+      "vertices": 1370,
+      "triangles": 2720,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h559",
+      "name": "Vertebral vein.l",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 970,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h560",
+      "name": "Vertebral vein.r",
+      "group": "veins",
+      "kind": "vein",
+      "vertices": 970,
+      "triangles": 1920,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h561",
+      "name": "Vomer",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 514,
+      "triangles": 1022,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h562",
+      "name": "White matter of telencephalon.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 67646,
+      "triangles": 135288,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h563",
+      "name": "White matter of telencephalon.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 67646,
+      "triangles": 135288,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h564",
+      "name": "Wing of central lobule.l",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1585,
+      "triangles": 3144,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h565",
+      "name": "Wing of central lobule.r",
+      "group": "brain",
+      "kind": "brain",
+      "vertices": 1585,
+      "triangles": 3144,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h566",
+      "name": "Zygomatic bone.l",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 666,
+      "triangles": 1328,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h567",
+      "name": "Zygomatic bone.r",
+      "group": "bones",
+      "kind": "bone",
+      "vertices": 666,
+      "triangles": 1328,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h568",
+      "name": "Zygomaticus major muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 397,
+      "triangles": 798,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h569",
+      "name": "Zygomaticus major muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 397,
+      "triangles": 798,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h570",
+      "name": "Zygomaticus minor muscle.l",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 218,
+      "triangles": 432,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    },
+    {
+      "key": "h573",
+      "name": "Zygomaticus minor muscle.r",
+      "group": "muscles",
+      "kind": "muscle",
+      "vertices": 218,
+      "triangles": 432,
+      "source": "Z-Anatomy / BodyParts3D",
+      "dynamic": false
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+ "dims": [
+  142,
+  127,
+  70
+ ],
+ "dtype": "f32",
+ "affine": [
+  [
+   0.5,
+   0,
+   0,
+   -36.0
+  ],
+  [
+   0,
+   0.5,
+   0,
+   2.0
+  ],
+  [
+   0,
+   0,
+   0.5,
+   -11.0
+  ],
+  [
+   0,
+   0,
+   0,
+   1.0
+  ]
+ ],
+ "order": "x-fastest",
+ "components": 3,
+ "component_order": "interleaved (vx, vy, vz per voxel)",
+ "range": [
+  -170.78993225097656,
+  176.59506225585938
+ ],
+ "quantity": "velocity",
+ "units": "cm/s",
+ "provenance": "simulated",
+ "space": "subject:ixi:IXI165",
+ "frames": 10,
+ "times_s": [
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7000000000000001,
+  0.8,
+  0.9,
+  1.0
+ ],
+ "layout": "[frame][z][y][x][component]",
+ "method": "lattice velocity at the listed times of the last cycle, trilinear on a 0.5 mm grid"
+}

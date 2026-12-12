@@ -1,0 +1,7196 @@
+{
+ "format": "ba-hemo-sim-v0/graph",
+ "nodes": [
+  {
+   "id": 0,
+   "name": "RICA0",
+   "xyz": [
+    8.635,
+    30.67,
+    -10.458
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 1,
+   "name": "LICA0",
+   "xyz": [
+    -10.394,
+    30.839,
+    -10.435
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 2,
+   "name": "RPICA0",
+   "xyz": [
+    11.0,
+    8.0,
+    -31.0
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 3,
+   "name": "LPICA0",
+   "xyz": [
+    -9.0,
+    8.0,
+    -31.0
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 4,
+   "name": "VBJ",
+   "xyz": [
+    3.0,
+    15.0,
+    -23.0
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 5,
+   "name": "RPICA1",
+   "xyz": [
+    24.0,
+    -22.0,
+    -36.0
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 6,
+   "name": "LPICA1",
+   "xyz": [
+    -22.0,
+    -22.0,
+    -36.0
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 7,
+   "name": "BA0",
+   "xyz": [
+    4.0,
+    18.5,
+    -9.5
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 8,
+   "name": "LAICA",
+   "xyz": [
+    3.818,
+    20.038,
+    -6.968
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 9,
+   "name": "RAICA",
+   "xyz": [
+    2.421,
+    20.456,
+    -4.516
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 10,
+   "name": "LSCA",
+   "xyz": [
+    -1.47,
+    20.964,
+    0.787
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 11,
+   "name": "RSCA",
+   "xyz": [
+    -2.429,
+    21.263,
+    3.478
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 12,
+   "name": "BAT",
+   "xyz": [
+    -0.5,
+    21.5,
+    5.5
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 13,
+   "name": "LAICA1",
+   "xyz": [
+    -16.0,
+    4.0,
+    -13.0
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 14,
+   "name": "RAICA1",
+   "xyz": [
+    21.0,
+    4.0,
+    -13.0
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 15,
+   "name": "LSCA1",
+   "xyz": [
+    -12.695,
+    6.595,
+    6.801
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 16,
+   "name": "RSCA1",
+   "xyz": [
+    9.248,
+    18.829,
+    6.332
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 17,
+   "name": "LTP",
+   "xyz": [
+    -4.663,
+    22.358,
+    7.385
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 18,
+   "name": "RTP",
+   "xyz": [
+    2.466,
+    21.051,
+    7.534
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 19,
+   "name": "LTP1",
+   "xyz": [
+    -5.0,
+    14.0,
+    18.0
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 20,
+   "name": "RTP1",
+   "xyz": [
+    3.0,
+    13.0,
+    18.0
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 21,
+   "name": "LPCOM_P",
+   "xyz": [
+    -11.5,
+    19.5,
+    11.0
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 22,
+   "name": "RPCOM_P",
+   "xyz": [
+    7.981,
+    19.26,
+    8.5
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 23,
+   "name": "LP2E",
+   "xyz": [
+    -13.839,
+    1.0,
+    17.825
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 24,
+   "name": "RP2E",
+   "xyz": [
+    16.359,
+    6.571,
+    13.927
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 25,
+   "name": "LPO1",
+   "xyz": [
+    -11.508,
+    -24.168,
+    31.576
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 26,
+   "name": "LP3",
+   "xyz": [
+    -11.776,
+    -3.772,
+    16.836
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 27,
+   "name": "LCALC1",
+   "xyz": [
+    -16.54,
+    -38.905,
+    22.381
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 28,
+   "name": "LPT1",
+   "xyz": [
+    -19.804,
+    -18.896,
+    11.001
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 29,
+   "name": "RPO1",
+   "xyz": [
+    15.301,
+    -17.599,
+    30.303
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 30,
+   "name": "RTO1",
+   "xyz": [
+    27.888,
+    -30.378,
+    17.818
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 31,
+   "name": "LOPH",
+   "xyz": [
+    -11.134,
+    46.654,
+    -1.552
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 32,
+   "name": "ROPH",
+   "xyz": [
+    8.418,
+    47.411,
+    -1.264
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 33,
+   "name": "LOPH1",
+   "xyz": [
+    -29.13,
+    65.1,
+    -2.276
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 34,
+   "name": "ROPH1",
+   "xyz": [
+    27.333,
+    64.0,
+    -2.338
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 35,
+   "name": "LPCOM_I",
+   "xyz": [
+    -11.894,
+    36.405,
+    4.837
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 36,
+   "name": "RPCOM_I",
+   "xyz": [
+    9.421,
+    36.529,
+    6.633
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 37,
+   "name": "LACHA",
+   "xyz": [
+    -11.99,
+    36.455,
+    6.185
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 38,
+   "name": "RACHA",
+   "xyz": [
+    10.314,
+    38.146,
+    8.841
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 39,
+   "name": "LACHA1",
+   "xyz": [
+    -22.0,
+    22.0,
+    12.0
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 40,
+   "name": "RACHA1",
+   "xyz": [
+    21.0,
+    24.0,
+    13.0
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 41,
+   "name": "LT",
+   "xyz": [
+    -13.492,
+    36.0,
+    7.824
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 42,
+   "name": "RT",
+   "xyz": [
+    11.496,
+    38.423,
+    10.914
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 43,
+   "name": "LLSA",
+   "xyz": [
+    -23.538,
+    36.505,
+    8.913
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 44,
+   "name": "RLSA",
+   "xyz": [
+    16.221,
+    40.502,
+    10.908
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 45,
+   "name": "LLSA1",
+   "xyz": [
+    -22.0,
+    31.0,
+    22.0
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 46,
+   "name": "RLSA1",
+   "xyz": [
+    17.0,
+    34.0,
+    23.0
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 47,
+   "name": "LB",
+   "xyz": [
+    -38.5,
+    38.686,
+    9.608
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 48,
+   "name": "RB",
+   "xyz": [
+    22.402,
+    43.891,
+    9.58
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 49,
+   "name": "LM2A",
+   "xyz": [
+    -48.324,
+    49.0,
+    20.841
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 50,
+   "name": "LM2P",
+   "xyz": [
+    -43.325,
+    18.333,
+    29.992
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 51,
+   "name": "RM2A",
+   "xyz": [
+    41.438,
+    47.566,
+    20.944
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 52,
+   "name": "RM2P",
+   "xyz": [
+    38.84,
+    21.326,
+    21.174
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 53,
+   "name": "LM3F1",
+   "xyz": [
+    -53.856,
+    45.947,
+    50.799
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 54,
+   "name": "LM3F2",
+   "xyz": [
+    -42.429,
+    61.067,
+    37.621
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 55,
+   "name": "LM3P1",
+   "xyz": [
+    -38.4,
+    -5.42,
+    34.466
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 56,
+   "name": "LM3P2",
+   "xyz": [
+    -59.868,
+    4.983,
+    40.228
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 57,
+   "name": "RM3F1",
+   "xyz": [
+    35.531,
+    26.812,
+    35.672
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 58,
+   "name": "RM3F2",
+   "xyz": [
+    45.44,
+    71.944,
+    45.978
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 59,
+   "name": "RM3P1",
+   "xyz": [
+    36.029,
+    8.41,
+    49.971
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 60,
+   "name": "RM3P2",
+   "xyz": [
+    19.687,
+    -1.707,
+    12.843
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 61,
+   "name": "LJ",
+   "xyz": [
+    -2.5,
+    47.5,
+    13.5
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 62,
+   "name": "RJ",
+   "xyz": [
+    -0.325,
+    46.049,
+    15.108
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 63,
+   "name": "MJ",
+   "xyz": [
+    -1.927,
+    46.774,
+    14.491
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 64,
+   "name": "A2M1",
+   "xyz": [
+    -3.164,
+    47.418,
+    20.253
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 65,
+   "name": "LA2E",
+   "xyz": [
+    -3.758,
+    60.983,
+    16.725
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 66,
+   "name": "RA2E",
+   "xyz": [
+    -1.566,
+    60.937,
+    14.439
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 67,
+   "name": "LFP1",
+   "xyz": [
+    -10.195,
+    91.615,
+    29.09
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 68,
+   "name": "LCM1",
+   "xyz": [
+    0.722,
+    75.968,
+    53.827
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 69,
+   "name": "RPC1",
+   "xyz": [
+    -1.293,
+    25.205,
+    50.14
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 70,
+   "name": "RCM1",
+   "xyz": [
+    -1.777,
+    30.368,
+    62.744
+   ],
+   "kind": "outlet"
+  },
+  {
+   "id": 71,
+   "name": "l-pca-po__j1",
+   "xyz": [
+    -8.965,
+    -23.567,
+    29.876
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 72,
+   "name": "l-m3-p1__j2",
+   "xyz": [
+    -34.49,
+    -5.226,
+    34.702
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 73,
+   "name": "l-pca-temp__j1",
+   "xyz": [
+    -20.73,
+    -16.467,
+    9.786
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 74,
+   "name": "l-m3-p2__j1",
+   "xyz": [
+    -58.518,
+    2.982,
+    38.367
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 75,
+   "name": "r-pca-po__j1",
+   "xyz": [
+    13.142,
+    -15.332,
+    29.044
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 76,
+   "name": "r-m3-p1__j2",
+   "xyz": [
+    35.107,
+    6.312,
+    47.313
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 77,
+   "name": "r-pca-to__j1",
+   "xyz": [
+    25.115,
+    -26.382,
+    18.591
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 78,
+   "name": "r-m3-p2__j1",
+   "xyz": [
+    18.188,
+    2.994,
+    12.761
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 79,
+   "name": "l-frontopolar__j1",
+   "xyz": [
+    -12.61,
+    88.63,
+    28.071
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 80,
+   "name": "l-m3-f2__j1",
+   "xyz": [
+    -44.917,
+    62.05,
+    34.516
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 81,
+   "name": "l-callosomarginal__j1",
+   "xyz": [
+    -2.157,
+    75.181,
+    49.918
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 82,
+   "name": "l-m3-f1__j1",
+   "xyz": [
+    -52.016,
+    45.036,
+    46.981
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 83,
+   "name": "l-callosomarginal__j2",
+   "xyz": [
+    -0.97,
+    78.759,
+    51.334
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 84,
+   "name": "l-m3-p1__j1",
+   "xyz": [
+    -31.905,
+    -6.119,
+    37.409
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 85,
+   "name": "r-pericallosal__j1",
+   "xyz": [
+    -2.098,
+    31.972,
+    51.611
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 86,
+   "name": "r-m3-p1__j1",
+   "xyz": [
+    34.121,
+    4.0,
+    45.057
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 87,
+   "name": "r-callosomarginal__j1",
+   "xyz": [
+    -2.629,
+    40.298,
+    58.063
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 88,
+   "name": "r-m3-f2__j1",
+   "xyz": [
+    47.187,
+    72.616,
+    42.142
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 89,
+   "name": "r-callosomarginal__j2",
+   "xyz": [
+    -2.25,
+    35.658,
+    61.013
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 90,
+   "name": "r-m3-f1__j1",
+   "xyz": [
+    36.289,
+    26.904,
+    31.314
+   ],
+   "kind": "junction"
+  },
+  {
+   "id": 91,
+   "name": "r-ica-cervical:clip",
+   "xyz": [
+    20.549,
+    22.074,
+    -35.744
+   ],
+   "kind": "inlet",
+   "clip": "face planes"
+  },
+  {
+   "id": 92,
+   "name": "l-ica-cervical:clip",
+   "xyz": [
+    -21.207,
+    22.128,
+    -35.72
+   ],
+   "kind": "inlet",
+   "clip": "face planes"
+  },
+  {
+   "id": 93,
+   "name": "r-va-1:clip",
+   "xyz": [
+    23.215,
+    1.514,
+    -45.582
+   ],
+   "kind": "inlet",
+   "clip": "face planes"
+  },
+  {
+   "id": 94,
+   "name": "l-va-1:clip",
+   "xyz": [
+    -22.831,
+    1.515,
+    -45.582
+   ],
+   "kind": "inlet",
+   "clip": "face planes"
+  }
+ ],
+ "segments": [
+  {
+   "id": "r-ica-cervical",
+   "index": 0,
+   "name": "Right ICA, cervical and petrous",
+   "structure": "ba:right-ica",
+   "sn": 91,
+   "tn": 0,
+   "centreline": {
+    "offset": 0,
+    "count": 62
+   },
+   "length_mm": 87.08,
+   "drawn_length_mm": 30.29,
+   "radius_mm": [
+    2.0,
+    2.0
+   ],
+   "cells": [
+    88
+   ],
+   "solver_radius_mm": [
+    2.0
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 800000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 0,
+    "count": 5,
+    "s": [
+     0.0,
+     0.0,
+     0.0,
+     0.2648,
+     1.0
+    ],
+    "cell_s": [
+     0.0,
+     0.0,
+     0.0,
+     0.2648,
+     0.9836
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "clip": {
+    "rule": "drawn only where d + r <= -0.01 mm from the face planes",
+    "cut": "start",
+    "source_span_s": [
+     0.6522,
+     1.0
+    ],
+    "source_points": 175,
+    "points": 62,
+    "end_point_inserted": true,
+    "source_drawn_length_mm": 87.08,
+    "samples_in_cut": [
+     0,
+     1,
+     2
+    ],
+    "samples_in_cut_note": "these samples' cells lie past the clip; they're drawn at it, with their values unchanged"
+   }
+  },
+  {
+   "id": "l-ica-cervical",
+   "index": 1,
+   "name": "Left ICA, cervical and petrous",
+   "structure": "ba:left-ica",
+   "sn": 92,
+   "tn": 1,
+   "centreline": {
+    "offset": 62,
+    "count": 61
+   },
+   "length_mm": 86.11,
+   "drawn_length_mm": 29.96,
+   "radius_mm": [
+    2.0,
+    2.0
+   ],
+   "cells": [
+    87
+   ],
+   "solver_radius_mm": [
+    2.0
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 800000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 5,
+    "count": 5,
+    "s": [
+     0.0,
+     0.0,
+     0.0,
+     0.2567,
+     1.0
+    ],
+    "cell_s": [
+     0.0,
+     0.0,
+     0.0,
+     0.2567,
+     0.9836
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "clip": {
+    "rule": "drawn only where d + r <= -0.01 mm from the face planes",
+    "cut": "start",
+    "source_span_s": [
+     0.6521,
+     1.0
+    ],
+    "source_points": 173,
+    "points": 61,
+    "end_point_inserted": true,
+    "source_drawn_length_mm": 86.11,
+    "samples_in_cut": [
+     0,
+     1,
+     2
+    ],
+    "samples_in_cut_note": "these samples' cells lie past the clip; they're drawn at it, with their values unchanged"
+   }
+  },
+  {
+   "id": "r-va-1",
+   "index": 2,
+   "name": "Right vertebral artery V1\u2013V3",
+   "structure": null,
+   "sn": 93,
+   "tn": 2,
+   "centreline": {
+    "offset": 123,
+    "count": 46
+   },
+   "length_mm": 166.63,
+   "drawn_length_mm": 22.15,
+   "radius_mm": [
+    1.36,
+    1.36
+   ],
+   "cells": [
+    167
+   ],
+   "solver_radius_mm": [
+    1.36
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 800000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 10,
+    "count": 5,
+    "s": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "cell_s": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.9774
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "clip": {
+    "rule": "drawn only where d + r <= -0.01 mm from the face planes",
+    "cut": "start",
+    "source_span_s": [
+     0.8671,
+     1.0
+    ],
+    "source_points": 334,
+    "points": 46,
+    "end_point_inserted": true,
+    "source_drawn_length_mm": 166.63,
+    "samples_in_cut": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "samples_in_cut_note": "these samples' cells lie past the clip; they're drawn at it, with their values unchanged"
+   }
+  },
+  {
+   "id": "l-va-1",
+   "index": 3,
+   "name": "Left vertebral artery V1\u2013V3",
+   "structure": null,
+   "sn": 94,
+   "tn": 3,
+   "centreline": {
+    "offset": 169,
+    "count": 48
+   },
+   "length_mm": 164.19,
+   "drawn_length_mm": 23.09,
+   "radius_mm": [
+    1.36,
+    1.36
+   ],
+   "cells": [
+    165
+   ],
+   "solver_radius_mm": [
+    1.36
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 800000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 15,
+    "count": 5,
+    "s": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "cell_s": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.9787
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "clip": {
+    "rule": "drawn only where d + r <= -0.01 mm from the face planes",
+    "cut": "start",
+    "source_span_s": [
+     0.8593,
+     1.0
+    ],
+    "source_points": 329,
+    "points": 48,
+    "end_point_inserted": true,
+    "source_drawn_length_mm": 164.19,
+    "samples_in_cut": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "samples_in_cut_note": "these samples' cells lie past the clip; they're drawn at it, with their values unchanged"
+   }
+  },
+  {
+   "id": "r-va-4",
+   "index": 4,
+   "name": "Right vertebral artery V4",
+   "structure": null,
+   "sn": 2,
+   "tn": 4,
+   "centreline": {
+    "offset": 217,
+    "count": 28
+   },
+   "length_mm": 13.3,
+   "drawn_length_mm": 13.3,
+   "radius_mm": [
+    1.36,
+    1.36
+   ],
+   "cells": [
+    14
+   ],
+   "solver_radius_mm": [
+    1.36
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 800000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 20,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4643,
+     0.6786,
+     1.0
+    ],
+    "cell_s": [
+     0.0357,
+     0.25,
+     0.4643,
+     0.6786,
+     0.9643
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-va-4",
+   "index": 5,
+   "name": "Left vertebral artery V4",
+   "structure": null,
+   "sn": 3,
+   "tn": 4,
+   "centreline": {
+    "offset": 245,
+    "count": 33
+   },
+   "length_mm": 16.03,
+   "drawn_length_mm": 16.03,
+   "radius_mm": [
+    1.36,
+    1.36
+   ],
+   "cells": [
+    17
+   ],
+   "solver_radius_mm": [
+    1.36
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 800000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 25,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2059,
+     0.4412,
+     0.7353,
+     1.0
+    ],
+    "cell_s": [
+     0.0294,
+     0.2059,
+     0.4412,
+     0.7353,
+     0.9706
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-pica",
+   "index": 6,
+   "name": "Right PICA",
+   "structure": null,
+   "sn": 2,
+   "tn": 5,
+   "centreline": {
+    "offset": 278,
+    "count": 77
+   },
+   "length_mm": 37.87,
+   "drawn_length_mm": 37.87,
+   "radius_mm": [
+    0.7,
+    0.7
+   ],
+   "cells": [
+    38
+   ],
+   "solver_radius_mm": [
+    0.7
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 30,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4868,
+     0.7237,
+     1.0
+    ],
+    "cell_s": [
+     0.0132,
+     0.25,
+     0.4868,
+     0.7237,
+     0.9868
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 12511819314.007769,
+    "R2": 34695312114.56366,
+    "C": 1.4552038626609445e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-post",
+    "territory": "r-pica",
+    "bed_share": 0.14,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "l-pica",
+   "index": 7,
+   "name": "Left PICA",
+   "structure": null,
+   "sn": 3,
+   "tn": 6,
+   "centreline": {
+    "offset": 355,
+    "count": 77
+   },
+   "length_mm": 37.87,
+   "drawn_length_mm": 37.87,
+   "radius_mm": [
+    0.7,
+    0.7
+   ],
+   "cells": [
+    38
+   ],
+   "solver_radius_mm": [
+    0.7
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 35,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4868,
+     0.7237,
+     1.0
+    ],
+    "cell_s": [
+     0.0132,
+     0.25,
+     0.4868,
+     0.7237,
+     0.9868
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 12511819314.007769,
+    "R2": 34695312114.56366,
+    "C": 1.4552038626609445e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-post",
+    "territory": "l-pica",
+    "bed_share": 0.14,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "ba-0",
+   "index": 8,
+   "name": "Basilar artery (proximal, below the TOF slab)",
+   "structure": "ba:basilar-artery",
+   "sn": 4,
+   "tn": 7,
+   "centreline": {
+    "offset": 432,
+    "count": 29
+   },
+   "length_mm": 13.98,
+   "drawn_length_mm": 13.98,
+   "radius_mm": [
+    1.6,
+    1.6
+   ],
+   "cells": [
+    14
+   ],
+   "solver_radius_mm": [
+    1.6
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 40,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4643,
+     0.6786,
+     1.0
+    ],
+    "cell_s": [
+     0.0357,
+     0.25,
+     0.4643,
+     0.6786,
+     0.9643
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "ba-1",
+   "index": 9,
+   "name": "Basilar artery 1",
+   "structure": "ba:basilar-artery",
+   "sn": 7,
+   "tn": 8,
+   "centreline": {
+    "offset": 461,
+    "count": 8
+   },
+   "length_mm": 3.13,
+   "drawn_length_mm": 3.13,
+   "radius_mm": [
+    1.3,
+    1.3
+   ],
+   "cells": [
+    5
+   ],
+   "solver_radius_mm": [
+    1.3
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 45,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1,
+     0.3,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.1,
+     0.1,
+     0.3,
+     0.7,
+     0.9
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "ba-2",
+   "index": 10,
+   "name": "Basilar artery 2",
+   "structure": "ba:basilar-artery",
+   "sn": 8,
+   "tn": 9,
+   "centreline": {
+    "offset": 469,
+    "count": 7
+   },
+   "length_mm": 2.89,
+   "drawn_length_mm": 2.89,
+   "radius_mm": [
+    1.3,
+    1.3
+   ],
+   "cells": [
+    5
+   ],
+   "solver_radius_mm": [
+    1.3
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 50,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1,
+     0.3,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.1,
+     0.1,
+     0.3,
+     0.7,
+     0.9
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "ba-3",
+   "index": 11,
+   "name": "Basilar artery 3",
+   "structure": "ba:basilar-artery",
+   "sn": 9,
+   "tn": 10,
+   "centreline": {
+    "offset": 476,
+    "count": 15
+   },
+   "length_mm": 6.69,
+   "drawn_length_mm": 6.69,
+   "radius_mm": [
+    1.351,
+    1.68
+   ],
+   "cells": [
+    7
+   ],
+   "solver_radius_mm": [
+    1.5005
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 55,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2143,
+     0.5,
+     0.6429,
+     1.0
+    ],
+    "cell_s": [
+     0.0714,
+     0.2143,
+     0.5,
+     0.6429,
+     0.9286
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "ba-4",
+   "index": 12,
+   "name": "Basilar artery 4",
+   "structure": "ba:basilar-artery",
+   "sn": 10,
+   "tn": 11,
+   "centreline": {
+    "offset": 491,
+    "count": 7
+   },
+   "length_mm": 2.9,
+   "drawn_length_mm": 2.9,
+   "radius_mm": [
+    1.735,
+    1.735
+   ],
+   "cells": [
+    5
+   ],
+   "solver_radius_mm": [
+    1.735
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 60,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1,
+     0.3,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.1,
+     0.1,
+     0.3,
+     0.7,
+     0.9
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "ba-5",
+   "index": 13,
+   "name": "Basilar artery 5 (tip)",
+   "structure": "ba:basilar-artery",
+   "sn": 11,
+   "tn": 12,
+   "centreline": {
+    "offset": 498,
+    "count": 8
+   },
+   "length_mm": 3.1,
+   "drawn_length_mm": 3.1,
+   "radius_mm": [
+    1.75,
+    1.75
+   ],
+   "cells": [
+    5
+   ],
+   "solver_radius_mm": [
+    1.7502
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 65,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1,
+     0.3,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.1,
+     0.1,
+     0.3,
+     0.7,
+     0.9
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-aica",
+   "index": 14,
+   "name": "Left AICA",
+   "structure": null,
+   "sn": 8,
+   "tn": 13,
+   "centreline": {
+    "offset": 506,
+    "count": 53
+   },
+   "length_mm": 26.2,
+   "drawn_length_mm": 26.2,
+   "radius_mm": [
+    0.55,
+    0.55
+   ],
+   "cells": [
+    27
+   ],
+   "solver_radius_mm": [
+    0.55
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 70,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2407,
+     0.5,
+     0.7222,
+     1.0
+    ],
+    "cell_s": [
+     0.0185,
+     0.2407,
+     0.5,
+     0.7222,
+     0.9815
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 20746623444.934223,
+    "R2": 61865856555.06578,
+    "C": 8.315450643776825e-12,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-post",
+    "territory": "l-aica",
+    "bed_share": 0.08,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "r-aica",
+   "index": 15,
+   "name": "Right AICA",
+   "structure": null,
+   "sn": 9,
+   "tn": 14,
+   "centreline": {
+    "offset": 559,
+    "count": 53
+   },
+   "length_mm": 26.23,
+   "drawn_length_mm": 26.23,
+   "radius_mm": [
+    0.55,
+    0.55
+   ],
+   "cells": [
+    27
+   ],
+   "solver_radius_mm": [
+    0.55
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 75,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2407,
+     0.5,
+     0.7222,
+     1.0
+    ],
+    "cell_s": [
+     0.0185,
+     0.2407,
+     0.5,
+     0.7222,
+     0.9815
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 20746623444.934223,
+    "R2": 61865856555.06578,
+    "C": 8.315450643776825e-12,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-post",
+    "territory": "r-aica",
+    "bed_share": 0.08,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "l-sca",
+   "index": 16,
+   "name": "Left superior cerebellar artery",
+   "structure": null,
+   "sn": 10,
+   "tn": 15,
+   "centreline": {
+    "offset": 612,
+    "count": 61
+   },
+   "length_mm": 29.64,
+   "drawn_length_mm": 29.64,
+   "radius_mm": [
+    0.9,
+    0.899
+   ],
+   "cells": [
+    30
+   ],
+   "solver_radius_mm": [
+    0.8995
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 80,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4833,
+     0.7167,
+     1.0
+    ],
+    "cell_s": [
+     0.0167,
+     0.25,
+     0.4833,
+     0.7167,
+     0.9833
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 7352770905.442588,
+    "R2": 47722215761.22408,
+    "C": 1.2473175965665237e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-post",
+    "territory": "l-sca",
+    "bed_share": 0.12,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "r-sca",
+   "index": 17,
+   "name": "Right superior cerebellar artery",
+   "structure": null,
+   "sn": 11,
+   "tn": 16,
+   "centreline": {
+    "offset": 673,
+    "count": 27
+   },
+   "length_mm": 12.59,
+   "drawn_length_mm": 12.59,
+   "radius_mm": [
+    0.9,
+    0.79
+   ],
+   "cells": [
+    13
+   ],
+   "solver_radius_mm": [
+    0.842
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 85,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1923,
+     0.4231,
+     0.7308,
+     1.0
+    ],
+    "cell_s": [
+     0.0385,
+     0.1923,
+     0.4231,
+     0.7308,
+     0.9615
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 8462982261.3011465,
+    "R2": 46612004405.365524,
+    "C": 1.2473175965665237e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-post",
+    "territory": "r-sca",
+    "bed_share": 0.12,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "l-p1a",
+   "index": 18,
+   "name": "Left PCA P1 (proximal)",
+   "structure": "ba:left-pca",
+   "sn": 12,
+   "tn": 17,
+   "centreline": {
+    "offset": 700,
+    "count": 13
+   },
+   "length_mm": 5.67,
+   "drawn_length_mm": 5.67,
+   "radius_mm": [
+    1.471,
+    1.471
+   ],
+   "cells": [
+    6
+   ],
+   "solver_radius_mm": [
+    1.4712
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 90,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4167,
+     0.5833,
+     1.0
+    ],
+    "cell_s": [
+     0.0833,
+     0.25,
+     0.4167,
+     0.5833,
+     0.9167
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-p1a",
+   "index": 19,
+   "name": "Right PCA P1 (proximal)",
+   "structure": "ba:right-pca",
+   "sn": 12,
+   "tn": 18,
+   "centreline": {
+    "offset": 713,
+    "count": 9
+   },
+   "length_mm": 3.65,
+   "drawn_length_mm": 3.65,
+   "radius_mm": [
+    1.22,
+    1.22
+   ],
+   "cells": [
+    5
+   ],
+   "solver_radius_mm": [
+    1.2204
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 95,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1,
+     0.3,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.1,
+     0.1,
+     0.3,
+     0.7,
+     0.9
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-thalamoperf",
+   "index": 20,
+   "name": "Left thalamoperforators",
+   "structure": null,
+   "sn": 17,
+   "tn": 19,
+   "centreline": {
+    "offset": 722,
+    "count": 28
+   },
+   "length_mm": 13.52,
+   "drawn_length_mm": 13.51,
+   "radius_mm": [
+    0.45,
+    0.45
+   ],
+   "cells": [
+    14
+   ],
+   "solver_radius_mm": [
+    0.45
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 100,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4643,
+     0.6786,
+     1.0
+    ],
+    "cell_s": [
+     0.0357,
+     0.25,
+     0.4643,
+     0.6786,
+     0.9643
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 31490205072.565998,
+    "R2": 78659768260.76735,
+    "C": 6.236587982832618e-12,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-post",
+    "territory": "l-posterior-choroidal-thalamoperforators",
+    "bed_share": 0.06,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "r-thalamoperf",
+   "index": 21,
+   "name": "Right thalamoperforators",
+   "structure": null,
+   "sn": 18,
+   "tn": 20,
+   "centreline": {
+    "offset": 750,
+    "count": 27
+   },
+   "length_mm": 13.21,
+   "drawn_length_mm": 13.22,
+   "radius_mm": [
+    0.45,
+    0.45
+   ],
+   "cells": [
+    14
+   ],
+   "solver_radius_mm": [
+    0.45
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 105,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4643,
+     0.6786,
+     1.0
+    ],
+    "cell_s": [
+     0.0357,
+     0.25,
+     0.4643,
+     0.6786,
+     0.9643
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 31490205072.565998,
+    "R2": 78659768260.76735,
+    "C": 6.236587982832618e-12,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-post",
+    "territory": "r-posterior-choroidal-thalamoperforators",
+    "bed_share": 0.06,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "l-p1b",
+   "index": 22,
+   "name": "Left PCA P1 (distal)",
+   "structure": "ba:left-pca",
+   "sn": 17,
+   "tn": 21,
+   "centreline": {
+    "offset": 777,
+    "count": 23
+   },
+   "length_mm": 10.49,
+   "drawn_length_mm": 10.49,
+   "radius_mm": [
+    1.173,
+    0.855
+   ],
+   "cells": [
+    11
+   ],
+   "solver_radius_mm": [
+    0.9935
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 110,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2273,
+     0.5,
+     0.6818,
+     1.0
+    ],
+    "cell_s": [
+     0.0455,
+     0.2273,
+     0.5,
+     0.6818,
+     0.9545
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-p1b",
+   "index": 23,
+   "name": "Right PCA P1 (distal)",
+   "structure": "ba:right-pca",
+   "sn": 18,
+   "tn": 22,
+   "centreline": {
+    "offset": 800,
+    "count": 14
+   },
+   "length_mm": 6.25,
+   "drawn_length_mm": 6.25,
+   "radius_mm": [
+    1.208,
+    1.092
+   ],
+   "cells": [
+    7
+   ],
+   "solver_radius_mm": [
+    1.1476
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 115,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2143,
+     0.5,
+     0.6429,
+     1.0
+    ],
+    "cell_s": [
+     0.0714,
+     0.2143,
+     0.5,
+     0.6429,
+     0.9286
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-p2",
+   "index": 24,
+   "name": "Left PCA P2",
+   "structure": "ba:left-pca",
+   "sn": 21,
+   "tn": 23,
+   "centreline": {
+    "offset": 814,
+    "count": 46
+   },
+   "length_mm": 21.98,
+   "drawn_length_mm": 21.98,
+   "radius_mm": [
+    1.04,
+    0.944
+   ],
+   "cells": [
+    22
+   ],
+   "solver_radius_mm": [
+    0.9898
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 120,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4773,
+     0.7045,
+     1.0
+    ],
+    "cell_s": [
+     0.0227,
+     0.25,
+     0.4773,
+     0.7045,
+     0.9773
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-p2",
+   "index": 25,
+   "name": "Right PCA P2",
+   "structure": "ba:right-pca",
+   "sn": 22,
+   "tn": 24,
+   "centreline": {
+    "offset": 860,
+    "count": 37
+   },
+   "length_mm": 17.37,
+   "drawn_length_mm": 17.37,
+   "radius_mm": [
+    1.06,
+    0.931
+   ],
+   "cells": [
+    18
+   ],
+   "solver_radius_mm": [
+    0.9922
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 125,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1944,
+     0.4722,
+     0.75,
+     1.0
+    ],
+    "cell_s": [
+     0.0278,
+     0.1944,
+     0.4722,
+     0.75,
+     0.9722
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-pca-po",
+   "index": 26,
+   "name": "Left parieto-occipital artery",
+   "structure": null,
+   "sn": 23,
+   "tn": 25,
+   "centreline": {
+    "offset": 897,
+    "count": 78
+   },
+   "length_mm": 37.65,
+   "drawn_length_mm": 37.65,
+   "radius_mm": [
+    0.938,
+    0.842
+   ],
+   "cells": [
+    34,
+    5
+   ],
+   "solver_radius_mm": [
+    0.8931,
+    0.8468
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 130,
+    "count": 10,
+    "s": [
+     0.0,
+     0.1985,
+     0.4368,
+     0.675,
+     0.9,
+     0.9,
+     0.91,
+     0.93,
+     0.97,
+     1.0
+    ],
+    "cell_s": [
+     0.0132,
+     0.1985,
+     0.4368,
+     0.675,
+     0.8868,
+     0.91,
+     0.91,
+     0.93,
+     0.97,
+     0.99
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 71,
+     "segment": "l-lma-po-p1"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 8362136152.892506,
+    "R2": 18419568039.541775,
+    "C": 2.565034678390867e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-post",
+    "territory": "l-pca-occipital",
+    "bed_share": 0.2468,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "l-p3",
+   "index": 27,
+   "name": "Left PCA P3",
+   "structure": null,
+   "sn": 23,
+   "tn": 26,
+   "centreline": {
+    "offset": 975,
+    "count": 12
+   },
+   "length_mm": 5.51,
+   "drawn_length_mm": 5.51,
+   "radius_mm": [
+    0.931,
+    0.931
+   ],
+   "cells": [
+    6
+   ],
+   "solver_radius_mm": [
+    0.931
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 140,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4167,
+     0.5833,
+     1.0
+    ],
+    "cell_s": [
+     0.0833,
+     0.25,
+     0.4167,
+     0.5833,
+     0.9167
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-pca-calc",
+   "index": 28,
+   "name": "Left calcarine artery",
+   "structure": null,
+   "sn": 26,
+   "tn": 27,
+   "centreline": {
+    "offset": 987,
+    "count": 95
+   },
+   "length_mm": 45.0,
+   "drawn_length_mm": 45.0,
+   "radius_mm": [
+    0.866,
+    0.742
+   ],
+   "cells": [
+    45
+   ],
+   "solver_radius_mm": [
+    0.8
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 145,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2333,
+     0.4778,
+     0.7444,
+     1.0
+    ],
+    "cell_s": [
+     0.0111,
+     0.2333,
+     0.4778,
+     0.7444,
+     0.9889
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 9434239653.235521,
+    "R2": 29700528706.06955,
+    "C": 1.7553700425485248e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-post",
+    "territory": "l-pca-occipital",
+    "bed_share": 0.1689,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "l-pca-temp",
+   "index": 29,
+   "name": "Left posterior temporal arteries",
+   "structure": null,
+   "sn": 26,
+   "tn": 28,
+   "centreline": {
+    "offset": 1082,
+    "count": 61
+   },
+   "length_mm": 28.81,
+   "drawn_length_mm": 28.81,
+   "radius_mm": [
+    0.841,
+    0.764
+   ],
+   "cells": [
+    26,
+    5
+   ],
+   "solver_radius_mm": [
+    0.8054,
+    0.7679
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 150,
+    "count": 10,
+    "s": [
+     0.0,
+     0.1904,
+     0.4327,
+     0.675,
+     0.9,
+     0.9,
+     0.91,
+     0.93,
+     0.97,
+     1.0
+    ],
+    "cell_s": [
+     0.0173,
+     0.1904,
+     0.4327,
+     0.675,
+     0.8827,
+     0.91,
+     0.91,
+     0.93,
+     0.97,
+     0.99
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 73,
+     "segment": "l-lma-pt-p2"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 10290895088.472717,
+    "R2": 25559538096.15236,
+    "C": 1.9161832618932254e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-post",
+    "territory": "l-pca-temporal",
+    "bed_share": 0.1843,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "r-pca-po",
+   "index": 30,
+   "name": "Right parieto-occipital artery",
+   "structure": null,
+   "sn": 24,
+   "tn": 29,
+   "centreline": {
+    "offset": 1143,
+    "count": 69
+   },
+   "length_mm": 33.76,
+   "drawn_length_mm": 33.76,
+   "radius_mm": [
+    0.931,
+    0.901
+   ],
+   "cells": [
+    31,
+    5
+   ],
+   "solver_radius_mm": [
+    0.9175,
+    0.903
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 160,
+    "count": 10,
+    "s": [
+     0.0,
+     0.2177,
+     0.45,
+     0.6532,
+     0.9,
+     0.9,
+     0.91,
+     0.93,
+     0.97,
+     1.0
+    ],
+    "cell_s": [
+     0.0145,
+     0.2177,
+     0.45,
+     0.6532,
+     0.8855,
+     0.91,
+     0.91,
+     0.93,
+     0.97,
+     0.99
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 75,
+     "segment": "r-lma-po-p1"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 7292635336.720615,
+    "R2": 11981579599.027504,
+    "C": 3.564139978152298e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-post",
+    "territory": "r-pca-occipital",
+    "bed_share": 0.3429,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "r-pca-to",
+   "index": 31,
+   "name": "Right temporo-occipital arteries",
+   "structure": null,
+   "sn": 24,
+   "tn": 30,
+   "centreline": {
+    "offset": 1212,
+    "count": 103
+   },
+   "length_mm": 50.0,
+   "drawn_length_mm": 50.0,
+   "radius_mm": [
+    0.926,
+    0.819
+   ],
+   "cells": [
+    45,
+    5
+   ],
+   "solver_radius_mm": [
+    0.8756,
+    0.8243
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 170,
+    "count": 10,
+    "s": [
+     0.0,
+     0.21,
+     0.43,
+     0.67,
+     0.9,
+     0.9,
+     0.91,
+     0.93,
+     0.97,
+     1.0
+    ],
+    "cell_s": [
+     0.01,
+     0.21,
+     0.43,
+     0.67,
+     0.89,
+     0.91,
+     0.91,
+     0.93,
+     0.97,
+     0.99
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 77,
+     "segment": "r-lma-to-p2"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 8853663832.817242,
+    "R2": 16851607094.696068,
+    "C": 2.6724480046803208e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-post",
+    "territory": "r-pca-temporal",
+    "bed_share": 0.2571,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "l-ica-1",
+   "index": 32,
+   "name": "Left ICA, cavernous",
+   "structure": "ba:left-ica",
+   "sn": 1,
+   "tn": 31,
+   "centreline": {
+    "offset": 1315,
+    "count": 54
+   },
+   "length_mm": 23.51,
+   "drawn_length_mm": 23.51,
+   "radius_mm": [
+    2.199,
+    1.934
+   ],
+   "cells": [
+    24
+   ],
+   "solver_radius_mm": [
+    2.0597
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 800000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 180,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2292,
+     0.4792,
+     0.7292,
+     1.0
+    ],
+    "cell_s": [
+     0.0208,
+     0.2292,
+     0.4792,
+     0.7292,
+     0.9792
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-ica-1",
+   "index": 33,
+   "name": "Right ICA, cavernous",
+   "structure": "ba:right-ica",
+   "sn": 0,
+   "tn": 32,
+   "centreline": {
+    "offset": 1369,
+    "count": 53
+   },
+   "length_mm": 23.56,
+   "drawn_length_mm": 23.56,
+   "radius_mm": [
+    2.001,
+    1.951
+   ],
+   "cells": [
+    24
+   ],
+   "solver_radius_mm": [
+    1.9758
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 800000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 185,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2292,
+     0.4792,
+     0.7292,
+     1.0
+    ],
+    "cell_s": [
+     0.0208,
+     0.2292,
+     0.4792,
+     0.7292,
+     0.9792
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-ophthalmic",
+   "index": 34,
+   "name": "Left ophthalmic artery",
+   "structure": null,
+   "sn": 31,
+   "tn": 33,
+   "centreline": {
+    "offset": 1422,
+    "count": 71
+   },
+   "length_mm": 32.36,
+   "drawn_length_mm": 32.36,
+   "radius_mm": [
+    0.9,
+    0.75
+   ],
+   "cells": [
+    33
+   ],
+   "solver_radius_mm": [
+    0.8193
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 190,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2273,
+     0.4697,
+     0.7424,
+     1.0
+    ],
+    "cell_s": [
+     0.0152,
+     0.2273,
+     0.4697,
+     0.7424,
+     0.9848
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 8968869975.450981,
+    "R2": 35543450024.54902,
+    "C": 1.5557939914163092e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-ant",
+    "territory": "l-ophthalmic",
+    "bed_share": 0.08,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "r-ophthalmic",
+   "index": 35,
+   "name": "Right ophthalmic artery",
+   "structure": null,
+   "sn": 32,
+   "tn": 34,
+   "centreline": {
+    "offset": 1493,
+    "count": 70
+   },
+   "length_mm": 30.88,
+   "drawn_length_mm": 30.88,
+   "radius_mm": [
+    0.9,
+    0.9
+   ],
+   "cells": [
+    31
+   ],
+   "solver_radius_mm": [
+    0.9
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 195,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2419,
+     0.5,
+     0.7258,
+     1.0
+    ],
+    "cell_s": [
+     0.0161,
+     0.2419,
+     0.5,
+     0.7258,
+     0.9839
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 7344056618.578834,
+    "R2": 37168263381.421165,
+    "C": 1.5557939914163092e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-ant",
+    "territory": "r-ophthalmic",
+    "bed_share": 0.08,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "l-ica-2",
+   "index": 36,
+   "name": "Left ICA, clinoid and ophthalmic segments",
+   "structure": "ba:left-ica",
+   "sn": 31,
+   "tn": 35,
+   "centreline": {
+    "offset": 1563,
+    "count": 30
+   },
+   "length_mm": 12.89,
+   "drawn_length_mm": 12.89,
+   "radius_mm": [
+    1.929,
+    1.6
+   ],
+   "cells": [
+    13
+   ],
+   "solver_radius_mm": [
+    1.7516
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 800000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 200,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1923,
+     0.4231,
+     0.7308,
+     1.0
+    ],
+    "cell_s": [
+     0.0385,
+     0.1923,
+     0.4231,
+     0.7308,
+     0.9615
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-ica-2",
+   "index": 37,
+   "name": "Right ICA, clinoid and ophthalmic segments",
+   "structure": "ba:right-ica",
+   "sn": 32,
+   "tn": 36,
+   "centreline": {
+    "offset": 1593,
+    "count": 37
+   },
+   "length_mm": 15.22,
+   "drawn_length_mm": 15.22,
+   "radius_mm": [
+    1.877,
+    1.6
+   ],
+   "cells": [
+    16
+   ],
+   "solver_radius_mm": [
+    1.7293
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 800000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 205,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2188,
+     0.4688,
+     0.7188,
+     1.0
+    ],
+    "cell_s": [
+     0.0312,
+     0.2188,
+     0.4688,
+     0.7188,
+     0.9688
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-pcom",
+   "index": 38,
+   "name": "Left posterior communicating artery",
+   "structure": "ba:left-pcom",
+   "sn": 21,
+   "tn": 35,
+   "centreline": {
+    "offset": 1630,
+    "count": 57
+   },
+   "length_mm": 26.13,
+   "drawn_length_mm": 26.13,
+   "radius_mm": [
+    0.3,
+    0.3
+   ],
+   "cells": [
+    27
+   ],
+   "solver_radius_mm": [
+    0.3
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 210,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2407,
+     0.5,
+     0.7222,
+     1.0
+    ],
+    "cell_s": [
+     0.0185,
+     0.2407,
+     0.5,
+     0.7222,
+     0.9815
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-pcom",
+   "index": 39,
+   "name": "Right posterior communicating artery",
+   "structure": "ba:right-pcom",
+   "sn": 22,
+   "tn": 36,
+   "centreline": {
+    "offset": 1687,
+    "count": 41
+   },
+   "length_mm": 19.03,
+   "drawn_length_mm": 19.03,
+   "radius_mm": [
+    0.0,
+    0.0
+   ],
+   "cells": [],
+   "solver_radius_mm": [],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)"
+   },
+   "samples": {
+    "offset": 215,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.5,
+     0.75,
+     1.0
+    ],
+    "cell_s": [
+     0.0,
+     0.25,
+     0.5,
+     0.75,
+     1.0
+    ],
+    "kind": [
+     "absent",
+     "absent",
+     "absent",
+     "absent",
+     "absent"
+    ]
+   },
+   "state": "absent"
+  },
+  {
+   "id": "l-ica-3",
+   "index": 40,
+   "name": "Left ICA, communicating segment",
+   "structure": "ba:left-ica",
+   "sn": 35,
+   "tn": 37,
+   "centreline": {
+    "offset": 1728,
+    "count": 9
+   },
+   "length_mm": 2.48,
+   "drawn_length_mm": 2.48,
+   "radius_mm": [
+    1.6,
+    1.6
+   ],
+   "cells": [
+    5
+   ],
+   "solver_radius_mm": [
+    1.6
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 220,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1,
+     0.3,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.1,
+     0.1,
+     0.3,
+     0.7,
+     0.9
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-ica-3",
+   "index": 41,
+   "name": "Right ICA, communicating segment",
+   "structure": "ba:right-ica",
+   "sn": 36,
+   "tn": 38,
+   "centreline": {
+    "offset": 1737,
+    "count": 10
+   },
+   "length_mm": 3.32,
+   "drawn_length_mm": 3.32,
+   "radius_mm": [
+    1.6,
+    1.6
+   ],
+   "cells": [
+    5
+   ],
+   "solver_radius_mm": [
+    1.6
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 225,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1,
+     0.3,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.1,
+     0.1,
+     0.3,
+     0.7,
+     0.9
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-acha",
+   "index": 42,
+   "name": "Left anterior choroidal artery",
+   "structure": null,
+   "sn": 37,
+   "tn": 39,
+   "centreline": {
+    "offset": 1747,
+    "count": 38
+   },
+   "length_mm": 18.52,
+   "drawn_length_mm": 18.52,
+   "radius_mm": [
+    0.5,
+    0.5
+   ],
+   "cells": [
+    19
+   ],
+   "solver_radius_mm": [
+    0.5
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 230,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2368,
+     0.5,
+     0.7105,
+     1.0
+    ],
+    "cell_s": [
+     0.0263,
+     0.2368,
+     0.5,
+     0.7105,
+     0.9737
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 25303528408.983887,
+    "R2": 45916183591.01611,
+    "C": 9.723712446351932e-12,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-ant",
+    "territory": "l-acha",
+    "bed_share": 0.05,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "r-acha",
+   "index": 43,
+   "name": "Right anterior choroidal artery",
+   "structure": null,
+   "sn": 38,
+   "tn": 40,
+   "centreline": {
+    "offset": 1785,
+    "count": 37
+   },
+   "length_mm": 18.21,
+   "drawn_length_mm": 18.21,
+   "radius_mm": [
+    0.5,
+    0.5
+   ],
+   "cells": [
+    19
+   ],
+   "solver_radius_mm": [
+    0.5
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 235,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2368,
+     0.5,
+     0.7105,
+     1.0
+    ],
+    "cell_s": [
+     0.0263,
+     0.2368,
+     0.5,
+     0.7105,
+     0.9737
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 25303528408.983887,
+    "R2": 45916183591.01611,
+    "C": 9.723712446351932e-12,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-ant",
+    "territory": "r-acha",
+    "bed_share": 0.05,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "l-ica-4",
+   "index": 44,
+   "name": "Left ICA, terminal",
+   "structure": "ba:left-ica",
+   "sn": 37,
+   "tn": 41,
+   "centreline": {
+    "offset": 1822,
+    "count": 6
+   },
+   "length_mm": 2.35,
+   "drawn_length_mm": 2.35,
+   "radius_mm": [
+    1.6,
+    1.6
+   ],
+   "cells": [
+    5
+   ],
+   "solver_radius_mm": [
+    1.6
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 240,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1,
+     0.3,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.1,
+     0.1,
+     0.3,
+     0.7,
+     0.9
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-ica-4",
+   "index": 45,
+   "name": "Right ICA, terminal",
+   "structure": "ba:right-ica",
+   "sn": 38,
+   "tn": 42,
+   "centreline": {
+    "offset": 1828,
+    "count": 6
+   },
+   "length_mm": 2.43,
+   "drawn_length_mm": 2.43,
+   "radius_mm": [
+    1.6,
+    1.6
+   ],
+   "cells": [
+    5
+   ],
+   "solver_radius_mm": [
+    1.6
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 245,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1,
+     0.3,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.1,
+     0.1,
+     0.3,
+     0.7,
+     0.9
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-m1a",
+   "index": 46,
+   "name": "Left MCA M1 (proximal)",
+   "structure": "ba:left-mca-m1",
+   "sn": 41,
+   "tn": 43,
+   "centreline": {
+    "offset": 1834,
+    "count": 22
+   },
+   "length_mm": 10.28,
+   "drawn_length_mm": 10.28,
+   "radius_mm": [
+    1.34,
+    1.358
+   ],
+   "cells": [
+    11
+   ],
+   "solver_radius_mm": [
+    1.3492
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 250,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2273,
+     0.5,
+     0.6818,
+     1.0
+    ],
+    "cell_s": [
+     0.0455,
+     0.2273,
+     0.5,
+     0.6818,
+     0.9545
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-m1a",
+   "index": 47,
+   "name": "Right MCA M1 (proximal)",
+   "structure": "ba:right-mca-m1",
+   "sn": 42,
+   "tn": 44,
+   "centreline": {
+    "offset": 1856,
+    "count": 12
+   },
+   "length_mm": 5.25,
+   "drawn_length_mm": 5.25,
+   "radius_mm": [
+    1.319,
+    1.319
+   ],
+   "cells": [
+    6
+   ],
+   "solver_radius_mm": [
+    1.319
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 255,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4167,
+     0.5833,
+     1.0
+    ],
+    "cell_s": [
+     0.0833,
+     0.25,
+     0.4167,
+     0.5833,
+     0.9167
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-lsa",
+   "index": 48,
+   "name": "Left lenticulostriate arteries",
+   "structure": null,
+   "sn": 43,
+   "tn": 45,
+   "centreline": {
+    "offset": 1868,
+    "count": 30
+   },
+   "length_mm": 14.28,
+   "drawn_length_mm": 14.28,
+   "radius_mm": [
+    0.6,
+    0.6
+   ],
+   "cells": [
+    15
+   ],
+   "solver_radius_mm": [
+    0.6
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 260,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2333,
+     0.5,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.0333,
+     0.2333,
+     0.5,
+     0.7,
+     0.9667
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 17296304836.9237,
+    "R2": 18313551163.0763,
+    "C": 1.9447424892703864e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-ant",
+    "territory": "l-lateral-lenticulostriate",
+    "bed_share": 0.1,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "r-lsa",
+   "index": 49,
+   "name": "Right lenticulostriate arteries",
+   "structure": null,
+   "sn": 44,
+   "tn": 46,
+   "centreline": {
+    "offset": 1898,
+    "count": 29
+   },
+   "length_mm": 13.75,
+   "drawn_length_mm": 13.75,
+   "radius_mm": [
+    0.6,
+    0.6
+   ],
+   "cells": [
+    14
+   ],
+   "solver_radius_mm": [
+    0.6
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 265,
+    "count": 5,
+    "s": [
+     0.0,
+     0.25,
+     0.4643,
+     0.6786,
+     1.0
+    ],
+    "cell_s": [
+     0.0357,
+     0.25,
+     0.4643,
+     0.6786,
+     0.9643
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 17296304836.9237,
+    "R2": 18313551163.0763,
+    "C": 1.9447424892703864e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-ant",
+    "territory": "r-lateral-lenticulostriate",
+    "bed_share": 0.1,
+    "impedance_matched": true
+   }
+  },
+  {
+   "id": "l-m1b",
+   "index": 50,
+   "name": "Left MCA M1 (distal)",
+   "structure": "ba:left-mca-m1",
+   "sn": 43,
+   "tn": 47,
+   "centreline": {
+    "offset": 1927,
+    "count": 41
+   },
+   "length_mm": 18.76,
+   "drawn_length_mm": 18.76,
+   "radius_mm": [
+    1.203,
+    1.14
+   ],
+   "cells": [
+    19
+   ],
+   "solver_radius_mm": [
+    1.1708
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 270,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2368,
+     0.5,
+     0.7105,
+     1.0
+    ],
+    "cell_s": [
+     0.0263,
+     0.2368,
+     0.5,
+     0.7105,
+     0.9737
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-m1b",
+   "index": 51,
+   "name": "Right MCA M1 (distal)",
+   "structure": "ba:right-mca-m1",
+   "sn": 44,
+   "tn": 48,
+   "centreline": {
+    "offset": 1968,
+    "count": 16
+   },
+   "length_mm": 7.29,
+   "drawn_length_mm": 7.29,
+   "radius_mm": [
+    1.323,
+    1.416
+   ],
+   "cells": [
+    8
+   ],
+   "solver_radius_mm": [
+    1.3679
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 275,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1875,
+     0.4375,
+     0.6875,
+     1.0
+    ],
+    "cell_s": [
+     0.0625,
+     0.1875,
+     0.4375,
+     0.6875,
+     0.9375
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-m2a",
+   "index": 52,
+   "name": "Left MCA M2, anterior trunk",
+   "structure": null,
+   "sn": 47,
+   "tn": 49,
+   "centreline": {
+    "offset": 1984,
+    "count": 66
+   },
+   "length_mm": 30.46,
+   "drawn_length_mm": 30.46,
+   "radius_mm": [
+    0.93,
+    0.709
+   ],
+   "cells": [
+    31
+   ],
+   "solver_radius_mm": [
+    0.8071
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 280,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2419,
+     0.5,
+     0.7258,
+     1.0
+    ],
+    "cell_s": [
+     0.0161,
+     0.2419,
+     0.5,
+     0.7258,
+     0.9839
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-m2p",
+   "index": 53,
+   "name": "Left MCA M2, posterior trunk",
+   "structure": null,
+   "sn": 47,
+   "tn": 50,
+   "centreline": {
+    "offset": 2050,
+    "count": 64
+   },
+   "length_mm": 30.7,
+   "drawn_length_mm": 30.7,
+   "radius_mm": [
+    0.953,
+    0.85
+   ],
+   "cells": [
+    31
+   ],
+   "solver_radius_mm": [
+    0.899
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 285,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2419,
+     0.5,
+     0.7258,
+     1.0
+    ],
+    "cell_s": [
+     0.0161,
+     0.2419,
+     0.5,
+     0.7258,
+     0.9839
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-m2a",
+   "index": 54,
+   "name": "Right MCA M2, anterior trunk",
+   "structure": null,
+   "sn": 48,
+   "tn": 51,
+   "centreline": {
+    "offset": 2114,
+    "count": 68
+   },
+   "length_mm": 31.19,
+   "drawn_length_mm": 31.19,
+   "radius_mm": [
+    0.98,
+    0.869
+   ],
+   "cells": [
+    32
+   ],
+   "solver_radius_mm": [
+    0.9214
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 290,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2344,
+     0.4844,
+     0.7344,
+     1.0
+    ],
+    "cell_s": [
+     0.0156,
+     0.2344,
+     0.4844,
+     0.7344,
+     0.9844
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-m2p",
+   "index": 55,
+   "name": "Right MCA M2, posterior trunk",
+   "structure": null,
+   "sn": 48,
+   "tn": 52,
+   "centreline": {
+    "offset": 2182,
+    "count": 90
+   },
+   "length_mm": 43.21,
+   "drawn_length_mm": 43.21,
+   "radius_mm": [
+    0.942,
+    0.941
+   ],
+   "cells": [
+    44
+   ],
+   "solver_radius_mm": [
+    0.9415
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 295,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2386,
+     0.4886,
+     0.7386,
+     1.0
+    ],
+    "cell_s": [
+     0.0114,
+     0.2386,
+     0.4886,
+     0.7386,
+     0.9886
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-m3-f1",
+   "index": 56,
+   "name": "Left MCA M3, frontal (precentral)",
+   "structure": null,
+   "sn": 49,
+   "tn": 53,
+   "centreline": {
+    "offset": 2272,
+    "count": 94
+   },
+   "length_mm": 45.0,
+   "drawn_length_mm": 45.0,
+   "radius_mm": [
+    0.709,
+    0.764
+   ],
+   "cells": [
+    41,
+    5
+   ],
+   "solver_radius_mm": [
+    0.7331,
+    0.7612
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 300,
+    "count": 10,
+    "s": [
+     0.0,
+     0.2085,
+     0.428,
+     0.6695,
+     0.9,
+     0.9,
+     0.91,
+     0.93,
+     0.97,
+     1.0
+    ],
+    "cell_s": [
+     0.011,
+     0.2085,
+     0.428,
+     0.6695,
+     0.889,
+     0.91,
+     0.91,
+     0.93,
+     0.97,
+     0.99
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 82,
+     "segment": "l-lma-cm-f1"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 10043261473.051485,
+    "R2": 10043261473.051485,
+    "C": 3.447684807660339e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-ant",
+    "territory": "l-mca-frontal",
+    "bed_share": 0.1773,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "l-m3-f2",
+   "index": 57,
+   "name": "Left MCA M3, prefrontal",
+   "structure": null,
+   "sn": 49,
+   "tn": 54,
+   "centreline": {
+    "offset": 2366,
+    "count": 95
+   },
+   "length_mm": 45.0,
+   "drawn_length_mm": 45.0,
+   "radius_mm": [
+    0.709,
+    0.748
+   ],
+   "cells": [
+    41,
+    5
+   ],
+   "solver_radius_mm": [
+    0.7262,
+    0.746
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 310,
+    "count": 10,
+    "s": [
+     0.0,
+     0.2085,
+     0.428,
+     0.6695,
+     0.9,
+     0.9,
+     0.91,
+     0.93,
+     0.97,
+     1.0
+    ],
+    "cell_s": [
+     0.011,
+     0.2085,
+     0.428,
+     0.6695,
+     0.889,
+     0.91,
+     0.91,
+     0.93,
+     0.97,
+     0.99
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 80,
+     "segment": "l-lma-fp-f2"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 10701632961.003462,
+    "R2": 10701632961.003462,
+    "C": 3.235580974060357e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-ant",
+    "territory": "l-mca-frontal",
+    "bed_share": 0.1664,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "l-m3-p1",
+   "index": 58,
+   "name": "Left MCA M3, angular/posterior parietal",
+   "structure": null,
+   "sn": 50,
+   "tn": 55,
+   "centreline": {
+    "offset": 2461,
+    "count": 104
+   },
+   "length_mm": 50.0,
+   "drawn_length_mm": 50.0,
+   "radius_mm": [
+    0.85,
+    0.85
+   ],
+   "cells": [
+    42,
+    5,
+    5
+   ],
+   "solver_radius_mm": [
+    0.85,
+    0.85,
+    0.85
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 320,
+    "count": 15,
+    "s": [
+     0.0,
+     0.19,
+     0.41,
+     0.63,
+     0.84,
+     0.84,
+     0.848,
+     0.864,
+     0.896,
+     0.92,
+     0.92,
+     0.928,
+     0.944,
+     0.976,
+     1.0
+    ],
+    "cell_s": [
+     0.01,
+     0.19,
+     0.41,
+     0.63,
+     0.83,
+     0.848,
+     0.848,
+     0.864,
+     0.896,
+     0.912,
+     0.928,
+     0.928,
+     0.944,
+     0.976,
+     0.992
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.84,
+     "node": 84,
+     "segment": "l-lma-cm-p1"
+    },
+    {
+     "s": 0.92,
+     "node": 72,
+     "segment": "l-lma-po-p1"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 7292863217.200953,
+    "R2": 7292863217.200953,
+    "C": 4.7479294439982215e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-ant",
+    "territory": "l-mca-parietal",
+    "bed_share": 0.2441,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "l-m3-p2",
+   "index": 59,
+   "name": "Left MCA M3, supramarginal/temporal",
+   "structure": null,
+   "sn": 50,
+   "tn": 56,
+   "centreline": {
+    "offset": 2565,
+    "count": 67
+   },
+   "length_mm": 31.91,
+   "drawn_length_mm": 31.91,
+   "radius_mm": [
+    0.816,
+    0.771
+   ],
+   "cells": [
+    29,
+    5
+   ],
+   "solver_radius_mm": [
+    0.7953,
+    0.7732
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 335,
+    "count": 10,
+    "s": [
+     0.0,
+     0.2017,
+     0.419,
+     0.6672,
+     0.9,
+     0.9,
+     0.91,
+     0.93,
+     0.97,
+     1.0
+    ],
+    "cell_s": [
+     0.0155,
+     0.2017,
+     0.419,
+     0.6672,
+     0.8845,
+     0.91,
+     0.91,
+     0.93,
+     0.97,
+     0.99
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 74,
+     "segment": "l-lma-pt-p2"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 9772185697.51195,
+    "R2": 9772185697.51195,
+    "C": 3.543321941663058e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-ant",
+    "territory": "l-mca-temporal",
+    "bed_share": 0.1822,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "r-m3-f1",
+   "index": 60,
+   "name": "Right MCA M3, frontal (precentral)",
+   "structure": null,
+   "sn": 51,
+   "tn": 57,
+   "centreline": {
+    "offset": 2632,
+    "count": 96
+   },
+   "length_mm": 45.0,
+   "drawn_length_mm": 45.0,
+   "radius_mm": [
+    0.869,
+    0.75
+   ],
+   "cells": [
+    41,
+    5
+   ],
+   "solver_radius_mm": [
+    0.8123,
+    0.7559
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 345,
+    "count": 10,
+    "s": [
+     0.0,
+     0.2085,
+     0.428,
+     0.6695,
+     0.9,
+     0.9,
+     0.91,
+     0.93,
+     0.97,
+     1.0
+    ],
+    "cell_s": [
+     0.011,
+     0.2085,
+     0.428,
+     0.6695,
+     0.889,
+     0.91,
+     0.91,
+     0.93,
+     0.97,
+     0.99
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 90,
+     "segment": "r-lma-cm-f1"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 8544630898.473344,
+    "R2": 8544630898.473344,
+    "C": 4.0523693078640266e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-ant",
+    "territory": "r-mca-frontal",
+    "bed_share": 0.2084,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "r-m3-f2",
+   "index": 61,
+   "name": "Right MCA M3, prefrontal",
+   "structure": null,
+   "sn": 51,
+   "tn": 58,
+   "centreline": {
+    "offset": 2728,
+    "count": 96
+   },
+   "length_mm": 45.0,
+   "drawn_length_mm": 45.0,
+   "radius_mm": [
+    0.75,
+    0.737
+   ],
+   "cells": [
+    41,
+    5
+   ],
+   "solver_radius_mm": [
+    0.7441,
+    0.7376
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 355,
+    "count": 10,
+    "s": [
+     0.0,
+     0.2085,
+     0.428,
+     0.6695,
+     0.9,
+     0.9,
+     0.91,
+     0.93,
+     0.97,
+     1.0
+    ],
+    "cell_s": [
+     0.011,
+     0.2085,
+     0.428,
+     0.6695,
+     0.889,
+     0.91,
+     0.91,
+     0.93,
+     0.97,
+     0.99
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 88,
+     "segment": "r-lma-cm-f2"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 9004811662.397345,
+    "R2": 9004811662.397345,
+    "C": 3.8452775358525985e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-ant",
+    "territory": "r-mca-frontal",
+    "bed_share": 0.1977,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "r-m3-p1",
+   "index": 62,
+   "name": "Right MCA M3, parietal",
+   "structure": null,
+   "sn": 52,
+   "tn": 59,
+   "centreline": {
+    "offset": 2824,
+    "count": 95
+   },
+   "length_mm": 45.0,
+   "drawn_length_mm": 45.0,
+   "radius_mm": [
+    0.941,
+    0.696
+   ],
+   "cells": [
+    38,
+    5,
+    5
+   ],
+   "solver_radius_mm": [
+    0.8273,
+    0.7248,
+    0.7052
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 365,
+    "count": 15,
+    "s": [
+     0.0,
+     0.21,
+     0.4089,
+     0.6079,
+     0.84,
+     0.84,
+     0.848,
+     0.864,
+     0.896,
+     0.92,
+     0.92,
+     0.928,
+     0.944,
+     0.976,
+     1.0
+    ],
+    "cell_s": [
+     0.0111,
+     0.21,
+     0.4089,
+     0.6079,
+     0.8289,
+     0.848,
+     0.848,
+     0.864,
+     0.896,
+     0.912,
+     0.928,
+     0.928,
+     0.944,
+     0.976,
+     0.992
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.84,
+     "node": 86,
+     "segment": "r-lma-pc-p1"
+    },
+    {
+     "s": 0.92,
+     "node": 76,
+     "segment": "r-lma-po-p1"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 10714840103.17897,
+    "R2": 10714840103.17897,
+    "C": 3.231592787812751e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-ant",
+    "territory": "r-mca-parietal",
+    "bed_share": 0.1662,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "r-m3-p2",
+   "index": 63,
+   "name": "Right MCA M3, angular/posterior parietal",
+   "structure": null,
+   "sn": 52,
+   "tn": 60,
+   "centreline": {
+    "offset": 2919,
+    "count": 107
+   },
+   "length_mm": 50.0,
+   "drawn_length_mm": 50.0,
+   "radius_mm": [
+    0.941,
+    0.737
+   ],
+   "cells": [
+    45,
+    5
+   ],
+   "solver_radius_mm": [
+    0.8409,
+    0.7471
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 380,
+    "count": 10,
+    "s": [
+     0.0,
+     0.21,
+     0.43,
+     0.67,
+     0.9,
+     0.9,
+     0.91,
+     0.93,
+     0.97,
+     1.0
+    ],
+    "cell_s": [
+     0.01,
+     0.21,
+     0.43,
+     0.67,
+     0.89,
+     0.91,
+     0.91,
+     0.93,
+     0.97,
+     0.99
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 78,
+     "segment": "r-lma-to-p2"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 9004811662.397345,
+    "R2": 9004811662.397345,
+    "C": 3.8452775358525985e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-ant",
+    "territory": "r-mca-occipital",
+    "bed_share": 0.1977,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "l-a1",
+   "index": 64,
+   "name": "Left ACA A1",
+   "structure": "ba:left-aca",
+   "sn": 41,
+   "tn": 61,
+   "centreline": {
+    "offset": 3026,
+    "count": 41
+   },
+   "length_mm": 19.01,
+   "drawn_length_mm": 19.01,
+   "radius_mm": [
+    1.292,
+    1.001
+   ],
+   "cells": [
+    20
+   ],
+   "solver_radius_mm": [
+    1.1312
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 390,
+    "count": 5,
+    "s": [
+     0.0,
+     0.225,
+     0.475,
+     0.725,
+     1.0
+    ],
+    "cell_s": [
+     0.025,
+     0.225,
+     0.475,
+     0.725,
+     0.975
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-a1",
+   "index": 65,
+   "name": "Right ACA A1",
+   "structure": "ba:right-aca",
+   "sn": 42,
+   "tn": 62,
+   "centreline": {
+    "offset": 3067,
+    "count": 37
+   },
+   "length_mm": 17.13,
+   "drawn_length_mm": 17.13,
+   "radius_mm": [
+    1.054,
+    0.959
+   ],
+   "cells": [
+    18
+   ],
+   "solver_radius_mm": [
+    1.0043
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 395,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1944,
+     0.4722,
+     0.75,
+     1.0
+    ],
+    "cell_s": [
+     0.0278,
+     0.1944,
+     0.4722,
+     0.75,
+     0.9722
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "acom-l",
+   "index": 66,
+   "name": "Anterior communicating artery (left half)",
+   "structure": "ba:acom",
+   "sn": 61,
+   "tn": 63,
+   "centreline": {
+    "offset": 3104,
+    "count": 5
+   },
+   "length_mm": 1.53,
+   "drawn_length_mm": 1.53,
+   "radius_mm": [
+    1.001,
+    1.088
+   ],
+   "cells": [
+    5
+   ],
+   "solver_radius_mm": [
+    1.0429
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 400,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1,
+     0.3,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.1,
+     0.1,
+     0.3,
+     0.7,
+     0.9
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "acom-r",
+   "index": 67,
+   "name": "Anterior communicating artery (right half)",
+   "structure": "ba:acom",
+   "sn": 63,
+   "tn": 62,
+   "centreline": {
+    "offset": 3109,
+    "count": 6
+   },
+   "length_mm": 2.01,
+   "drawn_length_mm": 2.01,
+   "radius_mm": [
+    1.088,
+    1.088
+   ],
+   "cells": [
+    5
+   ],
+   "solver_radius_mm": [
+    1.088
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 405,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1,
+     0.3,
+     0.7,
+     1.0
+    ],
+    "cell_s": [
+     0.1,
+     0.1,
+     0.3,
+     0.7,
+     0.9
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "third-a2",
+   "index": 68,
+   "name": "Third A2 (median callosal artery)",
+   "structure": "ba:third-a2",
+   "sn": 63,
+   "tn": 64,
+   "centreline": {
+    "offset": 3115,
+    "count": 14
+   },
+   "length_mm": 6.32,
+   "drawn_length_mm": 6.32,
+   "radius_mm": [
+    0.9,
+    0.88
+   ],
+   "cells": [
+    7
+   ],
+   "solver_radius_mm": [
+    0.8899
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 410,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2143,
+     0.5,
+     0.6429,
+     1.0
+    ],
+    "cell_s": [
+     0.0714,
+     0.2143,
+     0.5,
+     0.6429,
+     0.9286
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "outlet": {
+    "type": "RCR",
+    "R1": 6580666462.8877535,
+    "R2": 6580666462.8877535,
+    "C": 5.2833554467586514e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-aca",
+    "territory": "l-aca",
+    "bed_share": 0.3843,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "l-a2",
+   "index": 69,
+   "name": "Left ACA A2",
+   "structure": "ba:left-aca",
+   "sn": 61,
+   "tn": 65,
+   "centreline": {
+    "offset": 3129,
+    "count": 34
+   },
+   "length_mm": 15.97,
+   "drawn_length_mm": 15.97,
+   "radius_mm": [
+    0.96,
+    0.96
+   ],
+   "cells": [
+    16
+   ],
+   "solver_radius_mm": [
+    0.96
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 415,
+    "count": 5,
+    "s": [
+     0.0,
+     0.2188,
+     0.4688,
+     0.7188,
+     1.0
+    ],
+    "cell_s": [
+     0.0312,
+     0.2188,
+     0.4688,
+     0.7188,
+     0.9688
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "r-a2",
+   "index": 70,
+   "name": "Right ACA A2",
+   "structure": "ba:right-aca",
+   "sn": 62,
+   "tn": 66,
+   "centreline": {
+    "offset": 3163,
+    "count": 38
+   },
+   "length_mm": 17.15,
+   "drawn_length_mm": 17.15,
+   "radius_mm": [
+    0.96,
+    0.96
+   ],
+   "cells": [
+    18
+   ],
+   "solver_radius_mm": [
+    0.96
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 420,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1944,
+     0.4722,
+     0.75,
+     1.0
+    ],
+    "cell_s": [
+     0.0278,
+     0.1944,
+     0.4722,
+     0.75,
+     0.9722
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open"
+  },
+  {
+   "id": "l-frontopolar",
+   "index": 71,
+   "name": "Left frontopolar and orbitofrontal arteries",
+   "structure": null,
+   "sn": 65,
+   "tn": 67,
+   "centreline": {
+    "offset": 3201,
+    "count": 95
+   },
+   "length_mm": 45.0,
+   "drawn_length_mm": 45.0,
+   "radius_mm": [
+    0.953,
+    0.767
+   ],
+   "cells": [
+    41,
+    5
+   ],
+   "solver_radius_mm": [
+    0.8626,
+    0.7762
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 425,
+    "count": 10,
+    "s": [
+     0.0,
+     0.2085,
+     0.428,
+     0.6695,
+     0.9,
+     0.9,
+     0.91,
+     0.93,
+     0.97,
+     1.0
+    ],
+    "cell_s": [
+     0.011,
+     0.2085,
+     0.428,
+     0.6695,
+     0.889,
+     0.91,
+     0.91,
+     0.93,
+     0.97,
+     0.99
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 79,
+     "segment": "l-lma-fp-f2"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 9938750859.132574,
+    "R2": 9938750859.132574,
+    "C": 3.498226335762526e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-aca",
+    "territory": "l-aca",
+    "bed_share": 0.2545,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "l-callosomarginal",
+   "index": 72,
+   "name": "Left callosomarginal artery",
+   "structure": null,
+   "sn": 65,
+   "tn": 68,
+   "centreline": {
+    "offset": 3296,
+    "count": 117
+   },
+   "length_mm": 55.0,
+   "drawn_length_mm": 55.0,
+   "radius_mm": [
+    0.96,
+    0.862
+   ],
+   "cells": [
+    47,
+    5,
+    5
+   ],
+   "solver_radius_mm": [
+    0.9173,
+    0.8737,
+    0.8659
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 435,
+    "count": 15,
+    "s": [
+     0.0,
+     0.2055,
+     0.42,
+     0.6166,
+     0.84,
+     0.84,
+     0.848,
+     0.864,
+     0.896,
+     0.92,
+     0.92,
+     0.928,
+     0.944,
+     0.976,
+     1.0
+    ],
+    "cell_s": [
+     0.0089,
+     0.2055,
+     0.42,
+     0.6166,
+     0.8311,
+     0.848,
+     0.848,
+     0.864,
+     0.896,
+     0.912,
+     0.928,
+     0.928,
+     0.944,
+     0.976,
+     0.992
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.84,
+     "node": 81,
+     "segment": "l-lma-cm-f1"
+    },
+    {
+     "s": 0.92,
+     "node": 83,
+     "segment": "l-lma-cm-p1"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 7001580692.565313,
+    "R2": 7001580692.565313,
+    "C": 4.965735814045347e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "l-aca",
+    "territory": "l-aca",
+    "bed_share": 0.3612,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "r-pericallosal",
+   "index": 73,
+   "name": "Right pericallosal artery",
+   "structure": null,
+   "sn": 66,
+   "tn": 69,
+   "centreline": {
+    "offset": 3413,
+    "count": 145
+   },
+   "length_mm": 70.0,
+   "drawn_length_mm": 70.0,
+   "radius_mm": [
+    0.902,
+    0.941
+   ],
+   "cells": [
+    63,
+    7
+   ],
+   "solver_radius_mm": [
+    0.9193,
+    0.939
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 450,
+    "count": 10,
+    "s": [
+     0.0,
+     0.2214,
+     0.45,
+     0.6643,
+     0.9,
+     0.9,
+     0.9214,
+     0.95,
+     0.9643,
+     1.0
+    ],
+    "cell_s": [
+     0.0071,
+     0.2214,
+     0.45,
+     0.6643,
+     0.8929,
+     0.9071,
+     0.9214,
+     0.95,
+     0.9643,
+     0.9929
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.9,
+     "node": 85,
+     "segment": "r-lma-pc-p1"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 4302495620.558053,
+    "R2": 4302495620.558053,
+    "C": 8.080891432840189e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-aca",
+    "territory": "r-aca",
+    "bed_share": 0.5878,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "r-callosomarginal",
+   "index": 74,
+   "name": "Right callosomarginal and paracentral arteries",
+   "structure": null,
+   "sn": 66,
+   "tn": 70,
+   "centreline": {
+    "offset": 3558,
+    "count": 146
+   },
+   "length_mm": 70.0,
+   "drawn_length_mm": 70.0,
+   "radius_mm": [
+    0.905,
+    0.836
+   ],
+   "cells": [
+    59,
+    6,
+    6
+   ],
+   "solver_radius_mm": [
+    0.8752,
+    0.8443,
+    0.8388
+   ],
+   "geometry": {
+    "provenance": "derived",
+    "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)"
+   },
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 460,
+    "count": 15,
+    "s": [
+     0.0,
+     0.2064,
+     0.42,
+     0.6193,
+     0.84,
+     0.84,
+     0.86,
+     0.8733,
+     0.8867,
+     0.92,
+     0.92,
+     0.94,
+     0.9533,
+     0.9667,
+     1.0
+    ],
+    "cell_s": [
+     0.0071,
+     0.2064,
+     0.42,
+     0.6193,
+     0.8329,
+     0.8467,
+     0.86,
+     0.8733,
+     0.8867,
+     0.9133,
+     0.9267,
+     0.94,
+     0.9533,
+     0.9667,
+     0.9933
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell",
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "junctions": [
+    {
+     "s": 0.84,
+     "node": 87,
+     "segment": "r-lma-cm-f2"
+    },
+    {
+     "s": 0.92,
+     "node": 89,
+     "segment": "r-lma-cm-f1"
+    }
+   ],
+   "outlet": {
+    "type": "RCR",
+    "R1": 6135789825.087211,
+    "R2": 6135789825.087211,
+    "C": 5.666426163726335e-11,
+    "units": "Pa s m^-3, m^3 Pa^-1",
+    "bed": "r-aca",
+    "territory": "r-aca",
+    "bed_share": 0.4122,
+    "impedance_matched": false
+   }
+  },
+  {
+   "id": "l-lma-po-p1",
+   "index": 75,
+   "name": "Left PCA-MCA anastomoses, parieto-occipital to angular",
+   "structure": null,
+   "sn": 71,
+   "tn": 72,
+   "centreline": {
+    "offset": 3704,
+    "count": 26
+   },
+   "length_mm": 9.0,
+   "drawn_length_mm": 48.6,
+   "radius_mm": [
+    0.211,
+    0.211
+   ],
+   "cells": [
+    10
+   ],
+   "solver_radius_mm": [
+    0.2113
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "drawn along this person's pial surface (FastSurfer, pial_paths.json) between the two branches; a lumped bundle of leptomeningeal anastomoses, solved over length_mm, not this path",
+    "topology": {
+     "provenance": "reference",
+     "source": "leptomeningeal anastomoses join neighbouring ACA/PCA and MCA cortical branches (Vander Eecken & Adams 1953; Brozici 2003)"
+    },
+    "calibre": {
+     "provenance": "reference",
+     "source": "Vander Eecken HM, Adams RD, J Neuropathol Exp Neurol 12:132 (1953), cadaver injection: ACA-MCA 5.4 +- 1.7 anastomoses per hemisphere, 319 +- 87 um diameter; PCA-MCA 3.8 +- 0.9, 362 +- 98 um (as tabulated by Pham M, Bendszus M, Clin Neuroradiol 26:141 (2016)); pial length-to-radius ratio 10 from Padmos RM et al., J R Soc Interface 19:20220649 (2022)"
+    }
+   },
+   "modelled": true,
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 475,
+    "count": 5,
+    "s": [
+     0.0,
+     0.15,
+     0.45,
+     0.75,
+     1.0
+    ],
+    "cell_s": [
+     0.05,
+     0.15,
+     0.45,
+     0.75,
+     0.95
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "kind": "pial-link",
+   "join": {
+    "parent": "l-pca-po",
+    "s": 0.9,
+    "recipient": "l-m3-p1",
+    "s_recipient": 0.92
+   },
+   "anastomoses": {
+    "family": "pca-mca",
+    "count": 1.9,
+    "radius_mm": 0.18,
+    "lumped_radius_mm": 0.2113,
+    "length_mm": 9.0,
+    "lumping": "n parallel anastomoses of radius r as one vessel of the same length and Poiseuille resistance: r_eq = r n^(1/4)"
+   }
+  },
+  {
+   "id": "l-lma-pt-p2",
+   "index": 76,
+   "name": "Left PCA-MCA anastomoses, posterior temporal",
+   "structure": null,
+   "sn": 73,
+   "tn": 74,
+   "centreline": {
+    "offset": 3730,
+    "count": 38
+   },
+   "length_mm": 9.0,
+   "drawn_length_mm": 72.54,
+   "radius_mm": [
+    0.211,
+    0.211
+   ],
+   "cells": [
+    10
+   ],
+   "solver_radius_mm": [
+    0.2113
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "drawn along this person's pial surface (FastSurfer, pial_paths.json) between the two branches; a lumped bundle of leptomeningeal anastomoses, solved over length_mm, not this path",
+    "topology": {
+     "provenance": "reference",
+     "source": "leptomeningeal anastomoses join neighbouring ACA/PCA and MCA cortical branches (Vander Eecken & Adams 1953; Brozici 2003)"
+    },
+    "calibre": {
+     "provenance": "reference",
+     "source": "Vander Eecken HM, Adams RD, J Neuropathol Exp Neurol 12:132 (1953), cadaver injection: ACA-MCA 5.4 +- 1.7 anastomoses per hemisphere, 319 +- 87 um diameter; PCA-MCA 3.8 +- 0.9, 362 +- 98 um (as tabulated by Pham M, Bendszus M, Clin Neuroradiol 26:141 (2016)); pial length-to-radius ratio 10 from Padmos RM et al., J R Soc Interface 19:20220649 (2022)"
+    }
+   },
+   "modelled": true,
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 480,
+    "count": 5,
+    "s": [
+     0.0,
+     0.15,
+     0.45,
+     0.75,
+     1.0
+    ],
+    "cell_s": [
+     0.05,
+     0.15,
+     0.45,
+     0.75,
+     0.95
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "kind": "pial-link",
+   "join": {
+    "parent": "l-pca-temp",
+    "s": 0.9,
+    "recipient": "l-m3-p2",
+    "s_recipient": 0.9
+   },
+   "anastomoses": {
+    "family": "pca-mca",
+    "count": 1.9,
+    "radius_mm": 0.18,
+    "lumped_radius_mm": 0.2113,
+    "length_mm": 9.0,
+    "lumping": "n parallel anastomoses of radius r as one vessel of the same length and Poiseuille resistance: r_eq = r n^(1/4)"
+   }
+  },
+  {
+   "id": "r-lma-po-p1",
+   "index": 77,
+   "name": "Right PCA-MCA anastomoses, parieto-occipital to parietal",
+   "structure": null,
+   "sn": 75,
+   "tn": 76,
+   "centreline": {
+    "offset": 3768,
+    "count": 26
+   },
+   "length_mm": 9.0,
+   "drawn_length_mm": 49.78,
+   "radius_mm": [
+    0.211,
+    0.211
+   ],
+   "cells": [
+    10
+   ],
+   "solver_radius_mm": [
+    0.2113
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "drawn along this person's pial surface (FastSurfer, pial_paths.json) between the two branches; a lumped bundle of leptomeningeal anastomoses, solved over length_mm, not this path",
+    "topology": {
+     "provenance": "reference",
+     "source": "leptomeningeal anastomoses join neighbouring ACA/PCA and MCA cortical branches (Vander Eecken & Adams 1953; Brozici 2003)"
+    },
+    "calibre": {
+     "provenance": "reference",
+     "source": "Vander Eecken HM, Adams RD, J Neuropathol Exp Neurol 12:132 (1953), cadaver injection: ACA-MCA 5.4 +- 1.7 anastomoses per hemisphere, 319 +- 87 um diameter; PCA-MCA 3.8 +- 0.9, 362 +- 98 um (as tabulated by Pham M, Bendszus M, Clin Neuroradiol 26:141 (2016)); pial length-to-radius ratio 10 from Padmos RM et al., J R Soc Interface 19:20220649 (2022)"
+    }
+   },
+   "modelled": true,
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 485,
+    "count": 5,
+    "s": [
+     0.0,
+     0.15,
+     0.45,
+     0.75,
+     1.0
+    ],
+    "cell_s": [
+     0.05,
+     0.15,
+     0.45,
+     0.75,
+     0.95
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "kind": "pial-link",
+   "join": {
+    "parent": "r-pca-po",
+    "s": 0.9,
+    "recipient": "r-m3-p1",
+    "s_recipient": 0.92
+   },
+   "anastomoses": {
+    "family": "pca-mca",
+    "count": 1.9,
+    "radius_mm": 0.18,
+    "lumped_radius_mm": 0.2113,
+    "length_mm": 9.0,
+    "lumping": "n parallel anastomoses of radius r as one vessel of the same length and Poiseuille resistance: r_eq = r n^(1/4)"
+   }
+  },
+  {
+   "id": "r-lma-to-p2",
+   "index": 78,
+   "name": "Right PCA-MCA anastomoses, temporo-occipital to angular",
+   "structure": null,
+   "sn": 77,
+   "tn": 78,
+   "centreline": {
+    "offset": 3794,
+    "count": 18
+   },
+   "length_mm": 9.0,
+   "drawn_length_mm": 34.51,
+   "radius_mm": [
+    0.211,
+    0.211
+   ],
+   "cells": [
+    10
+   ],
+   "solver_radius_mm": [
+    0.2113
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "drawn along this person's pial surface (FastSurfer, pial_paths.json) between the two branches; a lumped bundle of leptomeningeal anastomoses, solved over length_mm, not this path",
+    "topology": {
+     "provenance": "reference",
+     "source": "leptomeningeal anastomoses join neighbouring ACA/PCA and MCA cortical branches (Vander Eecken & Adams 1953; Brozici 2003)"
+    },
+    "calibre": {
+     "provenance": "reference",
+     "source": "Vander Eecken HM, Adams RD, J Neuropathol Exp Neurol 12:132 (1953), cadaver injection: ACA-MCA 5.4 +- 1.7 anastomoses per hemisphere, 319 +- 87 um diameter; PCA-MCA 3.8 +- 0.9, 362 +- 98 um (as tabulated by Pham M, Bendszus M, Clin Neuroradiol 26:141 (2016)); pial length-to-radius ratio 10 from Padmos RM et al., J R Soc Interface 19:20220649 (2022)"
+    }
+   },
+   "modelled": true,
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 490,
+    "count": 5,
+    "s": [
+     0.0,
+     0.15,
+     0.45,
+     0.75,
+     1.0
+    ],
+    "cell_s": [
+     0.05,
+     0.15,
+     0.45,
+     0.75,
+     0.95
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "kind": "pial-link",
+   "join": {
+    "parent": "r-pca-to",
+    "s": 0.9,
+    "recipient": "r-m3-p2",
+    "s_recipient": 0.9
+   },
+   "anastomoses": {
+    "family": "pca-mca",
+    "count": 1.9,
+    "radius_mm": 0.18,
+    "lumped_radius_mm": 0.2113,
+    "length_mm": 9.0,
+    "lumping": "n parallel anastomoses of radius r as one vessel of the same length and Poiseuille resistance: r_eq = r n^(1/4)"
+   }
+  },
+  {
+   "id": "l-lma-fp-f2",
+   "index": 79,
+   "name": "Left ACA-MCA anastomoses, frontopolar to prefrontal",
+   "structure": null,
+   "sn": 79,
+   "tn": 80,
+   "centreline": {
+    "offset": 3812,
+    "count": 32
+   },
+   "length_mm": 8.0,
+   "drawn_length_mm": 59.63,
+   "radius_mm": [
+    0.185,
+    0.185
+   ],
+   "cells": [
+    8
+   ],
+   "solver_radius_mm": [
+    0.1853
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "drawn along this person's pial surface (FastSurfer, pial_paths.json) between the two branches; a lumped bundle of leptomeningeal anastomoses, solved over length_mm, not this path",
+    "topology": {
+     "provenance": "reference",
+     "source": "leptomeningeal anastomoses join neighbouring ACA/PCA and MCA cortical branches (Vander Eecken & Adams 1953; Brozici 2003)"
+    },
+    "calibre": {
+     "provenance": "reference",
+     "source": "Vander Eecken HM, Adams RD, J Neuropathol Exp Neurol 12:132 (1953), cadaver injection: ACA-MCA 5.4 +- 1.7 anastomoses per hemisphere, 319 +- 87 um diameter; PCA-MCA 3.8 +- 0.9, 362 +- 98 um (as tabulated by Pham M, Bendszus M, Clin Neuroradiol 26:141 (2016)); pial length-to-radius ratio 10 from Padmos RM et al., J R Soc Interface 19:20220649 (2022)"
+    }
+   },
+   "modelled": true,
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 495,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1875,
+     0.4375,
+     0.6875,
+     1.0
+    ],
+    "cell_s": [
+     0.0625,
+     0.1875,
+     0.4375,
+     0.6875,
+     0.9375
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "kind": "pial-link",
+   "join": {
+    "parent": "l-frontopolar",
+    "s": 0.9,
+    "recipient": "l-m3-f2",
+    "s_recipient": 0.9
+   },
+   "anastomoses": {
+    "family": "aca-mca",
+    "count": 1.8,
+    "radius_mm": 0.16,
+    "lumped_radius_mm": 0.1853,
+    "length_mm": 8.0,
+    "lumping": "n parallel anastomoses of radius r as one vessel of the same length and Poiseuille resistance: r_eq = r n^(1/4)"
+   }
+  },
+  {
+   "id": "l-lma-cm-f1",
+   "index": 80,
+   "name": "Left ACA-MCA anastomoses, callosomarginal to precentral",
+   "structure": null,
+   "sn": 81,
+   "tn": 82,
+   "centreline": {
+    "offset": 3844,
+    "count": 40
+   },
+   "length_mm": 8.0,
+   "drawn_length_mm": 76.13,
+   "radius_mm": [
+    0.185,
+    0.185
+   ],
+   "cells": [
+    8
+   ],
+   "solver_radius_mm": [
+    0.1853
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "drawn along this person's pial surface (FastSurfer, pial_paths.json) between the two branches; a lumped bundle of leptomeningeal anastomoses, solved over length_mm, not this path",
+    "topology": {
+     "provenance": "reference",
+     "source": "leptomeningeal anastomoses join neighbouring ACA/PCA and MCA cortical branches (Vander Eecken & Adams 1953; Brozici 2003)"
+    },
+    "calibre": {
+     "provenance": "reference",
+     "source": "Vander Eecken HM, Adams RD, J Neuropathol Exp Neurol 12:132 (1953), cadaver injection: ACA-MCA 5.4 +- 1.7 anastomoses per hemisphere, 319 +- 87 um diameter; PCA-MCA 3.8 +- 0.9, 362 +- 98 um (as tabulated by Pham M, Bendszus M, Clin Neuroradiol 26:141 (2016)); pial length-to-radius ratio 10 from Padmos RM et al., J R Soc Interface 19:20220649 (2022)"
+    }
+   },
+   "modelled": true,
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 500,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1875,
+     0.4375,
+     0.6875,
+     1.0
+    ],
+    "cell_s": [
+     0.0625,
+     0.1875,
+     0.4375,
+     0.6875,
+     0.9375
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "kind": "pial-link",
+   "join": {
+    "parent": "l-callosomarginal",
+    "s": 0.84,
+    "recipient": "l-m3-f1",
+    "s_recipient": 0.9
+   },
+   "anastomoses": {
+    "family": "aca-mca",
+    "count": 1.8,
+    "radius_mm": 0.16,
+    "lumped_radius_mm": 0.1853,
+    "length_mm": 8.0,
+    "lumping": "n parallel anastomoses of radius r as one vessel of the same length and Poiseuille resistance: r_eq = r n^(1/4)"
+   }
+  },
+  {
+   "id": "l-lma-cm-p1",
+   "index": 81,
+   "name": "Left ACA-MCA anastomoses, paracentral to parietal",
+   "structure": null,
+   "sn": 83,
+   "tn": 84,
+   "centreline": {
+    "offset": 3884,
+    "count": 68
+   },
+   "length_mm": 8.0,
+   "drawn_length_mm": 129.21,
+   "radius_mm": [
+    0.185,
+    0.185
+   ],
+   "cells": [
+    8
+   ],
+   "solver_radius_mm": [
+    0.1853
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "drawn along this person's pial surface (FastSurfer, pial_paths.json) between the two branches; a lumped bundle of leptomeningeal anastomoses, solved over length_mm, not this path",
+    "topology": {
+     "provenance": "reference",
+     "source": "leptomeningeal anastomoses join neighbouring ACA/PCA and MCA cortical branches (Vander Eecken & Adams 1953; Brozici 2003)"
+    },
+    "calibre": {
+     "provenance": "reference",
+     "source": "Vander Eecken HM, Adams RD, J Neuropathol Exp Neurol 12:132 (1953), cadaver injection: ACA-MCA 5.4 +- 1.7 anastomoses per hemisphere, 319 +- 87 um diameter; PCA-MCA 3.8 +- 0.9, 362 +- 98 um (as tabulated by Pham M, Bendszus M, Clin Neuroradiol 26:141 (2016)); pial length-to-radius ratio 10 from Padmos RM et al., J R Soc Interface 19:20220649 (2022)"
+    }
+   },
+   "modelled": true,
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 505,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1875,
+     0.4375,
+     0.6875,
+     1.0
+    ],
+    "cell_s": [
+     0.0625,
+     0.1875,
+     0.4375,
+     0.6875,
+     0.9375
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "kind": "pial-link",
+   "join": {
+    "parent": "l-callosomarginal",
+    "s": 0.92,
+    "recipient": "l-m3-p1",
+    "s_recipient": 0.84
+   },
+   "anastomoses": {
+    "family": "aca-mca",
+    "count": 1.8,
+    "radius_mm": 0.16,
+    "lumped_radius_mm": 0.1853,
+    "length_mm": 8.0,
+    "lumping": "n parallel anastomoses of radius r as one vessel of the same length and Poiseuille resistance: r_eq = r n^(1/4)"
+   }
+  },
+  {
+   "id": "r-lma-pc-p1",
+   "index": 82,
+   "name": "Right ACA-MCA anastomoses, pericallosal to parietal",
+   "structure": null,
+   "sn": 85,
+   "tn": 86,
+   "centreline": {
+    "offset": 3952,
+    "count": 60
+   },
+   "length_mm": 8.0,
+   "drawn_length_mm": 113.77,
+   "radius_mm": [
+    0.185,
+    0.185
+   ],
+   "cells": [
+    8
+   ],
+   "solver_radius_mm": [
+    0.1853
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "drawn along this person's pial surface (FastSurfer, pial_paths.json) between the two branches; a lumped bundle of leptomeningeal anastomoses, solved over length_mm, not this path",
+    "topology": {
+     "provenance": "reference",
+     "source": "leptomeningeal anastomoses join neighbouring ACA/PCA and MCA cortical branches (Vander Eecken & Adams 1953; Brozici 2003)"
+    },
+    "calibre": {
+     "provenance": "reference",
+     "source": "Vander Eecken HM, Adams RD, J Neuropathol Exp Neurol 12:132 (1953), cadaver injection: ACA-MCA 5.4 +- 1.7 anastomoses per hemisphere, 319 +- 87 um diameter; PCA-MCA 3.8 +- 0.9, 362 +- 98 um (as tabulated by Pham M, Bendszus M, Clin Neuroradiol 26:141 (2016)); pial length-to-radius ratio 10 from Padmos RM et al., J R Soc Interface 19:20220649 (2022)"
+    }
+   },
+   "modelled": true,
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 510,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1875,
+     0.4375,
+     0.6875,
+     1.0
+    ],
+    "cell_s": [
+     0.0625,
+     0.1875,
+     0.4375,
+     0.6875,
+     0.9375
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "kind": "pial-link",
+   "join": {
+    "parent": "r-pericallosal",
+    "s": 0.9,
+    "recipient": "r-m3-p1",
+    "s_recipient": 0.84
+   },
+   "anastomoses": {
+    "family": "aca-mca",
+    "count": 1.8,
+    "radius_mm": 0.16,
+    "lumped_radius_mm": 0.1853,
+    "length_mm": 8.0,
+    "lumping": "n parallel anastomoses of radius r as one vessel of the same length and Poiseuille resistance: r_eq = r n^(1/4)"
+   }
+  },
+  {
+   "id": "r-lma-cm-f2",
+   "index": 83,
+   "name": "Right ACA-MCA anastomoses, callosomarginal to prefrontal",
+   "structure": null,
+   "sn": 87,
+   "tn": 88,
+   "centreline": {
+    "offset": 4012,
+    "count": 44
+   },
+   "length_mm": 8.0,
+   "drawn_length_mm": 85.08,
+   "radius_mm": [
+    0.185,
+    0.185
+   ],
+   "cells": [
+    8
+   ],
+   "solver_radius_mm": [
+    0.1853
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "drawn along this person's pial surface (FastSurfer, pial_paths.json) between the two branches; a lumped bundle of leptomeningeal anastomoses, solved over length_mm, not this path",
+    "topology": {
+     "provenance": "reference",
+     "source": "leptomeningeal anastomoses join neighbouring ACA/PCA and MCA cortical branches (Vander Eecken & Adams 1953; Brozici 2003)"
+    },
+    "calibre": {
+     "provenance": "reference",
+     "source": "Vander Eecken HM, Adams RD, J Neuropathol Exp Neurol 12:132 (1953), cadaver injection: ACA-MCA 5.4 +- 1.7 anastomoses per hemisphere, 319 +- 87 um diameter; PCA-MCA 3.8 +- 0.9, 362 +- 98 um (as tabulated by Pham M, Bendszus M, Clin Neuroradiol 26:141 (2016)); pial length-to-radius ratio 10 from Padmos RM et al., J R Soc Interface 19:20220649 (2022)"
+    }
+   },
+   "modelled": true,
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 515,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1875,
+     0.4375,
+     0.6875,
+     1.0
+    ],
+    "cell_s": [
+     0.0625,
+     0.1875,
+     0.4375,
+     0.6875,
+     0.9375
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "kind": "pial-link",
+   "join": {
+    "parent": "r-callosomarginal",
+    "s": 0.84,
+    "recipient": "r-m3-f2",
+    "s_recipient": 0.9
+   },
+   "anastomoses": {
+    "family": "aca-mca",
+    "count": 1.8,
+    "radius_mm": 0.16,
+    "lumped_radius_mm": 0.1853,
+    "length_mm": 8.0,
+    "lumping": "n parallel anastomoses of radius r as one vessel of the same length and Poiseuille resistance: r_eq = r n^(1/4)"
+   }
+  },
+  {
+   "id": "r-lma-cm-f1",
+   "index": 84,
+   "name": "Right ACA-MCA anastomoses, paracentral to precentral",
+   "structure": null,
+   "sn": 89,
+   "tn": 90,
+   "centreline": {
+    "offset": 4056,
+    "count": 46
+   },
+   "length_mm": 8.0,
+   "drawn_length_mm": 86.3,
+   "radius_mm": [
+    0.185,
+    0.185
+   ],
+   "cells": [
+    8
+   ],
+   "solver_radius_mm": [
+    0.1853
+   ],
+   "geometry": {
+    "provenance": "illustrative",
+    "method": "drawn along this person's pial surface (FastSurfer, pial_paths.json) between the two branches; a lumped bundle of leptomeningeal anastomoses, solved over length_mm, not this path",
+    "topology": {
+     "provenance": "reference",
+     "source": "leptomeningeal anastomoses join neighbouring ACA/PCA and MCA cortical branches (Vander Eecken & Adams 1953; Brozici 2003)"
+    },
+    "calibre": {
+     "provenance": "reference",
+     "source": "Vander Eecken HM, Adams RD, J Neuropathol Exp Neurol 12:132 (1953), cadaver injection: ACA-MCA 5.4 +- 1.7 anastomoses per hemisphere, 319 +- 87 um diameter; PCA-MCA 3.8 +- 0.9, 362 +- 98 um (as tabulated by Pham M, Bendszus M, Clin Neuroradiol 26:141 (2016)); pial length-to-radius ratio 10 from Padmos RM et al., J R Soc Interface 19:20220649 (2022)"
+    }
+   },
+   "modelled": true,
+   "params": {
+    "E_Pa": 1600000.0,
+    "h": "openBF empirical h(R) (Avolio 1980)",
+    "source": "Alastruey 2007 (E by vessel class)",
+    "gamma_profile": 2
+   },
+   "samples": {
+    "offset": 520,
+    "count": 5,
+    "s": [
+     0.0,
+     0.1875,
+     0.4375,
+     0.6875,
+     1.0
+    ],
+    "cell_s": [
+     0.0625,
+     0.1875,
+     0.4375,
+     0.6875,
+     0.9375
+    ],
+    "kind": [
+     "end-cell",
+     "cell",
+     "cell",
+     "cell",
+     "end-cell"
+    ]
+   },
+   "state": "open",
+   "kind": "pial-link",
+   "join": {
+    "parent": "r-callosomarginal",
+    "s": 0.92,
+    "recipient": "r-m3-f1",
+    "s_recipient": 0.9
+   },
+   "anastomoses": {
+    "family": "aca-mca",
+    "count": 1.8,
+    "radius_mm": 0.16,
+    "lumped_radius_mm": 0.1853,
+    "length_mm": 8.0,
+    "lumping": "n parallel anastomoses of radius r as one vessel of the same length and Poiseuille resistance: r_eq = r n^(1/4)"
+   }
+  }
+ ],
+ "n_samples": 525,
+ "n_points": 4102
+}

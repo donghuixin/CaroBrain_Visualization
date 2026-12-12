@@ -1,0 +1,148 @@
+{
+  "id": "v2",
+  "defaultView": "brain",
+  "brain": "IXI165-HH-1589",
+  "cfd": "case_k_012_left",
+  "cameras": [
+    {
+      "title": "脑内全景",
+      "dir": [
+        -0.4,
+        -0.89,
+        -0.66
+      ],
+      "target": [
+        0,
+        -2,
+        -3
+      ],
+      "height": 220,
+      "tissue": 44,
+      "slug": "brain"
+    },
+    {
+      "title": "脑底动脉",
+      "dir": [
+        0.04,
+        -1,
+        -0.47
+      ],
+      "target": [
+        0,
+        -23,
+        -17
+      ],
+      "height": 143,
+      "tissue": 32,
+      "slug": "base"
+    },
+    {
+      "title": "Willis 环",
+      "dir": [
+        0.08,
+        -1,
+        -0.19
+      ],
+      "target": [
+        -3,
+        -24,
+        -19
+      ],
+      "height": 84,
+      "tissue": 27,
+      "slug": "willis"
+    },
+    {
+      "title": "颈动脉 CFD",
+      "dir": [
+        -0.85,
+        0.025,
+        0.51
+      ],
+      "target": [
+        0,
+        -1,
+        0
+      ],
+      "height": 90,
+      "tilt": -0.44,
+      "slug": "cfd"
+    },
+    {
+      "title": "头颈全景",
+      "dir": [
+        0.74,
+        0.06,
+        0.88
+      ],
+      "target": [
+        0,
+        76,
+        1
+      ],
+      "height": 412,
+      "layers": [
+        35,
+        30,
+        14,
+        25,
+        79,
+        98
+      ],
+      "slug": "head"
+    },
+    {
+      "title": "颈动脉分叉",
+      "dir": [
+        1,
+        0.035,
+        0.51
+      ],
+      "target": [
+        22,
+        5,
+        2
+      ],
+      "height": 195,
+      "layers": [
+        20,
+        13,
+        25,
+        30,
+        65,
+        100
+      ],
+      "slug": "neck"
+    },
+    {
+      "title": "管壁近景",
+      "dir": [
+        1,
+        0.01,
+        0.3
+      ],
+      "target": [
+        30,
+        -2,
+        1
+      ],
+      "height": 90,
+      "layers": [
+        0,
+        5,
+        13,
+        16,
+        38,
+        100
+      ],
+      "slug": "pulse"
+    }
+  ],
+  "attribution": [
+    "IXI Dataset · CC BY-SA 3.0",
+    "Eulzer, Richter, Probst, Hundertmark & Lawonn · Zenodo 23593571 · CC BY 4.0",
+    "Z-Anatomy · CC BY-SA 4.0 / BodyParts3D · CC BY-SA 2.1 JP"
+  ],
+  "dataVersion": "v1",
+  "atlasVersion": "v2"
+}

@@ -1,0 +1,314 @@
+{
+ "format": "ba-hemo-sim-v0.1",
+ "id": "ixi165-cfd-v2-baseline-display-v1",
+ "version": "v2",
+ "kind": "3d-cfd",
+ "scenario": {
+  "name": "baseline",
+  "label": "Baseline (healthy, at rest)",
+  "events": []
+ },
+ "created": "2026-10-03T10:37:47Z",
+ "space": "subject:ixi:IXI165",
+ "pack": {
+  "id": "ixi-165-v0",
+  "version": "0.1.1"
+ },
+ "provenance": "simulated",
+ "methods": "Pulsatile 3D lattice Boltzmann flow through IXI-165's TOF-MRA lumen, driven by openBF v4; 20,000 recorded tracers and wall shear stress. Display copy uses u16 quantization; the source simulation and measured display errors are linked in the header.",
+ "model": {
+  "name": "ba-hemo sparse lattice Boltzmann (CuPy/CUDA)",
+  "version": "39215cded05fbee0399d6cde2178d50a1bd08e54",
+  "equations": "weakly compressible Navier-Stokes via lattice Boltzmann: D3Q19, regularised BGK collision (Latt & Chopard 2006), Bouzidi linear interpolated bounce-back walls with local mass correction, velocity bounce-back inlets (Womersley profiles), anti-bounce-back pressure outlets with a characteristic (non-reflecting) correction",
+  "blood": {
+   "rho_kg_m3": 1060.0,
+   "mu_Pa_s": 0.004,
+   "rheology": "Newtonian"
+  },
+  "lattice": {
+   "dx_mm": 0.075,
+   "dt_s": 1.7301038062283736e-06,
+   "nodes": 8714945,
+   "tau": 0.5034819699244848,
+   "mach_max_design": 0.1,
+   "U_max_design_m_s": 2.5
+  },
+  "subgrid": null,
+  "start": {
+   "init_fields": null,
+   "ramp_s": null,
+   "transition_from_1d": null
+  },
+  "boundary_network": null,
+  "outlets": "Thevenin coupling to the 1D network: P(t) = P_1D(t) + R_d (Q - Q_1D(t))",
+  "wss": "viscous stress from the non-equilibrium moments, extrapolated to the wall by a weighted linear fit in depth over near-wall nodes (validated against Womersley flow)",
+  "citation": "Latt J, Chopard B. Math Comput Simul 72:165 (2006); Bouzidi M et al. Phys Fluids 13:3452 (2001)"
+ },
+ "inputs": [
+  {
+   "what": "This 3D CFD in full: every tracer, and wall shear stress as float32",
+   "provenance": "simulated",
+   "source": "ixi165-cfd-v2-baseline (header sha256 825f54df5758099ee70572e86facfd4ffb973f3a2a7fc440714e06d3b4ce90b4)"
+  },
+  {
+   "what": "Lumen geometry (wall mesh, inlets, outlets)",
+   "provenance": "derived",
+   "source": "ixi (IXI165 TOF-MRA, pack ixi-165-v0 volumes/mra; TopCoW classes from volumes/vessels)"
+  },
+  {
+   "what": "Flow extensions at every inlet and outlet (straight tubes, 8 radii in, 5 radii out)",
+   "provenance": "illustrative",
+   "source": "pipelines/sim/hemo/cfd/domain.py"
+  },
+  {
+   "what": "Inlet flow waveforms (L/R ICA, BA) and outlet pressure and flow references",
+   "provenance": "simulated",
+   "source": "ixi165-1d-v4-baseline (openBF 1D network of this person; header sha256 b23793ce4f9aac4a)"
+  },
+  {
+   "what": "Outlet flow shares (territory flows from the 1D network, split by r^3 within a territory)",
+   "provenance": "derived",
+   "source": "ixi165-1d-v4-baseline; Murray's law"
+  },
+  {
+   "what": "Blood density and viscosity",
+   "provenance": "reference",
+   "source": "rho 1060 kg/m3, mu 4 mPa s"
+  }
+ ],
+ "units": {
+  "length": "mm",
+  "radius": "mm",
+  "flow": "mL/s",
+  "pressure": "mmHg",
+  "velocity": "cm/s",
+  "wss": "Pa",
+  "osi": "1",
+  "time": "s"
+ },
+ "time": {
+  "base": "cardiac-cycle",
+  "periodic": true,
+  "period_s": 1.0,
+  "frames": 100,
+  "dt_s": 0.01,
+  "t0_s": 0.01
+ },
+ "files": {
+  "surfaces": [
+   "surfaces/wall.glb",
+   "surfaces/wall.wss.u16",
+   "surfaces/wall.tawss.f32",
+   "surfaces/wall.osi.f32",
+   "surfaces/wall.segment.f32",
+   "surfaces/wall.pressure.f32"
+  ],
+  "lines": [],
+  "particles": [
+   "particles/tracers.u16"
+  ],
+  "volumes": [],
+  "caps": "caps.json",
+  "preview": "preview.py"
+ },
+ "fields": {
+  "surfaces/wall.tawss.f32": {
+   "quantity": "time-averaged wall shear stress",
+   "units": "Pa",
+   "layout": "[vertex]"
+  },
+  "surfaces/wall.osi.f32": {
+   "quantity": "oscillatory shear index",
+   "units": "1",
+   "layout": "[vertex]"
+  },
+  "surfaces/wall.pressure.f32": {
+   "quantity": "cycle-mean pressure next to the wall",
+   "units": "mmHg",
+   "layout": "[vertex]"
+  },
+  "surfaces/wall.segment.f32": {
+   "quantity": "segment code",
+   "layout": "[vertex]",
+   "codes": {
+    "1": "acom",
+    "2": "ba",
+    "3": "distal",
+    "4": "l-aca",
+    "5": "l-ica",
+    "6": "l-mca",
+    "7": "l-pca",
+    "8": "l-pcom",
+    "9": "r-aca",
+    "10": "r-ica",
+    "11": "r-mca",
+    "12": "r-pca",
+    "13": "r-pcom",
+    "14": "third-a2"
+   }
+  },
+  "surfaces/wall.wss.u16": {
+   "quantity": "wall shear stress magnitude",
+   "units": "Pa",
+   "layout": "[frame][vertex]",
+   "dtype": "u16",
+   "decode": {
+    "offset": 0.0,
+    "scale": 0.0022558935452252626
+   },
+   "transfer": "linear",
+   "range": [
+    0.0,
+    147.83998107910156
+   ]
+  }
+ },
+ "validation": {
+  "summary": "Three 1 s cycles at dx 0.075 mm; 100 final-cycle frames, no NaNs; left MCA cycle-to-cycle flow periodicity at most 0.47%. Grid comparison accompanies the release.",
+  "report": "research/2026-10-02-cfd-cow.md"
+ },
+ "pipeline": {
+  "path": "pipelines/sim/hemo/cfd-display/",
+  "commit": "d88ca51812f8424ba8918f0313a4833869393cf6"
+ },
+ "display": {
+  "version": "v1",
+  "what": "A display copy for a viewer's first loop: the 20,000 tracers an engine draws by default (1 in 5 of 100,000, from the first), positions, speeds and per-frame wall fields as u16. The source keeps everything.",
+  "of": {
+   "id": "ixi165-cfd-v2-baseline",
+   "version": "v2",
+   "created": "2026-10-02T05:36:51Z",
+   "header_sha256": "825f54df5758099ee70572e86facfd4ffb973f3a2a7fc440714e06d3b4ce90b4",
+   "pipeline": {
+    "path": "pipelines/sim/hemo/cfd/",
+    "commit": "39215cded05fbee0399d6cde2178d50a1bd08e54",
+    "simulation_commit": "f9486bfaa55f557c790f1b535438d81c55b31116",
+    "simulation_commit_note": null
+   }
+  },
+  "files": {
+   "particles/tracers.u16": "particles/tracers.f32",
+   "particles/tracers.speed.u16": "particles/tracers.speed.f32",
+   "particles/tracers.respawn.u8": "particles/tracers.respawn.u8",
+   "particles/tracers.json": "particles/tracers.json",
+   "surfaces/wall.glb": "surfaces/wall.glb",
+   "surfaces/wall.wss.u16": "surfaces/wall.wss.f32",
+   "surfaces/wall.tawss.f32": "surfaces/wall.tawss.f32",
+   "surfaces/wall.osi.f32": "surfaces/wall.osi.f32",
+   "surfaces/wall.segment.f32": "surfaces/wall.segment.f32",
+   "surfaces/wall.pressure.f32": "surfaces/wall.pressure.f32",
+   "caps.json": "caps.json"
+  },
+  "left_out": [
+   "lines/streamlines",
+   "lines/streamlines-mean",
+   "volumes/velocity-mean",
+   "volumes/velocity"
+  ],
+  "errors": {
+   "local_radius": {
+    "vertices_without_a_hit": 122,
+    "ray_mm": {
+     "min": 0.0005649519497528672,
+     "p1": 0.289411896944046,
+     "median": 1.1832499866485595,
+     "max": 15.485897338867188
+    },
+    "vertex_mm": {
+     "min": 0.049413663253188134,
+     "p1": 0.3212058757543564,
+     "median": 1.1608286862373352,
+     "max": 4.601194417953491
+    },
+    "vertices_without_a_radius": 0,
+    "at_caps_over_cap_radius": {
+     "caps": 30,
+     "median": 0.9737790325339193,
+     "min": 0.6914032883033352,
+     "max": 1.1553743363413667
+    }
+   },
+   "positions": {
+    "positions": 2000000,
+    "drawn": 1982883,
+    "max_error_mm": 0.0007889890041239363,
+    "max_error_over_local_radius": 0.004073342408335052,
+    "worst": {
+     "error_mm": 0.0007414908270575384,
+     "local_radius_mm": 0.1820349857012431
+    },
+    "p99_9_error_over_local_radius": 0.0015858597509207132,
+    "without_a_local_radius": 0,
+    "outside_wall_full": 4488,
+    "outside_wall_rounded": 4489,
+    "crossed_out": 18,
+    "crossed_in": 17,
+    "extension_flips": 10
+   },
+   "positions_f16_control": {
+    "positions": 2000000,
+    "drawn": 1982883,
+    "max_error_mm": 0.022173157660001018,
+    "max_error_over_local_radius": 0.08111317500157036,
+    "worst": {
+     "error_mm": 0.014765435651593292,
+     "local_radius_mm": 0.1820349857012431
+    },
+    "p99_9_error_over_local_radius": 0.032611631291184794,
+    "without_a_local_radius": 0,
+    "outside_wall_full": 4488,
+    "outside_wall_rounded": 4893,
+    "crossed_out": 606,
+    "crossed_in": 201,
+    "extension_flips": 123
+   },
+   "speed": {
+    "max_error_cm_s": 0.0017852783203125,
+    "peak_frame": 23,
+    "default_top_cm_s": {
+     "full": 155.41332778930663,
+     "copy": 155.41288146972656
+    }
+   },
+   "respawn_equal": true,
+   "fields": {
+    "surfaces/wall.wss.u16": {
+     "max_error": 0.001129150390625,
+     "max_error_smoothed": 0.0010576218069820139,
+     "default_top": 45.683138370513916,
+     "percentiles": {
+      "p5": 0.05310539845377206,
+      "p50": 4.211640357971191,
+      "p95": 21.820802688598633
+     },
+     "near": {
+      "p5": {
+       "max_error": 0.0011278800666332245,
+       "max_error_smoothed": 0.0006561807096178718,
+       "default_steps": 5.088922853416579e-05,
+       "default_steps_smoothed": 2.960645469259266e-05,
+       "linear_steps": 0.014380470849573612,
+       "linear_steps_smoothed": 0.008366304047627865
+      },
+      "p50": {
+       "max_error": 0.0011277198791503906,
+       "max_error_smoothed": 0.0006669876447158932,
+       "default_steps": 0.0016827293414391046,
+       "default_steps_smoothed": 0.0009952468701592504,
+       "linear_steps": 0.01437842845916748,
+       "linear_steps_smoothed": 0.008504092470127638
+      },
+      "p95": {
+       "max_error": 0.0011272430419921875,
+       "max_error_smoothed": 0.0006385495006289633,
+       "default_steps": 0.006271423796132093,
+       "default_steps_smoothed": 0.003552574186818977,
+       "linear_steps": 0.01437234878540039,
+       "linear_steps_smoothed": 0.008141506133019281
+      }
+     }
+    }
+   }
+  }
+ }
+}

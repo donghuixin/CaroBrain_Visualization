@@ -1,0 +1,67 @@
+{
+  "header.json": {
+    "remote": "ixi165-1d-v4fc1-baseline/header.json",
+    "bytes": 15735,
+    "sha256": "e3a65da2bc04f6b1e5dbf010508c9c44b005bb1fe296c1393c7e582cde704360"
+  },
+  "graph.json": {
+    "remote": "ixi165-1d-v4fc1-baseline/graph.json",
+    "bytes": 100725,
+    "sha256": "dd08a7baeb1dff56856539a9ecf7133ec76a7f814defca81bd4594158bff69a4"
+  },
+  "centrelines.f32": {
+    "remote": "ixi165-1d-v4fc1-baseline/centrelines.f32",
+    "bytes": 44448,
+    "sha256": "ebb0c229e19de140008701be049ef76f8b9df0fca31d0253c8fa4d14aa03ec6b"
+  },
+  "centrelines.offsets.u32": {
+    "remote": "ixi165-1d-v4fc1-baseline/centrelines.offsets.u32",
+    "bytes": 304,
+    "sha256": "82344362487165d27a52367c63bcd33c6134053d43988d74845758fd1d2d1f6b"
+  },
+  "centrelines.radius.f32": {
+    "remote": "ixi165-1d-v4fc1-baseline/centrelines.radius.f32",
+    "bytes": 14816,
+    "sha256": "bce0c9a2d86b1741250ccc0fd887f13303fd34054bb0fe536af07ab1e6308e1e"
+  },
+  "series/flow.f32": {
+    "remote": "ixi165-1d-v4fc1-baseline/series/flow.f32",
+    "bytes": 150000,
+    "sha256": "d391847cc32300437b549a0de39b8bd7ca6d95bf330dda6e1340e17c88705381"
+  },
+  "series/pressure.f32": {
+    "remote": "ixi165-1d-v4fc1-baseline/series/pressure.f32",
+    "bytes": 150000,
+    "sha256": "01935bd537476fd6ee6e36a3dec2267985b8e9b6e4396312397a19aa6a28cb11"
+  },
+  "series/velocity.f32": {
+    "remote": "ixi165-1d-v4fc1-baseline/series/velocity.f32",
+    "bytes": 150000,
+    "sha256": "e50d6c463d41ed4e53488f84a4852b059d2037e400892477e76149b1b2f36cb1"
+  },
+  "series/area.f32": {
+    "remote": "ixi165-1d-v4fc1-baseline/series/area.f32",
+    "bytes": 150000,
+    "sha256": "beb4b6fcc86f753fc95170da7dcf561b02664bf424e62ca7227249d8b077f589"
+  },
+  "solver/ixi165_baseline.yaml": {
+    "remote": "ixi165-1d-v4fc1-baseline/solver/ixi165_baseline.yaml",
+    "bytes": 14360,
+    "sha256": "6a3c99e20adb7d19c6b76184ba1724e2fdc144086d9f681aad478009b766d4a2"
+  },
+  "solver/ixi165_baseline_inlet.dat": {
+    "remote": "ixi165-1d-v4fc1-baseline/solver/ixi165_baseline_inlet.dat",
+    "bytes": 3420,
+    "sha256": "ea00479ed5829598fadfc1e22c544f6ff282352a082ba572bb4532f304b3a1a8"
+  },
+  "solver/model_meta.json": {
+    "remote": "ixi165-1d-v4fc1-baseline/solver/model_meta.json",
+    "bytes": 66063,
+    "sha256": "f3b9bd5a0a06fd1e2ca5f7742d04087dc542bbbd1b63955d39c485108ceb4e4b"
+  },
+  "outlets.json": {
+    "remote": "ixi165-1d-v4fc1-baseline/outlets.json",
+    "bytes": 7576,
+    "sha256": "71cf1f210dc818b5b51034e639840a20b6e33972b72a576ac883b995dc289904"
+  }
+}

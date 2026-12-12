@@ -1,0 +1,167 @@
+{
+ "format": "ba-hemo-sim-v0",
+ "id": "ixi165-cfd-v2-baseline",
+ "version": "v2",
+ "kind": "3d-cfd",
+ "scenario": {
+  "name": "baseline",
+  "label": "Baseline (healthy, at rest)",
+  "events": []
+ },
+ "created": "2026-10-02T05:36:51Z",
+ "space": "subject:ixi:IXI165",
+ "pack": {
+  "id": "ixi-165-v0",
+  "version": "0.1.1"
+ },
+ "provenance": "simulated",
+ "methods": "3D lattice Boltzmann flow (D3Q19, regularised, curved walls) through this person's Circle of Willis from TOF-MRA, driven by the 1D network's pulsatile flows and pressures.",
+ "model": {
+  "name": "ba-hemo sparse lattice Boltzmann (CuPy/CUDA)",
+  "version": "39215cded05fbee0399d6cde2178d50a1bd08e54",
+  "equations": "weakly compressible Navier-Stokes via lattice Boltzmann: D3Q19, regularised BGK collision (Latt & Chopard 2006), Bouzidi linear interpolated bounce-back walls with local mass correction, velocity bounce-back inlets (Womersley profiles), anti-bounce-back pressure outlets with a characteristic (non-reflecting) correction",
+  "blood": {
+   "rho_kg_m3": 1060.0,
+   "mu_Pa_s": 0.004,
+   "rheology": "Newtonian"
+  },
+  "lattice": {
+   "dx_mm": 0.075,
+   "dt_s": 1.7301038062283736e-06,
+   "nodes": 8714945,
+   "tau": 0.5034819699244848,
+   "mach_max_design": 0.1,
+   "U_max_design_m_s": 2.5
+  },
+  "subgrid": null,
+  "start": {
+   "init_fields": null,
+   "ramp_s": null,
+   "transition_from_1d": null
+  },
+  "boundary_network": null,
+  "outlets": "Thevenin coupling to the 1D network: P(t) = P_1D(t) + R_d (Q - Q_1D(t))",
+  "wss": "viscous stress from the non-equilibrium moments, extrapolated to the wall by a weighted linear fit in depth over near-wall nodes (validated against Womersley flow)",
+  "citation": "Latt J, Chopard B. Math Comput Simul 72:165 (2006); Bouzidi M et al. Phys Fluids 13:3452 (2001)"
+ },
+ "inputs": [
+  {
+   "what": "Lumen geometry (wall mesh, inlets, outlets)",
+   "provenance": "derived",
+   "source": "ixi (IXI165 TOF-MRA, pack ixi-165-v0 volumes/mra; TopCoW classes from volumes/vessels)"
+  },
+  {
+   "what": "Flow extensions at every inlet and outlet (straight tubes, 8 radii in, 5 radii out)",
+   "provenance": "illustrative",
+   "source": "pipelines/sim/hemo/cfd/domain.py"
+  },
+  {
+   "what": "Inlet flow waveforms (L/R ICA, BA) and outlet pressure and flow references",
+   "provenance": "simulated",
+   "source": "ixi165-1d-v4-baseline (openBF 1D network of this person; header sha256 b23793ce4f9aac4a)"
+  },
+  {
+   "what": "Outlet flow shares (territory flows from the 1D network, split by r^3 within a territory)",
+   "provenance": "derived",
+   "source": "ixi165-1d-v4-baseline; Murray's law"
+  },
+  {
+   "what": "Blood density and viscosity",
+   "provenance": "reference",
+   "source": "rho 1060 kg/m3, mu 4 mPa s"
+  }
+ ],
+ "units": {
+  "length": "mm",
+  "radius": "mm",
+  "flow": "mL/s",
+  "pressure": "mmHg",
+  "velocity": "cm/s",
+  "wss": "Pa",
+  "osi": "1",
+  "time": "s"
+ },
+ "time": {
+  "base": "cardiac-cycle",
+  "periodic": true,
+  "period_s": 1.0,
+  "frames": 100,
+  "dt_s": 0.01,
+  "t0_s": 0.01
+ },
+ "files": {
+  "surfaces": [
+   "surfaces/wall.glb",
+   "surfaces/wall.wss.f32",
+   "surfaces/wall.tawss.f32",
+   "surfaces/wall.osi.f32",
+   "surfaces/wall.segment.f32",
+   "surfaces/wall.pressure.f32"
+  ],
+  "lines": [
+   "lines/streamlines",
+   "lines/streamlines-mean"
+  ],
+  "particles": [
+   "particles/tracers.f32"
+  ],
+  "volumes": [
+   "volumes/velocity-mean",
+   "volumes/velocity"
+  ],
+  "caps": "caps.json",
+  "preview": "preview.py"
+ },
+ "fields": {
+  "surfaces/wall.wss.f32": {
+   "quantity": "wall shear stress magnitude",
+   "units": "Pa",
+   "layout": "[frame][vertex]"
+  },
+  "surfaces/wall.tawss.f32": {
+   "quantity": "time-averaged wall shear stress",
+   "units": "Pa",
+   "layout": "[vertex]"
+  },
+  "surfaces/wall.osi.f32": {
+   "quantity": "oscillatory shear index",
+   "units": "1",
+   "layout": "[vertex]"
+  },
+  "surfaces/wall.pressure.f32": {
+   "quantity": "cycle-mean pressure next to the wall",
+   "units": "mmHg",
+   "layout": "[vertex]"
+  },
+  "surfaces/wall.segment.f32": {
+   "quantity": "segment code",
+   "layout": "[vertex]",
+   "codes": {
+    "1": "acom",
+    "2": "ba",
+    "3": "distal",
+    "4": "l-aca",
+    "5": "l-ica",
+    "6": "l-mca",
+    "7": "l-pca",
+    "8": "l-pcom",
+    "9": "r-aca",
+    "10": "r-ica",
+    "11": "r-mca",
+    "12": "r-pca",
+    "13": "r-pcom",
+    "14": "third-a2"
+   }
+  }
+ },
+ "validation": {
+  "summary": "Three 1 s cycles at dx 0.075 mm; 100 final-cycle frames, no NaNs; left MCA cycle-to-cycle flow periodicity at most 0.47%. Grid comparison accompanies the release.",
+  "report": "research/2026-10-02-cfd-cow.md"
+ },
+ "pipeline": {
+  "path": "pipelines/sim/hemo/cfd/",
+  "commit": "39215cded05fbee0399d6cde2178d50a1bd08e54",
+  "simulation_commit": "f9486bfaa55f557c790f1b535438d81c55b31116",
+  "simulation_commit_note": null
+ }
+}

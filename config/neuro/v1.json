@@ -1,0 +1,71 @@
+{
+  "id": "v1",
+  "brain": "IXI165-HH-1589",
+  "cfd": "case_k_012_left",
+  "cameras": [
+    {
+      "title": "脑内全景",
+      "dir": [
+        -0.4,
+        -0.89,
+        -0.66
+      ],
+      "target": [
+        0,
+        -2,
+        -3
+      ],
+      "height": 220,
+      "tissue": 44
+    },
+    {
+      "title": "脑底动脉",
+      "dir": [
+        0.04,
+        -1,
+        -0.47
+      ],
+      "target": [
+        0,
+        -23,
+        -17
+      ],
+      "height": 143,
+      "tissue": 32
+    },
+    {
+      "title": "Willis 环",
+      "dir": [
+        0.08,
+        -1,
+        -0.19
+      ],
+      "target": [
+        -3,
+        -24,
+        -19
+      ],
+      "height": 84,
+      "tissue": 27
+    },
+    {
+      "title": "颈动脉 CFD",
+      "dir": [
+        -0.85,
+        0.025,
+        0.51
+      ],
+      "target": [
+        0,
+        -1,
+        0
+      ],
+      "height": 90,
+      "tilt": -0.44
+    }
+  ],
+  "attribution": [
+    "IXI Dataset · CC BY-SA 3.0",
+    "Eulzer, Richter, Probst, Hundertmark & Lawonn · Zenodo 23593571 · CC BY 4.0"
+  ]
+}

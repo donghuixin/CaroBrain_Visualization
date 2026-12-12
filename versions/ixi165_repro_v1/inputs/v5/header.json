@@ -1,0 +1,614 @@
+{
+ "format": "ba-hemo-sim-v0",
+ "id": "ixi165-1d-v5fc1-baseline",
+ "version": "v5fc1",
+ "kind": "1d-network",
+ "scenario": {
+  "name": "baseline",
+  "label": "Baseline",
+  "anatomy_variant": null,
+  "events": []
+ },
+ "created": "2026-10-13T07:10:23Z",
+ "space": "subject:ixi:IXI165",
+ "pack": {
+  "id": "ixi-165-v0",
+  "version": "0.1.1"
+ },
+ "provenance": "simulated",
+ "methods": "Nonlinear 1D blood flow (openBF, MUSCL finite volume) in 97 arteries of one real brain: intracranial geometry traced from this person's TOF-MRA, wall and outflow parameters from Alastruey 2007, friction matched to each vessel's Womersley number, leptomeningeal anastomoses of published count and calibre, junctions that conserve total pressure with Unified0D losses. The illustrative aorta and arm and neck arteries are solved in full but drawn only behind the planes that remove this person's face.",
+ "model": {
+  "name": "openBF",
+  "physics": {
+   "preset": "v5",
+   "options": {
+    "friction": "womersley",
+    "beds": "r3",
+    "pial": "lit",
+    "pial_r_mm": null,
+    "pial_length_radii": null,
+    "junctions": "total-pressure-loss"
+   }
+  },
+  "friction": {
+   "name": "womersley",
+   "rule": "womersley-heart-rate-harmonic",
+   "version": 1,
+   "period_s": 1.0,
+   "heart_rate_bpm": 60.0,
+   "womersley_py_sha256": "e3fa351aa8ee63282dccdf75a929ffe33ace12830513f34a4734f4e53ef72ebd"
+  },
+  "junctions": {
+   "name": "total-pressure-loss",
+   "rule": "three-way junctions match total pressure: suppliers share a static pressure, each collector loses rho u^2 - rho |u| u_dat cos(3/4 (pi - phi)) of it (Mynard & Valen-Sendstad 2015 Unified0D, without the energy-transfer factor)",
+   "angles": "from each solver part's end tangents (first / last 2 mm of its centreline)",
+   "patch": "openbf-junction-loss.patch"
+  },
+  "version": "2.8.0 (INSIGNEO 928c046) + ba-hemo sealed-clot patch + ba-hemo junction-loss patch",
+  "openbf": {
+   "repo": "https://github.com/INSIGNEO/openBF",
+   "version": "2.8.0",
+   "commit": "928c046906687c1347bf5496b47325acd0b2c032",
+   "patches": [
+    {
+     "file": "pipelines/sim/hemo/network/openbf-clot.patch",
+     "sha256": "cd0024462b8482af3355be2ea671f3f1efaf8ef63f7c53dbf42c3f93e40fb605"
+    },
+    {
+     "file": "pipelines/sim/hemo/network/openbf-junction-loss.patch",
+     "sha256": "b0e8d68a5621cbdd526637244b913931458efa655af3515b8d73a5af4233b63d"
+    }
+   ]
+  },
+  "solver_input": {
+   "files": [
+    "solver/ixi165_baseline.yaml",
+    "solver/ixi165_baseline_inlet.dat",
+    "solver/model_meta.json"
+   ],
+   "run": "julia --project=<openBF> run_openbf.jl ixi165_baseline.yaml out"
+  },
+  "inlet": {
+   "columns": [
+    "t_s",
+    "flow_m3_s"
+   ],
+   "period_s": 1.0,
+   "mean_ml_min": 5741.9,
+   "peak_ml_s": 482.9,
+   "source": "Alastruey et al. 2007 aortic-root inflow as distributed with openBF (models/alastruey2007)",
+   "file": "solver/ixi165_baseline_inlet.dat"
+  },
+  "geometry_rules": {
+   "taper": "each vessel is solved as a uniform tube at graph.json solver_radius_mm, the radius with the Poiseuille resistance of its linear Rp -> Rd taper (radius_mm): (mean of R^-4)^(-1/4); A0 = pi R^2. openBF's own taper is not used",
+   "wall_thickness": "h(R) = R (0.2802 exp(-505.3 R) + 0.1324 exp(-11.14 R)), R in m (openBF default, Avolio 1980)",
+   "poisson_ratio": 0.5,
+   "length": "graph.json length_mm (model length; drawn_length_mm is the centreline arc length)"
+  },
+  "grid": {
+   "cells": "refine x max(5, ceil(L / 1 mm)) per vessel (graph.json cells)",
+   "refine": 1,
+   "scheme": "MUSCL finite volume",
+   "output_cells": "1, round(M/4), round(M/2), round(3M/4), M (Julia round)"
+  },
+  "solver": {
+   "Ccfl": 0.9,
+   "cycles": 30,
+   "convergence_tolerance_mmhg": 0.2,
+   "jump": 101,
+   "converged": true,
+   "cycles_run": 8,
+   "wall_s": 75.8,
+   "convergence": "RMSE of mid-vessel pressure between successive cycles"
+  },
+  "pcom_mm": {
+   "l-pcom": 0.3,
+   "r-pcom": "absent"
+  },
+  "equations": "1D mass and momentum conservation for A(x,t), Q(x,t); elastic tube law P = beta (sqrt(A/A0) - 1); friction -2(gamma+2) pi mu Q/A",
+  "citation": "Benemerito I et al. Physiol Meas 45:125002 (2024); Alastruey J et al. J Biomech 40:1794 (2007)",
+  "blood": {
+   "rho_kg_m3": 1060,
+   "mu_Pa_s": 0.004
+  },
+  "venous_pressure_mmhg": 0.0,
+  "external_pressure_mmhg": 0.0,
+  "velocity_profile": {
+   "type": "power-law",
+   "gamma": 2,
+   "per_vessel": "graph.json segments[].params.gamma_profile",
+   "range": [
+    2,
+    11
+   ],
+   "rule": "gamma = max(2, round(4 Re phi(alpha) - 2)) with phi the Womersley wall friction of the heart-rate harmonic relative to Poiseuille and alpha = R sqrt(w rho / mu) at the solver radius and the inlet's heart period (womersley.py, header model.friction)"
+  },
+  "outlets": "three-element Windkessel; published beds shared by fixed perforator shares and r^3 between cortical branches",
+  "cerebral_bed_scale": 0.59648,
+  "collaterals": "1d-links",
+  "collateral_pathways": {
+   "modelled": [
+    "anterior communicating artery",
+    "posterior communicating arteries",
+    "leptomeningeal (ACA-MCA, PCA-MCA), graph.json kind pial-link"
+   ],
+   "not_modelled": [
+    "ACA-PCA leptomeningeal",
+    "ECA-ophthalmic"
+   ]
+  }
+ },
+ "inputs": [
+  {
+   "what": "Arterial geometry inside the TOF slab (centrelines, lumen radii)",
+   "provenance": "derived",
+   "source": "ixi (IXI165 TOF-MRA, pack ixi-165-v0 volumes/mra and volumes/vessels)"
+  },
+  {
+   "what": "Aorta, neck arteries, vertebral arteries, proximal basilar, perforator and AICA/PICA/AChA stubs (drawn centrelines)",
+   "provenance": "illustrative",
+   "source": "hand-placed waypoints; radii and lengths from Alastruey et al. 2007"
+  },
+  {
+   "what": "Wall stiffness, terminal resistances and compliances",
+   "provenance": "reference",
+   "source": "Alastruey J et al. J Biomech 40:1794 (2007), doi:10.1016/j.jbiomech.2006.07.008"
+  },
+  {
+   "what": "Aortic-root inflow waveform",
+   "provenance": "reference",
+   "source": "Alastruey et al. 2007 inlet as distributed with openBF (models/alastruey2007)"
+  },
+  {
+   "what": "Absolute cerebral flow level (one factor on all cerebral beds)",
+   "provenance": "reference",
+   "source": "Kety & Schmidt 1948 whole-brain CBF 54 mL/100 g/min x this person's brain tissue volume"
+  },
+  {
+   "what": "Posterior communicating arteries (calibre or absence)",
+   "provenance": "derived",
+   "source": "TOF intensity along the traced paths against background and reference vessels (ixi165_spec.PCOM_MM; ba-hemo-cfd HEMO-CFD-005)"
+  },
+  {
+   "what": "Blood flow, pressure, velocity and lumen area",
+   "provenance": "simulated",
+   "source": "openBF 2.8.0 (INSIGNEO, Apache-2.0) with the ba-hemo sealed-clot patch"
+  },
+  {
+   "what": "Leptomeningeal anastomoses: count and calibre per hemisphere",
+   "provenance": "reference",
+   "source": "Vander Eecken HM, Adams RD, J Neuropathol Exp Neurol 12:132 (1953), cadaver injection: ACA-MCA 5.4 +- 1.7 anastomoses per hemisphere, 319 +- 87 um diameter; PCA-MCA 3.8 +- 0.9, 362 +- 98 um (as tabulated by Pham M, Bendszus M, Clin Neuroradiol 26:141 (2016)); pial length-to-radius ratio 10 from Padmos RM et al., J R Soc Interface 19:20220649 (2022)"
+  },
+  {
+   "what": "Face planes that bound the drawn network",
+   "provenance": "derived",
+   "source": "ixi-165-v0 0.1.5 deidentification.json (shear planes on the anterior-inferior convex hull of the brain mask's sagittal projection (after Quickshear, Schimke & Hale 2011), 8 mm from the brain; sha256 29bda0d9c34fac87)"
+  }
+ ],
+ "samples": {
+  "arrays": "every series value is a finite-volume cell state (cell average) saved after the step's MUSCL update; no sample is a face flux",
+  "position": "graph.json samples.s places samples for drawing (end cells at s = 0 and 1); samples.cell_s is each cell's true centre",
+  "kind": {
+   "cell": "interior cell",
+   "end-cell": "first or last cell: the inlet, outlet or junction state is imposed on it before each MUSCL update, so the saved value is that state one update later",
+   "clot-face-cell": "last or first cell beside a sealed clot face: u = Q = 0 is imposed on it each step and the update leaves a small cell-average Q (the cell's compliance flow, clot.face_cell_max_abs_flow_ml_s); the mass flux through the face itself is exactly zero (clot.face_flux_ml_s)",
+   "absent": "vessel left out of the solve: zeros"
+  }
+ },
+ "units": {
+  "length": "mm",
+  "radius": "mm",
+  "flow": "mL/s",
+  "pressure": "mmHg",
+  "velocity": "cm/s",
+  "area": "mm2",
+  "time": "s"
+ },
+ "time": {
+  "base": "cardiac-cycle",
+  "periodic": true,
+  "period_s": 1.0,
+  "frames": 100,
+  "dt_s": 0.01,
+  "t0_s": 0.0,
+  "heart_rate_bpm": 60.0
+ },
+ "files": {
+  "graph": "graph.json",
+  "centrelines": "centrelines.f32",
+  "centreline_offsets": "centrelines.offsets.u32",
+  "centreline_radius": "centrelines.radius.f32",
+  "series": [
+   "series/flow.f32",
+   "series/pressure.f32",
+   "series/velocity.f32",
+   "series/area.f32"
+  ],
+  "preview": "preview.py",
+  "solver": [
+   "solver/ixi165_baseline.yaml",
+   "solver/ixi165_baseline_inlet.dat",
+   "solver/model_meta.json"
+  ]
+ },
+ "validation": {
+  "reference": "Zarrinkoob et al. 2015, JCBFM 35:648, doi:10.1038/jcbfm.2014.241 (4D PC-MRI, n=94)",
+  "rows": [
+   {
+    "vessel": "ICA left",
+    "segment": "l-ica-cervical",
+    "model_ml_min": 283.0,
+    "ref_ml_min": 258.1,
+    "ratio": 1.096,
+    "pi": 1.01
+   },
+   {
+    "vessel": "ICA right",
+    "segment": "r-ica-cervical",
+    "model_ml_min": 299.0,
+    "ref_ml_min": 258.1,
+    "ratio": 1.158,
+    "pi": 1.1
+   },
+   {
+    "vessel": "VA left",
+    "segment": "l-va-1",
+    "model_ml_min": 99.1,
+    "ref_ml_min": 100.4,
+    "ratio": 0.987,
+    "pi": 1.45
+   },
+   {
+    "vessel": "VA right",
+    "segment": "r-va-1",
+    "model_ml_min": 103.5,
+    "ref_ml_min": 100.4,
+    "ratio": 1.031,
+    "pi": 1.56
+   },
+   {
+    "vessel": "Basilar",
+    "segment": "ba-3",
+    "model_ml_min": 158.1,
+    "ref_ml_min": 143.4,
+    "ratio": 1.102,
+    "pi": 1.42
+   },
+   {
+    "vessel": "MCA M1 left",
+    "segment": "l-m1a",
+    "model_ml_min": 141.0,
+    "ref_ml_min": 150.6,
+    "ratio": 0.937,
+    "pi": 0.95
+   },
+   {
+    "vessel": "MCA M1 right",
+    "segment": "r-m1a",
+    "model_ml_min": 151.7,
+    "ref_ml_min": 150.6,
+    "ratio": 1.008,
+    "pi": 1.0
+   },
+   {
+    "vessel": "ACA A2 left",
+    "segment": "l-a2",
+    "model_ml_min": 76.1,
+    "ref_ml_min": 86.0,
+    "ratio": 0.885,
+    "pi": 0.95
+   },
+   {
+    "vessel": "ACA A2 right",
+    "segment": "r-a2",
+    "model_ml_min": 112.6,
+    "ref_ml_min": 86.0,
+    "ratio": 1.309,
+    "pi": 0.93
+   },
+   {
+    "vessel": "PCA P2 left",
+    "segment": "l-p2",
+    "model_ml_min": 60.8,
+    "ref_ml_min": 57.4,
+    "ratio": 1.059,
+    "pi": 1.37
+   },
+   {
+    "vessel": "PCA P2 right",
+    "segment": "r-p2",
+    "model_ml_min": 60.8,
+    "ref_ml_min": 57.4,
+    "ratio": 1.06,
+    "pi": 1.21
+   },
+   {
+    "vessel": "Ophthalmic left",
+    "segment": "l-ophthalmic",
+    "model_ml_min": 15.9,
+    "ref_ml_min": 14.3,
+    "ratio": 1.106,
+    "pi": 1.97
+   },
+   {
+    "vessel": "Ophthalmic right",
+    "segment": "r-ophthalmic",
+    "model_ml_min": 16.0,
+    "ref_ml_min": 14.3,
+    "ratio": 1.115,
+    "pi": 2.2
+   }
+  ],
+  "pairs": [
+   {
+    "vessel": "ICA left + right",
+    "model_ml_min": 582.0,
+    "ref_ml_min": 516.2,
+    "ratio": 1.127
+   },
+   {
+    "vessel": "VA left + right",
+    "model_ml_min": 202.6,
+    "ref_ml_min": 200.8,
+    "ratio": 1.009
+   },
+   {
+    "vessel": "MCA M1 left + right",
+    "model_ml_min": 292.7,
+    "ref_ml_min": 301.2,
+    "ratio": 0.972
+   },
+   {
+    "vessel": "ACA A2 left + right",
+    "model_ml_min": 188.7,
+    "ref_ml_min": 172.0,
+    "ratio": 1.097
+   },
+   {
+    "vessel": "PCA P2 left + right",
+    "model_ml_min": 121.6,
+    "ref_ml_min": 114.8,
+    "ratio": 1.059
+   },
+   {
+    "vessel": "Ophthalmic left + right",
+    "model_ml_min": 31.9,
+    "ref_ml_min": 28.6,
+    "ratio": 1.115
+   }
+  ],
+  "extra": [
+   {
+    "vessel": "ACA A1 left",
+    "segment": "l-a1",
+    "model_ml_min": 116.3,
+    "min_ml_min": 70.9,
+    "max_ml_min": 172.4
+   },
+   {
+    "vessel": "ACA A1 right",
+    "segment": "r-a1",
+    "model_ml_min": 121.8,
+    "min_ml_min": 69.6,
+    "max_ml_min": 193.7
+   },
+   {
+    "vessel": "ACoA left half (L\u2192mid +)",
+    "segment": "acom-l",
+    "model_ml_min": 40.1,
+    "min_ml_min": 24.0,
+    "max_ml_min": 56.6
+   },
+   {
+    "vessel": "ACoA right half (mid\u2192R +)",
+    "segment": "acom-r",
+    "model_ml_min": -9.2,
+    "min_ml_min": -23.8,
+    "max_ml_min": -2.5
+   },
+   {
+    "vessel": "Third A2",
+    "segment": "third-a2",
+    "model_ml_min": 49.4,
+    "min_ml_min": 29.0,
+    "max_ml_min": 76.7
+   },
+   {
+    "vessel": "PCoA left (PCA\u2192ICA +)",
+    "segment": "l-pcom",
+    "model_ml_min": -0.7,
+    "min_ml_min": -2.5,
+    "max_ml_min": 0.4
+   },
+   {
+    "vessel": "PCoA right (PCA\u2192ICA +)",
+    "segment": "r-pcom",
+    "model_ml_min": 0.0,
+    "min_ml_min": 0.0,
+    "max_ml_min": 0.0,
+    "state": "absent"
+   },
+   {
+    "vessel": "P1 left",
+    "segment": "l-p1b",
+    "model_ml_min": 60.2,
+    "min_ml_min": 28.8,
+    "max_ml_min": 110.4
+   },
+   {
+    "vessel": "P1 right",
+    "segment": "r-p1b",
+    "model_ml_min": 60.9,
+    "min_ml_min": 31.6,
+    "max_ml_min": 105.5
+   }
+  ],
+  "global": {
+   "total_cerebral_ml_min": 784.6,
+   "ref_total": 717.0,
+   "ref_total_sd": 123.0,
+   "carotid_fraction": 0.742,
+   "ref_carotid_fraction": 0.72,
+   "aortic_pressure_mmHg": {
+    "systolic": 122.8,
+    "diastolic": 64.4,
+    "mean": 93.8
+   },
+   "mca_m1_left_velocity_cm_s": {
+    "mean": 39.5,
+    "peak": 60.1,
+    "gosling_pi": 0.92
+   }
+  },
+  "numerics": {
+   "max_rel_junction_mass_imbalance": 0.000811,
+   "converged": true,
+   "cycles": 8,
+   "wall_s": 75.8,
+   "grid_refinement_max_rel_mean_flow_change": 0.0052
+  },
+  "summary": "12/13 vessels and 6/6 left+right pairs within one tCBF SD (17%) of the PC-MRI shares; total cerebral 785 vs 717\u00b1123 mL/min; carotid fraction 0.74 vs 0.72"
+ },
+ "pipeline": {
+  "path": "pipelines/sim/hemo/network/",
+  "commit": "841dcfd0a01c",
+  "clip": {
+   "path": "pipelines/sim/hemo/network/face_clip.py",
+   "commit": "6c96491b4ff9cbc61c9ead0288cbed2b3a043fc5"
+  }
+ },
+ "derived_from": {
+  "id": "ixi165-1d-v5-baseline",
+  "header_sha256": "6f597102e34e0fef7955ed0c8288dc1d0e38d3fb440ef724dac791a98791646a",
+  "files": {
+   "centrelines.f32": {
+    "bytes": 83292,
+    "sha256": "97a6a3963933a63f7a9a451245b631d600e62eefae8f7f6b8009f890e0f45deb"
+   },
+   "centrelines.offsets.u32": {
+    "bytes": 396,
+    "sha256": "c45a5f8cd3114ece9db11fbc3b97938bdfafff0ce2eff7297891702bc46105cb"
+   },
+   "centrelines.radius.f32": {
+    "bytes": 27764,
+    "sha256": "307b7f8c8ae456655e0a579c64d3faf5d8cee25b699020fb31dada596c87ac60"
+   },
+   "graph.json": {
+    "bytes": 147098,
+    "sha256": "655d5c0bd9294c4e4ea125d48979832b105481037dcbd40d5082a0b4a6eec47c"
+   },
+   "header.json": {
+    "bytes": 13616,
+    "sha256": "6f597102e34e0fef7955ed0c8288dc1d0e38d3fb440ef724dac791a98791646a"
+   },
+   "outlets.json": {
+    "bytes": 7570,
+    "sha256": "4b314eb7facdffdcdfd4a8a4ea843371158a78a1d18c83db5669f788c5021a02"
+   },
+   "preview.png": {
+    "bytes": 269771,
+    "sha256": "39b4dac744bbd61e11571b7d15e5566208459a0fe57c0dcbb37b97f4a0e1a843"
+   },
+   "preview.py": {
+    "bytes": 3544,
+    "sha256": "5c531c103741817319a17ab833a89bf2d9f9dc3ec9d69ec7106ed898540265a2"
+   },
+   "series/area.f32": {
+    "bytes": 236000,
+    "sha256": "f5e8473a32057c102c0b00955f65ef47e0662190aa9425506f8a2b510ac730ac"
+   },
+   "series/flow.f32": {
+    "bytes": 236000,
+    "sha256": "da56a787aa8cc6abfe5b6d8e7e6d5d010a1cb57a627cf44f1c775d6f2d5d7b31"
+   },
+   "series/pressure.f32": {
+    "bytes": 236000,
+    "sha256": "db9bb2fc44ed65aa8c63034c4c59b25f5f8e276036f7a3160348cbcc11bc21e5"
+   },
+   "series/velocity.f32": {
+    "bytes": 236000,
+    "sha256": "ce961291577a6ea64e0938780fabeada2b2b57a5fd3af7cbcd1a407c761ccb91"
+   },
+   "solver/ixi165_baseline.yaml": {
+    "bytes": 33656,
+    "sha256": "beab9a40f7bac12347b4d70f6267dc66a412ea1cd27f3e5ca178c0289473ce82"
+   },
+   "solver/ixi165_baseline_inlet.dat": {
+    "bytes": 3420,
+    "sha256": "ea00479ed5829598fadfc1e22c544f6ff282352a082ba572bb4532f304b3a1a8"
+   },
+   "solver/model_meta.json": {
+    "bytes": 123435,
+    "sha256": "df3c0ef95e4738690fa5b38e26e5d5dba60397ab8254e98728d1c3b3d289a5ad"
+   }
+  }
+ },
+ "clip": {
+  "what": "the drawn network is clipped at the subject record's face planes; the solve and every kept result are unchanged",
+  "rule": "a centreline point is drawn when d + r <= -0.01 mm, d = max over planes of (n.p - offset)/|n| (RAS mm) and r its radius; a crossing segment ends where d + r = -0.01 mm",
+  "planes": {
+   "pack": "ixi-165-v0",
+   "version": "0.1.5",
+   "sha256": "29bda0d9c34fac873391950b0c20b03fb87e854a10fd8880b25008ec6890dbee",
+   "file": "deidentification.json",
+   "count": 6
+  },
+  "margin_mm": 0.01,
+  "removed_segments": [
+   "asc-aorta",
+   "arch-1",
+   "brachiocephalic",
+   "arch-2",
+   "thoracic-aorta",
+   "r-subclavian",
+   "l-subclavian",
+   "r-brachial",
+   "l-brachial",
+   "r-cca",
+   "l-cca",
+   "r-eca",
+   "l-eca"
+  ],
+  "removed_nodes": [
+   "AO0",
+   "AO2",
+   "AO3",
+   "BC",
+   "AO5",
+   "AOT",
+   "RSC",
+   "LSC",
+   "RBR",
+   "LBR",
+   "RCB",
+   "LCB",
+   "RECA",
+   "LECA"
+  ],
+  "clipped_segments": [
+   "l-ica-cervical",
+   "l-va-1",
+   "r-ica-cervical",
+   "r-va-1"
+  ],
+  "kept": {
+   "points": 4102,
+   "source_points": 6941,
+   "samples": 525,
+   "source_samples": 590,
+   "nodes": 95,
+   "source_nodes": 105
+  },
+  "unchanged": [
+   "solver/",
+   "outlets.json",
+   "preview.py",
+   "the series values of every kept sample",
+   "the centreline and radii of every segment not clipped"
+  ],
+  "methods_added": "The illustrative aorta and arm and neck arteries are solved in full but drawn only behind the planes that remove this person's face.",
+  "not_carried": [
+   "preview.png"
+  ]
+ }
+}

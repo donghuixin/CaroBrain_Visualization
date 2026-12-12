@@ -1,0 +1,1529 @@
+# friction: womersley-heart-rate-harmonic v1, period 1.0 s (60.0 bpm), womersley.py sha256 e3fa351aa8ee63282dccdf75a929ffe33ace12830513f34a4734f4e53ef72ebd
+# gamma_profile per vessel below
+project_name: ixi165_baseline
+inlet_file: ixi165_baseline_inlet.dat
+write_results: ["P", "Q", "u", "A"]
+blood:
+  rho: 1060.0
+  mu: 0.004
+solver:
+  Ccfl: 0.9
+  cycles: 30
+  jump: 101
+  convergence_tolerance: 0.2
+network:
+  - label: asc-aorta
+    sn: 1
+    tn: 2
+    L: 0.04
+    M: 40
+    E: 400000.0
+    Rp: 0.012
+    Rd: 0.012
+    gamma_profile: 11
+    junction_losses: true
+    tangent_start: [0.044776, 0.447308, 0.893259]
+    tangent_end: [0.040052, -0.599972, 0.799018]
+  - label: arch-1
+    sn: 2
+    tn: 3
+    L: 0.02
+    M: 20
+    E: 400000.0
+    Rp: 0.0112
+    Rd: 0.0112
+    gamma_profile: 10
+    junction_losses: true
+    tangent_start: [-0.280326, -0.350069, 0.893794]
+    tangent_end: [-0.468909, -0.586243, -0.660639]
+  - label: brachiocephalic
+    sn: 2
+    tn: 4
+    L: 0.034
+    M: 34
+    E: 400000.0
+    Rp: 0.0062
+    Rd: 0.0062
+    gamma_profile: 5
+    junction_losses: true
+    tangent_start: [0.162158, -0.162158, 0.97335]
+    tangent_end: [0.162158, -0.162158, 0.97335]
+  - label: arch-2
+    sn: 3
+    tn: 5
+    L: 0.039
+    M: 39
+    E: 400000.0
+    Rp: 0.0107
+    Rd: 0.0107
+    gamma_profile: 9
+    junction_losses: true
+    tangent_start: [-0.415295, -0.449765, 0.790722]
+    tangent_end: [-0.373273, -0.404255, -0.835012]
+  - label: thoracic-aorta
+    sn: 5
+    tn: 6
+    L: 0.156
+    M: 156
+    E: 400000.0
+    Rp: 0.00999
+    Rd: 0.00999
+    gamma_profile: 9
+    R1: 18595500.0
+    R2: 161404000.0
+    Cc: 3.87e-09
+    junction_losses: true
+    tangent_start: [-0.012404, -0.074824, -0.99712]
+    tangent_end: [-0.012404, -0.074824, -0.99712]
+  - label: r-subclavian
+    sn: 4
+    tn: 7
+    L: 0.034
+    M: 34
+    E: 400000.0
+    Rp: 0.00423
+    Rd: 0.00423
+    gamma_profile: 4
+    junction_losses: true
+    tangent_start: [0.937441, -0.325958, -0.122297]
+    tangent_end: [0.937441, -0.325958, -0.122297]
+  - label: l-subclavian
+    sn: 5
+    tn: 8
+    L: 0.034
+    M: 34
+    E: 400000.0
+    Rp: 0.00423
+    Rd: 0.00423
+    gamma_profile: 4
+    junction_losses: true
+    tangent_start: [-0.839774, -0.059869, 0.539625]
+    tangent_end: [-0.839774, -0.059869, 0.539625]
+  - label: r-brachial
+    sn: 7
+    tn: 9
+    L: 0.422
+    M: 422
+    E: 400000.0
+    Rp: 0.00403
+    Rd: 0.00403
+    gamma_profile: 3
+    R1: 133100000.0
+    R2: 2546900000.0
+    Cc: 2.58e-10
+    junction_losses: true
+    tangent_start: [0.592055, -0.063452, -0.803396]
+    tangent_end: [0.592055, -0.063452, -0.803396]
+  - label: l-brachial
+    sn: 8
+    tn: 10
+    L: 0.422
+    M: 422
+    E: 400000.0
+    Rp: 0.00403
+    Rd: 0.00403
+    gamma_profile: 3
+    R1: 133100000.0
+    R2: 2546900000.0
+    Cc: 2.58e-10
+    junction_losses: true
+    tangent_start: [-0.589965, -0.052833, -0.805698]
+    tangent_end: [-0.589965, -0.052833, -0.805698]
+  - label: r-cca
+    sn: 4
+    tn: 11
+    L: 0.177
+    M: 177
+    E: 400000.0
+    Rp: 0.0025
+    Rd: 0.0025
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.309057, 0.117261, 0.943787]
+    tangent_end: [-0.113304, -0.167493, 0.979341]
+  - label: l-cca
+    sn: 3
+    tn: 12
+    L: 0.208
+    M: 209
+    E: 400000.0
+    Rp: 0.0025
+    Rd: 0.0025
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.425066, 0.112612, 0.89813]
+    tangent_end: [-0.008177, -0.106299, 0.994301]
+  - label: r-eca
+    sn: 11
+    tn: 13
+    L: 0.177
+    M: 177
+    E: 800000.0
+    Rp: 0.0015
+    Rd: 0.0015
+    gamma_profile: 2
+    R1: 1720160000.0
+    R2: 3709840000.0
+    Cc: 1.27e-10
+    junction_losses: true
+    tangent_start: [0.358923, 0.37592, 0.854318]
+    tangent_end: [0.358923, 0.37592, 0.854318]
+  - label: l-eca
+    sn: 12
+    tn: 14
+    L: 0.177
+    M: 177
+    E: 800000.0
+    Rp: 0.0015
+    Rd: 0.0015
+    gamma_profile: 2
+    R1: 1720160000.0
+    R2: 3709840000.0
+    Cc: 1.27e-10
+    junction_losses: true
+    tangent_start: [-0.353986, 0.404555, 0.843225]
+    tangent_end: [-0.353986, 0.404555, 0.843225]
+  - label: r-ica-cervical
+    sn: 11
+    tn: 15
+    L: 0.08708
+    M: 88
+    E: 800000.0
+    Rp: 0.002
+    Rd: 0.002
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.052943, -0.327149, 0.943488]
+    tangent_end: [-0.480547, 0.414609, 0.772771]
+  - label: l-ica-cervical
+    sn: 12
+    tn: 16
+    L: 0.08611
+    M: 87
+    E: 800000.0
+    Rp: 0.002
+    Rd: 0.002
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.054439, -0.276688, 0.959417]
+    tangent_end: [0.452488, 0.427516, 0.782614]
+  - label: r-va-1
+    sn: 7
+    tn: 17
+    L: 0.16663
+    M: 167
+    E: 800000.0
+    Rp: 0.00136
+    Rd: 0.00136
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.220424, -0.664271, 0.714253]
+    tangent_end: [-0.494976, 0.62947, 0.598971]
+  - label: l-va-1
+    sn: 8
+    tn: 18
+    L: 0.16419
+    M: 165
+    E: 800000.0
+    Rp: 0.00136
+    Rd: 0.00136
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.241698, -0.363047, 0.899877]
+    tangent_end: [0.546705, 0.605173, 0.578688]
+  - label: r-va-4
+    sn: 17
+    tn: 19
+    L: 0.0133
+    M: 14
+    E: 800000.0
+    Rp: 0.00136
+    Rd: 0.00136
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.601301, 0.526189, 0.601301]
+    tangent_end: [-0.601301, 0.526189, 0.601301]
+  - label: l-va-4
+    sn: 18
+    tn: 19
+    L: 0.01603
+    M: 17
+    E: 800000.0
+    Rp: 0.00136
+    Rd: 0.00136
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.748539, 0.436648, 0.499026]
+    tangent_end: [0.748539, 0.436648, 0.499026]
+  - label: r-pica
+    sn: 17
+    tn: 20
+    L: 0.03787
+    M: 38
+    E: 1600000.0
+    Rp: 0.0007
+    Rd: 0.0007
+    gamma_profile: 2
+    R1: 12511800000.0
+    R2: 34695300000.0
+    Cc: 1.4552e-11
+    junction_losses: true
+    tangent_start: [0.373731, -0.67641, -0.634661]
+    tangent_end: [0.304708, -0.883212, 0.356496]
+  - label: l-pica
+    sn: 18
+    tn: 21
+    L: 0.03787
+    M: 38
+    E: 1600000.0
+    Rp: 0.0007
+    Rd: 0.0007
+    gamma_profile: 2
+    R1: 12511800000.0
+    R2: 34695300000.0
+    Cc: 1.4552e-11
+    junction_losses: true
+    tangent_start: [-0.373731, -0.67641, -0.634661]
+    tangent_end: [-0.304708, -0.883212, 0.356496]
+  - label: ba-0
+    sn: 19
+    tn: 22
+    L: 0.01398
+    M: 14
+    E: 1600000.0
+    Rp: 0.0016
+    Rd: 0.0016
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.071683, 0.250289, 0.965514]
+    tangent_end: [0.071683, 0.250289, 0.965514]
+  - label: ba-1
+    sn: 22
+    tn: 23
+    L: 0.00313
+    M: 5
+    E: 1600000.0
+    Rp: 0.0013
+    Rd: 0.0013
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.102537, 0.544966, 0.832165]
+    tangent_end: [-0.211773, 0.513458, 0.831573]
+  - label: ba-2
+    sn: 23
+    tn: 24
+    L: 0.00289
+    M: 5
+    E: 1600000.0
+    Rp: 0.0013
+    Rd: 0.0013
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.498682, 0.19597, 0.844341]
+    tangent_end: [-0.488825, 0.109188, 0.865522]
+  - label: ba-3
+    sn: 24
+    tn: 25
+    L: 0.00669
+    M: 7
+    E: 1600000.0
+    Rp: 0.0015005
+    Rd: 0.0015005
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.559638, -0.070536, 0.82573]
+    tangent_end: [-0.608229, 0.248292, 0.753928]
+  - label: ba-4
+    sn: 25
+    tn: 26
+    L: 0.0029
+    M: 5
+    E: 1600000.0
+    Rp: 0.001735
+    Rd: 0.001735
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.363707, 0.116103, 0.924249]
+    tangent_end: [-0.309778, 0.063766, 0.948668]
+  - label: ba-5
+    sn: 26
+    tn: 27
+    L: 0.0031
+    M: 5
+    E: 1600000.0
+    Rp: 0.0017502
+    Rd: 0.0017502
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.653976, -0.04377, 0.755248]
+    tangent_end: [0.807469, 0.127969, 0.575862]
+  - label: l-aica
+    sn: 23
+    tn: 28
+    L: 0.0262
+    M: 27
+    E: 1600000.0
+    Rp: 0.00055
+    Rd: 0.00055
+    gamma_profile: 2
+    R1: 20746600000.0
+    R2: 61865900000.0
+    Cc: 8.31545e-12
+    junction_losses: true
+    tangent_start: [-0.752306, -0.616335, -0.232738]
+    tangent_end: [-0.760684, -0.607853, -0.227759]
+  - label: r-aica
+    sn: 24
+    tn: 29
+    L: 0.02623
+    M: 27
+    E: 1600000.0
+    Rp: 0.00055
+    Rd: 0.00055
+    gamma_profile: 2
+    R1: 20746600000.0
+    R2: 61865900000.0
+    Cc: 8.31545e-12
+    junction_losses: true
+    tangent_start: [0.707311, -0.624039, -0.332094]
+    tangent_end: [0.709299, -0.630984, -0.314253]
+  - label: l-sca
+    sn: 25
+    tn: 30
+    L: 0.02964
+    M: 30
+    E: 1600000.0
+    Rp: 0.0008995
+    Rd: 0.0008995
+    gamma_profile: 2
+    R1: 7352770000.0
+    R2: 47722200000.0
+    Cc: 1.24732e-11
+    junction_losses: true
+    tangent_start: [-0.633768, 0.11793, 0.76448]
+    tangent_end: [0.294558, -0.675985, 0.675485]
+  - label: r-sca
+    sn: 26
+    tn: 31
+    L: 0.01259
+    M: 13
+    E: 1600000.0
+    Rp: 0.000842
+    Rd: 0.000842
+    gamma_profile: 2
+    R1: 8462980000.0
+    R2: 46612000000.0
+    Cc: 1.24732e-11
+    junction_losses: true
+    tangent_start: [0.912453, -0.36362, 0.187643]
+    tangent_end: [0.888704, -0.17855, 0.422286]
+  - label: l-p1a
+    sn: 27
+    tn: 32
+    L: 0.00567
+    M: 6
+    E: 1600000.0
+    Rp: 0.0014712
+    Rd: 0.0014712
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.971669, -0.039734, -0.232984]
+    tangent_end: [-0.543833, 0.252727, 0.800234]
+  - label: r-p1a
+    sn: 27
+    tn: 33
+    L: 0.00365
+    M: 5
+    E: 1600000.0
+    Rp: 0.0012204
+    Rd: 0.0012204
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.807323, -0.131179, 0.575344]
+    tangent_end: [0.827109, -0.096659, 0.553667]
+  - label: l-thalamoperf
+    sn: 32
+    tn: 34
+    L: 0.01352
+    M: 14
+    E: 1600000.0
+    Rp: 0.00045
+    Rd: 0.00045
+    gamma_profile: 2
+    R1: 31490200000.0
+    R2: 78659800000.0
+    Cc: 6.23659e-12
+    junction_losses: true
+    tangent_start: [-0.02498, -0.618511, 0.785379]
+    tangent_end: [-0.02497, -0.618268, 0.78557]
+  - label: r-thalamoperf
+    sn: 33
+    tn: 35
+    L: 0.01321
+    M: 14
+    E: 1600000.0
+    Rp: 0.00045
+    Rd: 0.00045
+    gamma_profile: 2
+    R1: 31490200000.0
+    R2: 78659800000.0
+    Cc: 6.23659e-12
+    junction_losses: true
+    tangent_start: [0.04033, -0.609381, 0.791851]
+    tangent_end: [0.04033, -0.609381, 0.791851]
+  - label: l-p1b
+    sn: 32
+    tn: 36
+    L: 0.01049
+    M: 11
+    E: 1600000.0
+    Rp: 0.0009935
+    Rd: 0.0009935
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.598759, 0.199183, 0.775766]
+    tangent_end: [-0.601634, -0.689879, -0.402621]
+  - label: r-p1b
+    sn: 33
+    tn: 37
+    L: 0.00625
+    M: 7
+    E: 1600000.0
+    Rp: 0.0011476
+    Rd: 0.0011476
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.978501, 0.000823, 0.206239]
+    tangent_end: [0.781482, -0.617385, 0.090119]
+  - label: l-p2
+    sn: 36
+    tn: 38
+    L: 0.02198
+    M: 22
+    E: 1600000.0
+    Rp: 0.0009898
+    Rd: 0.0009898
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.354486, -0.876317, 0.326203]
+    tangent_end: [0.398473, -0.624841, 0.671411]
+  - label: r-p2
+    sn: 37
+    tn: 39
+    L: 0.01737
+    M: 18
+    E: 1600000.0
+    Rp: 0.0009922
+    Rd: 0.0009922
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.860781, -0.500621, 0.091841]
+    tangent_end: [0.176692, -0.827415, 0.533071]
+  - label: l-pca-po__a
+    sn: 38
+    tn: 40
+    L: 0.033885
+    M: 34
+    E: 1600000.0
+    Rp: 0.0008931
+    Rd: 0.0008931
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.547861, 0.080852, 0.832653]
+    tangent_end: [-0.678533, -0.692901, 0.243888]
+  - label: l-pca-po__b
+    sn: 40
+    tn: 41
+    L: 0.003765
+    M: 5
+    E: 1600000.0
+    Rp: 0.0008468
+    Rd: 0.0008468
+    gamma_profile: 2
+    R1: 8362140000.0
+    R2: 18419600000.0
+    Cc: 2.56503e-11
+    junction_losses: true
+    tangent_start: [-0.759549, -0.541053, 0.361036]
+    tangent_end: [-0.760747, 0.080718, 0.64401]
+  - label: l-lma-po-p1
+    sn: 40
+    tn: 42
+    L: 0.009
+    M: 10
+    E: 1600000.0
+    Rp: 0.0002113
+    Rd: 0.0002113
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.991361, 0.087634, 0.097593]
+    tangent_end: [-0.003485, 0.946515, -0.322642]
+  - label: l-p3
+    sn: 38
+    tn: 43
+    L: 0.00551
+    M: 6
+    E: 1600000.0
+    Rp: 0.000931
+    Rd: 0.000931
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.565116, -0.824252, 0.035382]
+    tangent_end: [0.189242, -0.913315, -0.360615]
+  - label: l-pca-calc
+    sn: 43
+    tn: 44
+    L: 0.045
+    M: 45
+    E: 1600000.0
+    Rp: 0.0008
+    Rd: 0.0008
+    gamma_profile: 2
+    R1: 9434240000.0
+    R2: 29700500000.0
+    Cc: 1.75537e-11
+    junction_losses: true
+    tangent_start: [-0.220204, -0.943617, -0.247176]
+    tangent_end: [0.355582, -0.92014, 0.164021]
+  - label: l-pca-temp__a
+    sn: 43
+    tn: 45
+    L: 0.025929
+    M: 26
+    E: 1600000.0
+    Rp: 0.0008054
+    Rd: 0.0008054
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.135792, -0.958179, -0.251899]
+    tangent_end: [0.158749, -0.936476, 0.312747]
+  - label: l-pca-temp__b
+    sn: 45
+    tn: 46
+    L: 0.002881
+    M: 5
+    E: 1600000.0
+    Rp: 0.0007679
+    Rd: 0.0007679
+    gamma_profile: 2
+    R1: 10290900000.0
+    R2: 25559500000.0
+    Cc: 1.91618e-11
+    junction_losses: true
+    tangent_start: [0.293086, -0.850068, 0.43759]
+    tangent_end: [0.339934, -0.845759, 0.411263]
+  - label: l-lma-pt-p2
+    sn: 45
+    tn: 47
+    L: 0.009
+    M: 10
+    E: 1600000.0
+    Rp: 0.0002113
+    Rd: 0.0002113
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.978002, 0.065664, 0.197988]
+    tangent_end: [-0.022893, 0.587751, 0.808718]
+  - label: r-pca-po__a
+    sn: 39
+    tn: 48
+    L: 0.030384
+    M: 31
+    E: 1600000.0
+    Rp: 0.0009175
+    Rd: 0.0009175
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.536014, -0.018455, 0.844007]
+    tangent_end: [0.542638, -0.699056, 0.465688]
+  - label: r-pca-po__b
+    sn: 48
+    tn: 49
+    L: 0.003376
+    M: 5
+    E: 1600000.0
+    Rp: 0.000903
+    Rd: 0.000903
+    gamma_profile: 2
+    R1: 7292640000.0
+    R2: 11981600000.0
+    Cc: 3.56414e-11
+    junction_losses: true
+    tangent_start: [0.632787, -0.674112, 0.38099]
+    tangent_end: [0.651679, -0.670142, 0.35528]
+  - label: r-lma-po-p1
+    sn: 48
+    tn: 50
+    L: 0.009
+    M: 10
+    E: 1600000.0
+    Rp: 0.0002113
+    Rd: 0.0002113
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.977231, -0.21193, -0.010302]
+    tangent_end: [0.088333, 0.542755, 0.835233]
+  - label: r-pca-to__a
+    sn: 39
+    tn: 51
+    L: 0.045
+    M: 45
+    E: 1600000.0
+    Rp: 0.0008756
+    Rd: 0.0008756
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.142299, -0.986636, -0.079375]
+    tangent_end: [0.312005, -0.857151, -0.40981]
+  - label: r-pca-to__b
+    sn: 51
+    tn: 52
+    L: 0.005
+    M: 5
+    E: 1600000.0
+    Rp: 0.0008243
+    Rd: 0.0008243
+    gamma_profile: 2
+    R1: 8853660000.0
+    R2: 16851600000.0
+    Cc: 2.67245e-11
+    junction_losses: true
+    tangent_start: [0.418538, -0.881245, -0.219623]
+    tangent_end: [0.688221, -0.720624, -0.083974]
+  - label: r-lma-to-p2
+    sn: 51
+    tn: 53
+    L: 0.009
+    M: 10
+    E: 1600000.0
+    Rp: 0.0002113
+    Rd: 0.0002113
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.617146, 0.777948, -0.11802]
+    tangent_end: [-0.279323, 0.901898, 0.329483]
+  - label: l-ica-1
+    sn: 16
+    tn: 54
+    L: 0.02351
+    M: 24
+    E: 800000.0
+    Rp: 0.0020597
+    Rd: 0.0020597
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.018537, 0.538044, 0.842713]
+    tangent_end: [-0.370916, 0.887581, -0.273169]
+  - label: r-ica-1
+    sn: 15
+    tn: 55
+    L: 0.02356
+    M: 24
+    E: 800000.0
+    Rp: 0.0019758
+    Rd: 0.0019758
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.004326, 0.278779, 0.960346]
+    tangent_end: [0.066059, 0.996666, 0.047893]
+  - label: l-ophthalmic
+    sn: 54
+    tn: 56
+    L: 0.03236
+    M: 33
+    E: 1600000.0
+    Rp: 0.0008193
+    Rd: 0.0008193
+    gamma_profile: 2
+    R1: 8968870000.0
+    R2: 35543500000.0
+    Cc: 1.55579e-11
+    junction_losses: true
+    tangent_start: [0.339089, 0.83624, 0.430954]
+    tangent_end: [-0.672679, 0.123787, 0.729506]
+  - label: r-ophthalmic
+    sn: 55
+    tn: 57
+    L: 0.03088
+    M: 31
+    E: 1600000.0
+    Rp: 0.0009
+    Rd: 0.0009
+    gamma_profile: 2
+    R1: 7344060000.0
+    R2: 37168300000.0
+    Cc: 1.55579e-11
+    junction_losses: true
+    tangent_start: [0.786693, 0.167721, -0.594124]
+    tangent_end: [0.389765, 0.917069, -0.084075]
+  - label: l-ica-2
+    sn: 54
+    tn: 58
+    L: 0.01289
+    M: 13
+    E: 800000.0
+    Rp: 0.0017516
+    Rd: 0.0017516
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.255494, -0.938186, 0.233516]
+    tangent_end: [-0.388372, -0.841173, 0.376291]
+  - label: r-ica-2
+    sn: 55
+    tn: 59
+    L: 0.01522
+    M: 16
+    E: 800000.0
+    Rp: 0.0017293
+    Rd: 0.0017293
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.114732, -0.82366, 0.555357]
+    tangent_end: [-0.027372, -0.946097, -0.322724]
+  - label: l-pcom
+    sn: 36
+    tn: 58
+    L: 0.02613
+    M: 27
+    E: 1600000.0
+    Rp: 0.0003
+    Rd: 0.0003
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.614271, 0.674419, 0.409672]
+    tangent_end: [-0.422738, 0.860145, -0.285382]
+  - label: l-ica-3
+    sn: 58
+    tn: 60
+    L: 0.00248
+    M: 5
+    E: 1600000.0
+    Rp: 0.0016
+    Rd: 0.0016
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.070988, 0.036973, 0.996792]
+    tangent_end: [-0.070988, 0.036973, 0.996792]
+  - label: r-ica-3
+    sn: 59
+    tn: 61
+    L: 0.00332
+    M: 5
+    E: 1600000.0
+    Rp: 0.0016
+    Rd: 0.0016
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.197927, 0.706471, 0.679503]
+    tangent_end: [0.322537, 0.271213, 0.90687]
+  - label: l-acha
+    sn: 60
+    tn: 62
+    L: 0.01852
+    M: 19
+    E: 1600000.0
+    Rp: 0.0005
+    Rd: 0.0005
+    gamma_profile: 2
+    R1: 25303500000.0
+    R2: 45916200000.0
+    Cc: 9.72371e-12
+    junction_losses: true
+    tangent_start: [-0.54037, -0.78059, 0.314134]
+    tangent_end: [-0.54037, -0.78059, 0.314134]
+  - label: r-acha
+    sn: 61
+    tn: 63
+    L: 0.01821
+    M: 19
+    E: 1600000.0
+    Rp: 0.0005
+    Rd: 0.0005
+    gamma_profile: 2
+    R1: 25303500000.0
+    R2: 45916200000.0
+    Cc: 9.72371e-12
+    junction_losses: true
+    tangent_start: [0.586835, -0.776679, 0.2289]
+    tangent_end: [0.586676, -0.776962, 0.228344]
+  - label: l-ica-4
+    sn: 60
+    tn: 64
+    L: 0.00235
+    M: 5
+    E: 1600000.0
+    Rp: 0.0016
+    Rd: 0.0016
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.661902, -0.20051, 0.722275]
+    tangent_end: [-0.661902, -0.20051, 0.722275]
+  - label: r-ica-4
+    sn: 61
+    tn: 65
+    L: 0.00243
+    M: 5
+    E: 1600000.0
+    Rp: 0.0016
+    Rd: 0.0016
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.492023, 0.115305, 0.862913]
+    tangent_end: [0.492023, 0.115305, 0.862913]
+  - label: l-m1a
+    sn: 64
+    tn: 66
+    L: 0.01028
+    M: 11
+    E: 1600000.0
+    Rp: 0.0013492
+    Rd: 0.0013492
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.953382, -0.010815, 0.301572]
+    tangent_end: [-0.983129, 0.178559, 0.03968]
+  - label: r-m1a
+    sn: 65
+    tn: 67
+    L: 0.00525
+    M: 6
+    E: 1600000.0
+    Rp: 0.001319
+    Rd: 0.001319
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.918285, 0.391014, -0.062136]
+    tangent_end: [0.904243, 0.425623, 0.03451]
+  - label: l-lsa
+    sn: 66
+    tn: 68
+    L: 0.01428
+    M: 15
+    E: 1600000.0
+    Rp: 0.0006
+    Rd: 0.0006
+    gamma_profile: 2
+    R1: 17296300000.0
+    R2: 18313600000.0
+    Cc: 1.94474e-11
+    junction_losses: true
+    tangent_start: [0.107606, -0.38535, 0.916475]
+    tangent_end: [0.107646, -0.385493, 0.91641]
+  - label: r-lsa
+    sn: 67
+    tn: 69
+    L: 0.01375
+    M: 14
+    E: 1600000.0
+    Rp: 0.0006
+    Rd: 0.0006
+    gamma_profile: 2
+    R1: 17296300000.0
+    R2: 18313600000.0
+    Cc: 1.94474e-11
+    junction_losses: true
+    tangent_start: [0.056612, -0.472854, 0.87932]
+    tangent_end: [0.056612, -0.472854, 0.87932]
+  - label: l-m1b
+    sn: 66
+    tn: 70
+    L: 0.01876
+    M: 19
+    E: 1600000.0
+    Rp: 0.0011708
+    Rd: 0.0011708
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.970991, 0.224534, 0.08223]
+    tangent_end: [0.027843, -0.805206, -0.592341]
+  - label: r-m1b
+    sn: 67
+    tn: 71
+    L: 0.00729
+    M: 8
+    E: 1600000.0
+    Rp: 0.0013679
+    Rd: 0.0013679
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.936087, 0.346653, -0.059768]
+    tangent_end: [0.786928, 0.512466, -0.343692]
+  - label: l-m2a
+    sn: 70
+    tn: 72
+    L: 0.03046
+    M: 31
+    E: 1600000.0
+    Rp: 0.0008071
+    Rd: 0.0008071
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.18626, 0.787373, 0.587666]
+    tangent_end: [-0.733111, -0.352996, 0.581328]
+  - label: l-m2p
+    sn: 70
+    tn: 73
+    L: 0.0307
+    M: 31
+    E: 1600000.0
+    Rp: 0.000899
+    Rd: 0.000899
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.088356, -0.903826, 0.418678]
+    tangent_end: [-0.352866, -0.2818, 0.89223]
+  - label: r-m2a
+    sn: 71
+    tn: 74
+    L: 0.03119
+    M: 32
+    E: 1600000.0
+    Rp: 0.0009214
+    Rd: 0.0009214
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.812222, 0.579976, 0.062642]
+    tangent_end: [0.151601, 0.495229, 0.855433]
+  - label: r-m2p
+    sn: 71
+    tn: 75
+    L: 0.04321
+    M: 44
+    E: 1600000.0
+    Rp: 0.0009415
+    Rd: 0.0009415
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.811888, 0.580466, 0.06242]
+    tangent_end: [0.220622, -0.711779, 0.666856]
+  - label: l-m3-f1__a
+    sn: 72
+    tn: 76
+    L: 0.0405
+    M: 41
+    E: 1600000.0
+    Rp: 0.0007331
+    Rd: 0.0007331
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.97292, -0.161413, -0.165449]
+    tangent_end: [0.359694, 0.300442, 0.883377]
+  - label: l-m3-f1__b
+    sn: 76
+    tn: 77
+    L: 0.0045
+    M: 5
+    E: 1600000.0
+    Rp: 0.0007612
+    Rd: 0.0007612
+    gamma_profile: 2
+    R1: 10043300000.0
+    R2: 10043300000.0
+    Cc: 3.44768e-11
+    junction_losses: true
+    tangent_start: [-0.373011, 0.177379, 0.910714]
+    tangent_end: [-0.47061, 0.239753, 0.849144]
+  - label: l-m3-f2__a
+    sn: 72
+    tn: 78
+    L: 0.0405
+    M: 41
+    E: 1600000.0
+    Rp: 0.0007262
+    Rd: 0.0007262
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.748596, 0.566169, -0.345045]
+    tangent_end: [0.958814, -0.182505, 0.217641]
+  - label: l-m3-f2__b
+    sn: 78
+    tn: 79
+    L: 0.0045
+    M: 5
+    E: 1600000.0
+    Rp: 0.000746
+    Rd: 0.000746
+    gamma_profile: 2
+    R1: 10701600000.0
+    R2: 10701600000.0
+    Cc: 3.23558e-11
+    junction_losses: true
+    tangent_start: [0.856478, -0.199179, 0.476207]
+    tangent_end: [0.307193, -0.247232, 0.918972]
+  - label: l-m3-p1__a
+    sn: 73
+    tn: 80
+    L: 0.042
+    M: 42
+    E: 1600000.0
+    Rp: 0.00085
+    Rd: 0.00085
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.609502, 0.04978, -0.79122]
+    tangent_end: [-0.069007, 0.259485, -0.963279]
+  - label: l-m3-p1__b
+    sn: 80
+    tn: 42
+    L: 0.004
+    M: 5
+    E: 1600000.0
+    Rp: 0.00085
+    Rd: 0.00085
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.483503, 0.340732, -0.806304]
+    tangent_end: [-0.791641, 0.138322, -0.595124]
+  - label: l-m3-p1__c
+    sn: 42
+    tn: 81
+    L: 0.004
+    M: 5
+    E: 1600000.0
+    Rp: 0.00085
+    Rd: 0.00085
+    gamma_profile: 2
+    R1: 7292860000.0
+    R2: 7292860000.0
+    Cc: 4.74793e-11
+    junction_losses: true
+    tangent_start: [-0.981755, -0.05106, -0.183165]
+    tangent_end: [-0.99651, -0.054224, 0.063462]
+  - label: l-m3-p2__a
+    sn: 73
+    tn: 47
+    L: 0.028719
+    M: 29
+    E: 1600000.0
+    Rp: 0.0007953
+    Rd: 0.0007953
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.375655, -0.648015, 0.662541]
+    tangent_end: [-0.9699, 0.156067, 0.186915]
+  - label: l-m3-p2__b
+    sn: 47
+    tn: 82
+    L: 0.003191
+    M: 5
+    E: 1600000.0
+    Rp: 0.0007732
+    Rd: 0.0007732
+    gamma_profile: 2
+    R1: 9772190000.0
+    R2: 9772190000.0
+    Cc: 3.54332e-11
+    junction_losses: true
+    tangent_start: [-0.552433, 0.651239, 0.520294]
+    tangent_end: [-0.331804, 0.647949, 0.685615]
+  - label: r-m3-f1__a
+    sn: 74
+    tn: 83
+    L: 0.0405
+    M: 41
+    E: 1600000.0
+    Rp: 0.0008123
+    Rd: 0.0008123
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.081028, -0.432698, -0.89789]
+    tangent_end: [-0.428415, -0.423996, 0.797927]
+  - label: r-m3-f1__b
+    sn: 83
+    tn: 84
+    L: 0.0045
+    M: 5
+    E: 1600000.0
+    Rp: 0.0007559
+    Rd: 0.0007559
+    gamma_profile: 2
+    R1: 8544630000.0
+    R2: 8544630000.0
+    Cc: 4.05237e-11
+    junction_losses: true
+    tangent_start: [-0.183168, -0.180729, 0.966326]
+    tangent_end: [-0.155598, 0.133683, 0.978733]
+  - label: r-m3-f2__a
+    sn: 74
+    tn: 85
+    L: 0.0405
+    M: 41
+    E: 1600000.0
+    Rp: 0.0007441
+    Rd: 0.0007441
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.767286, 0.557484, 0.316992]
+    tangent_end: [-0.626816, 0.707955, 0.325424]
+  - label: r-m3-f2__b
+    sn: 85
+    tn: 86
+    L: 0.0045
+    M: 5
+    E: 1600000.0
+    Rp: 0.0007376
+    Rd: 0.0007376
+    gamma_profile: 2
+    R1: 9004810000.0
+    R2: 9004810000.0
+    Cc: 3.84528e-11
+    junction_losses: true
+    tangent_start: [-0.401324, 0.118493, 0.908239]
+    tangent_end: [-0.391646, -0.380778, 0.837629]
+  - label: r-m3-p1__a
+    sn: 75
+    tn: 87
+    L: 0.0378
+    M: 38
+    E: 1600000.0
+    Rp: 0.0008273
+    Rd: 0.0008273
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.071785, -0.789638, 0.609359]
+    tangent_end: [0.554429, -0.207805, 0.805869]
+  - label: r-m3-p1__b
+    sn: 87
+    tn: 50
+    L: 0.0036
+    M: 5
+    E: 1600000.0
+    Rp: 0.0007248
+    Rd: 0.0007248
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.372608, 0.670183, 0.641887]
+    tangent_end: [0.05455, 0.729972, 0.681296]
+  - label: r-m3-p1__c
+    sn: 50
+    tn: 88
+    L: 0.0036
+    M: 5
+    E: 1600000.0
+    Rp: 0.0007052
+    Rd: 0.0007052
+    gamma_profile: 2
+    R1: 10714800000.0
+    R2: 10714800000.0
+    Cc: 3.23159e-11
+    junction_losses: true
+    tangent_start: [0.363902, 0.651807, 0.665374]
+    tangent_end: [0.183811, 0.563234, 0.805593]
+  - label: r-m3-p2__a
+    sn: 75
+    tn: 53
+    L: 0.045
+    M: 45
+    E: 1600000.0
+    Rp: 0.0008409
+    Rd: 0.0008409
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.071867, -0.789724, 0.609239]
+    tangent_end: [-0.100737, -0.887022, -0.450604]
+  - label: r-m3-p2__b
+    sn: 53
+    tn: 89
+    L: 0.005
+    M: 5
+    E: 1600000.0
+    Rp: 0.0007471
+    Rd: 0.0007471
+    gamma_profile: 2
+    R1: 9004810000.0
+    R2: 9004810000.0
+    Cc: 3.84528e-11
+    junction_losses: true
+    tangent_start: [0.202193, -0.977001, -0.067732]
+    tangent_end: [0.378326, -0.920937, 0.093509]
+  - label: l-a1
+    sn: 64
+    tn: 90
+    L: 0.01901
+    M: 20
+    E: 1600000.0
+    Rp: 0.0011312
+    Rd: 0.0011312
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.792744, 0.099251, 0.601421]
+    tangent_end: [0.405727, 0.894896, 0.185866]
+  - label: r-a1
+    sn: 65
+    tn: 91
+    L: 0.01713
+    M: 18
+    E: 1600000.0
+    Rp: 0.0010043
+    Rd: 0.0010043
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.782184, 0.021267, 0.622685]
+    tangent_end: [-0.510565, 0.858867, -0.040879]
+  - label: acom-l
+    sn: 90
+    tn: 92
+    L: 0.00153
+    M: 5
+    E: 1600000.0
+    Rp: 0.0010429
+    Rd: 0.0010429
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.42271, -0.53558, 0.731074]
+    tangent_end: [0.42271, -0.53558, 0.731074]
+  - label: acom-r
+    sn: 92
+    tn: 91
+    L: 0.00201
+    M: 5
+    E: 1600000.0
+    Rp: 0.001088
+    Rd: 0.001088
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.859662, -0.389048, 0.331093]
+    tangent_end: [0.859662, -0.389048, 0.331093]
+  - label: third-a2
+    sn: 92
+    tn: 93
+    L: 0.00632
+    M: 7
+    E: 1600000.0
+    Rp: 0.0008899
+    Rd: 0.0008899
+    gamma_profile: 2
+    R1: 6580670000.0
+    R2: 6580670000.0
+    Cc: 5.28336e-11
+    junction_losses: true
+    tangent_start: [0.053216, -0.054866, 0.997075]
+    tangent_end: [-0.504948, 0.316277, 0.803116]
+  - label: l-a2
+    sn: 90
+    tn: 94
+    L: 0.01597
+    M: 16
+    E: 1600000.0
+    Rp: 0.00096
+    Rd: 0.00096
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.774235, 0.621118, -0.121542]
+    tangent_end: [0.348311, 0.643004, 0.682074]
+  - label: r-a2
+    sn: 91
+    tn: 95
+    L: 0.01715
+    M: 18
+    E: 1600000.0
+    Rp: 0.00096
+    Rd: 0.00096
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.255322, 0.880638, -0.399109]
+    tangent_end: [-0.528393, 0.832085, 0.168627]
+  - label: l-frontopolar__a
+    sn: 94
+    tn: 96
+    L: 0.0405
+    M: 41
+    E: 1600000.0
+    Rp: 0.0008626
+    Rd: 0.0008626
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.180272, 0.403207, 0.897177]
+    tangent_end: [-0.702426, 0.691682, 0.167852]
+  - label: l-frontopolar__b
+    sn: 96
+    tn: 97
+    L: 0.0045
+    M: 5
+    E: 1600000.0
+    Rp: 0.0007762
+    Rd: 0.0007762
+    gamma_profile: 2
+    R1: 9938750000.0
+    R2: 9938750000.0
+    Cc: 3.49823e-11
+    junction_losses: true
+    tangent_start: [0.221485, 0.913771, 0.34054]
+    tangent_end: [0.856046, 0.496316, 0.144414]
+  - label: l-lma-fp-f2
+    sn: 96
+    tn: 78
+    L: 0.008
+    M: 8
+    E: 1600000.0
+    Rp: 0.0001853
+    Rd: 0.0001853
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.659507, -0.678716, -0.323104]
+    tangent_end: [-0.09652, -0.994254, 0.04629]
+  - label: l-callosomarginal__a
+    sn: 94
+    tn: 98
+    L: 0.0462
+    M: 47
+    E: 1600000.0
+    Rp: 0.0009173
+    Rd: 0.0009173
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.16884, 0.399532, 0.901037]
+    tangent_end: [0.070622, 0.995038, -0.070079]
+  - label: l-callosomarginal__b
+    sn: 98
+    tn: 99
+    L: 0.0044
+    M: 5
+    E: 1600000.0
+    Rp: 0.0008737
+    Rd: 0.0008737
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.170855, 0.981864, 0.082173]
+    tangent_end: [0.389831, 0.705697, 0.591628]
+  - label: l-callosomarginal__c
+    sn: 99
+    tn: 100
+    L: 0.0044
+    M: 5
+    E: 1600000.0
+    Rp: 0.0008659
+    Rd: 0.0008659
+    gamma_profile: 2
+    R1: 7001580000.0
+    R2: 7001580000.0
+    Cc: 4.96574e-11
+    junction_losses: true
+    tangent_start: [0.466052, -0.444943, 0.764736]
+    tangent_end: [0.318727, -0.865048, 0.387435]
+  - label: l-lma-cm-f1
+    sn: 98
+    tn: 76
+    L: 0.008
+    M: 8
+    E: 1600000.0
+    Rp: 0.0001853
+    Rd: 0.0001853
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.995002, -0.083239, -0.055149]
+    tangent_end: [-0.311675, -0.942938, -0.117165]
+  - label: l-lma-cm-p1
+    sn: 99
+    tn: 80
+    L: 0.008
+    M: 8
+    E: 1600000.0
+    Rp: 0.0001853
+    Rd: 0.0001853
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.924208, -0.378606, -0.049971]
+    tangent_end: [0.317869, -0.766459, -0.558121]
+  - label: r-pericallosal__a
+    sn: 95
+    tn: 101
+    L: 0.063
+    M: 63
+    E: 1600000.0
+    Rp: 0.0009193
+    Rd: 0.0009193
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.655749, 0.751764, 0.0696]
+    tangent_end: [0.00778, -0.978717, -0.205069]
+  - label: r-pericallosal__b
+    sn: 101
+    tn: 102
+    L: 0.007
+    M: 7
+    E: 1600000.0
+    Rp: 0.000939
+    Rd: 0.000939
+    gamma_profile: 2
+    R1: 4302500000.0
+    R2: 4302500000.0
+    Cc: 8.08089e-11
+    junction_losses: true
+    tangent_start: [0.194287, -0.963712, -0.183061]
+    tangent_end: [0.048711, -0.970131, -0.237639]
+  - label: r-lma-pc-p1
+    sn: 101
+    tn: 87
+    L: 0.008
+    M: 8
+    E: 1600000.0
+    Rp: 0.0001853
+    Rd: 0.0001853
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.879387, -0.475925, -0.013199]
+    tangent_end: [-0.010701, -0.759483, 0.650439]
+  - label: r-callosomarginal__a
+    sn: 95
+    tn: 103
+    L: 0.0588
+    M: 59
+    E: 1600000.0
+    Rp: 0.0008752
+    Rd: 0.0008752
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [-0.655892, 0.75163, 0.069704]
+    tangent_end: [-0.022422, -0.631832, 0.774781]
+  - label: r-callosomarginal__b
+    sn: 103
+    tn: 104
+    L: 0.0056
+    M: 6
+    E: 1600000.0
+    Rp: 0.0008443
+    Rd: 0.0008443
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.030413, -0.729959, 0.682814]
+    tangent_end: [0.102198, -0.92264, 0.371874]
+  - label: r-callosomarginal__c
+    sn: 104
+    tn: 105
+    L: 0.0056
+    M: 6
+    E: 1600000.0
+    Rp: 0.0008388
+    Rd: 0.0008388
+    gamma_profile: 2
+    R1: 6135790000.0
+    R2: 6135790000.0
+    Cc: 5.66643e-11
+    junction_losses: true
+    tangent_start: [0.117161, -0.950418, 0.288062]
+    tangent_end: [0.048043, -0.92915, 0.366568]
+  - label: r-lma-cm-f2
+    sn: 103
+    tn: 85
+    L: 0.008
+    M: 8
+    E: 1600000.0
+    Rp: 0.0001853
+    Rd: 0.0001853
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.796769, 0.593002, -0.116226]
+    tangent_end: [0.814709, -0.079098, -0.574449]
+  - label: r-lma-cm-f1
+    sn: 104
+    tn: 83
+    L: 0.008
+    M: 8
+    E: 1600000.0
+    Rp: 0.0001853
+    Rd: 0.0001853
+    gamma_profile: 2
+    junction_losses: true
+    tangent_start: [0.677706, 0.723994, 0.128636]
+    tangent_end: [-0.332311, -0.563584, -0.756269]

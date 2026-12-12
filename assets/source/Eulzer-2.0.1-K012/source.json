@@ -1,0 +1,31 @@
+{
+  "source": "10.5281/zenodo.23593571",
+  "authors": [
+    "Eulzer, Pepe",
+    "Richter, Kevin",
+    "Probst, Tristan",
+    "Hundertmark, Anna",
+    "Lawonn, Kai"
+  ],
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "files": {
+    "case_k_012_left_wss.vtu": {
+      "archive": "carotid_flow_database.zip",
+      "member": "carotid_flow_database/case_k_012_left_wss.vtu",
+      "sha256": "5f5763657460c07cabcd47c94ae300db7150cef6cdf94963f6e1f517ace45fab"
+    },
+    "case_k_012_left_fluid.vtu": {
+      "archive": "carotid_flow_database.zip",
+      "member": "carotid_flow_database/case_k_012_left_fluid.vtu",
+      "sha256": "21f3e15ecb738046828a2e3cb8df8abf0521e7ac2c4db0c57f44df9f730f55b7"
+    },
+    "case_k_012_left_lumen_centerlines.vtp": {
+      "archive": "carotid_bifurcation_database.zip",
+      "member": "carotid_bifurcation_database/case_k_012/case_k_012_left_lumen_centerlines.vtp",
+      "sha256": "d9bb1f015f5f220333c2af1e2fd6fed7ce3e5bb79fd09ea39a6f854a0cba978c"
+    }
+  }
+}

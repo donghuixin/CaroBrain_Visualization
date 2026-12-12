@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IXI165 · 一维血流复算对照</title>
+<style>
+:root{color-scheme:dark;--muted:#9baec0;--ink:#eef7ff;--grid:#23374b;--cyan:#59e1d5;--orange:#ffbe6c;--rose:#ef96bb}
+*{box-sizing:border-box}body{margin:auto;max-width:1250px;padding:28px 3vw 60px;background:#08111d;color:var(--ink);font:15px/1.65 system-ui,"Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,36px);font-weight:650;letter-spacing:-1px}h2{font-size:18px}p,small,label{color:var(--muted)}header,.row,.legend,.filters,.cards,.stats{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.row{justify-content:space-between}.chip,button,select{border:1px solid #34536c;border-radius:7px;background:#112336;padding:9px 12px;color:inherit;font:inherit}.chip{color:var(--cyan);font:12px monospace;letter-spacing:1px}button,select,input{cursor:pointer}button:hover,button:focus,select:focus,button.active{border-color:var(--cyan);color:var(--cyan);background:#103132}select{display:block;width:100%;color:var(--ink);text-overflow:ellipsis;font-size:14px}label{flex:1;min-width:155px;font-size:13px}label:first-child,label:nth-child(2){flex:2}.filters{margin:22px 0 16px;align-items:flex-end}.cards button{flex:1;text-align:left;min-width:122px;color:var(--muted)}.cards strong{display:block;font:600 24px/1.4 ui-monospace,monospace;color:var(--ink)}.cards .active strong{color:var(--cyan)}
+section{background:#0d1b2a;border:1px solid var(--grid);border-radius:12px;padding:20px;margin-top:16px}.legend,.stats{gap:20px;font-size:13px}.legend{margin:12px 0 0}.stats{border-top:1px solid var(--grid);margin-top:12px;padding-top:12px}.stats b{font:500 17px/1.6 monospace;display:block}.cyan{color:var(--cyan)}.orange{color:var(--orange)}.rose{color:var(--rose)}svg{display:block;width:100%;touch-action:pan-y;cursor:crosshair}#slider{width:100%;accent-color:var(--cyan);margin:4px auto 0}#note{margin-top:9px;font-size:13px}.table{max-height:360px;overflow:auto;margin-top:12px}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}td,th{text-align:right;padding:9px 12px;border-bottom:1px solid var(--grid)}td:first-child,th:first-child{text-align:left}th{background:#172b3e;position:sticky;top:0}tr.pick,tr:hover{background:#173742}td button{padding:2px 5px;text-align:left;color:var(--cyan);background:transparent;border:0}a{color:var(--cyan);text-decoration:none}footer{font-size:13px;color:var(--muted);margin-top:18px}#group{overflow-wrap:anywhere}
+@media(max-width:650px){body{padding-top:16px}.filters label{flex-basis:100%}section{padding:12px}.cards{gap:6px}.cards strong{font-size:19px}.stats{gap:12px}.legend{gap:8px}#worst{font-size:13px}.stats b{font-size:14px}}
+</style>
+<header><div><p class="cyan">IXI165　/　NEUROSIMULATOR　/　1D</p><h1>脑动脉血流复算对照</h1></div><span class="chip" id="count"></span></header>
+<p>原工程公开结果与本地独立求解的比较。数据为模拟值，未使用受试者的实测血流校准。</p>
+<div class="filters"><label>工况<select id="run"></select></label><label>求解段与采样点<select id="seg"></select></label><button id="worst">查看本工况最大绝对误差 ↗</button></div>
+<p id="group"></p><div id="cards" class="cards"></div>
+<section>
+<div class="row"><h2 id="title"></h2><span id="unit"></span></div>
+<div class="legend"><span class="orange">┅ 原工程</span><span class="cyan">━ 本地复算</span><span class="rose">━ 差值（本地 − 原工程）</span><small>两条波形在多数位置重叠，下方差值图单独缩放。</small></div>
+<svg id="plot" aria-label="心动周期波形及复算差值"></svg>
+<input id="slider" aria-label="心动周期相位" type="range" min="0" max="99" step="1" value="20">
+<div class="stats" id="stats"></div>
+<p id="note"></p>
+</section>
+<section><div class="row"><h2>各工况的整体相对 L² 误差</h2><a href="summary.csv">汇总 CSV ↗</a> <a href="by_part.csv">逐段 CSV ↗</a></div>
+<div class="table"><table><thead><tr><th>工况</th><th>周期</th><th>采样点</th><th>流量</th><th>压力</th><th>平均流速</th><th>截面积</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="control"></p></section>
+<footer>工况误差使用所有公开、非缺如采样点的 100 帧，按 ‖复算 − 原工程‖₂ / ‖原工程‖₂ 计算。单段低流量时建议同时查看绝对误差。曲线默认展示各求解段的第 3 个采样点，并补充每项指标的最大绝对误差所在点。后缀 __a 和 __b 表示同一血管拆分的两个计算段。原始结果及本地全精度数组保存在本项目 inputs 和 results 目录内。<br>本地独立实现参考 openBF 2.8.0，闭塞和分叉损失按公开方法重建。仅用于数值复核。</footer>
+<script id="data" type="application/json">@@RESULTS@@</script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id), {runs,control}=JSON.parse($('data').textContent),fields=['流量','压力','平均流速','截面积'],units=['mL/s','mmHg','cm/s','mm²']
+let field=0,values,r,orig,calc,diff,peak,coord,geom
+const pct=x=>x==null?'—':x.toFixed(5)+'%',short=x=>Math.abs(x)<1e-12?'0':Number(x.toPrecision(6)).toString()
+function label(id){
+ const a=id.split('-pcom-'),b=a[0].slice(3)
+ return id.slice(0,2)+' · '+({'':'基线','baseline':'基线','occl-ba':'基底动脉闭塞','occl-l-ica':'左侧颈内动脉闭塞','occl-l-m1':'左 M1 近端闭塞','occl-l-m1-distal':'左 M1 远端闭塞'}[b]||b)+(a[1]?' / 后交通动脉 '+({'0.4':'0.4 mm',absent:'缺如',traced:'影像追踪'}[a[1]]):'')
+}
+const runsList=Object.keys(runs).sort((a,b)=>b[1]-a[1])
+$('count').textContent=runsList.length+' CASES   /   100 FRAMES'
+runsList.forEach(id=>{
+ $('run').add(new Option(label(id),id))
+ const tr=$('rows').insertRow(),t=runs[id]
+ tr.id='row-'+id
+ const bt=document.createElement('button');bt.textContent=label(id);bt.onclick=()=>{$('run').value=id;change();window.scrollTo(0,0)}
+ tr.insertCell().append(bt)
+ for(const n of [t.row.cycles,t.row.stations,...t.q.map(x=>pct(x.rel_L2_pct))])tr.insertCell().textContent=n
+})
+if(control)$('control').textContent='v5 基线对照实验　仅关闭三通分叉损失项时，流量相对误差为 '+pct(control.fields[0].rel_L2_pct)+'，启用时为 '+pct(runs.v5.q[0].rel_L2_pct)+'。'
+function change(){
+ const id=$('run').value,old=r?.stations[+$('seg').value]?.[0]||'l-m1a'
+ r=runs[id]
+ for(const k of runsList)$('row-'+k).className=k===id?'pick':''
+ const bytes=Uint8Array.from(atob(r.raw),ch=>ch.charCodeAt(0));values=new Float32Array(bytes.buffer)
+ $('seg').replaceChildren()
+ r.stations.forEach(([name,no],i)=>$('seg').add(new Option(name+'　·　第 '+no+' 点',i)))
+ let idx=r.stations.findIndex(s=>s[0]===old)
+ if(idx<0)idx=r.stations.findIndex(s=>s[0]===old+'__a')
+ $('seg').value=String(Math.max(0,idx))
+ const row=r.row
+ $('group').textContent='全工况相对 L² 误差　·　'+row.matched_parts+' / '+row.solver_parts+' 个计算段有公开波形，合计 '+row.stations+' 个有效点　·　第 '+row.cycles+' 周期收敛'
+ draw()
+}
+function draw(){
+ $('cards').replaceChildren()
+ r.q.forEach((m,i)=>{
+  const b=document.createElement('button')
+  b.className=i===field?'active':'';b.innerHTML=fields[i]+'<strong>'+pct(m.rel_L2_pct)+'</strong>'
+  b.onclick=()=>{field=i;draw()};$('cards').append(b)
+ })
+ let idx=+$('seg').value,st=r.stations[idx],i=(idx*4+field)*200
+ $('title').textContent=st[2]+'　/　'+fields[field]
+ $('unit').textContent=units[field]
+ orig=Array.from(values.slice(i,i+100));diff=Array.from(values.slice(i+100,i+200));calc=orig.map((q,j)=>q+diff[j])
+ const rms=Math.hypot(...diff)/10,den=Math.hypot(...orig)
+ peak=diff.reduce((p,v,j)=>Math.abs(v)>Math.abs(diff[p])?j:p,0)
+ $('note').textContent='当前点　RMSE '+short(rms)+' '+units[field]+'　·　最大绝对误差 '+short(Math.abs(diff[peak]))+' '+units[field]+'　·　相对 L² '+pct(den?rms*1000/den:null)
+ const w=Math.max($('plot').clientWidth,285),h=w<500?335:365,L=w<500?63:80,R=w-15
+ const lo=Math.min(...orig,...calc),hi=Math.max(...orig,...calc),span=Math.max(1e-10,hi-lo),mx=Math.max(1e-12,...diff.map(Math.abs))
+ const X=j=>L+(R-L)*j/99,Y=v=>24+164*(hi-v)/span,Z=v=>h-89-48*v/mx
+ coord=X;geom={w,h,L,R,Y,Z}
+ const line=(a,b,c,d,stroke='#24384c')=>'<path d="M'+a+' '+b+' L'+c+' '+d+'" stroke="'+stroke+'"/>'
+ const tag=(x,y,t,anchor='end')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="#a6bacc" font-size="11">'+t+'</text>'
+ const curve=(arr,scale,stroke,dash='')=>'<polyline fill="none" stroke="'+stroke+'" stroke-width="2.2" stroke-dasharray="'+dash+'" points="'+arr.map((v,j)=>X(j)+','+scale(v)).join(' ')+'"/>'
+ let out=''
+ for(let j=0;j<=4;j++){
+   let val=hi-j*span/4,yy=Y(val);out+=line(L,yy,R,yy)+tag(L-7,yy+4,Number(val.toPrecision(4)))
+ }
+ for(let j of [0,25,50,75,99])out+=line(X(j),24,X(j),h-40)+tag(X(j),h-15,j+'%','middle')
+ for(let n of [mx,0,-mx])out+=line(L,Z(n),R,Z(n),n?'#24384c':'#577084')+tag(L-7,Z(n)+4,Number(n.toPrecision(3)))
+ out+=curve(calc,Y,'#59e1d5')+curve(orig,Y,'#ffbe6c','6 5')+curve(diff,Z,'#ef96bb')
+ $('plot').setAttribute('viewBox','0 0 '+w+' '+h);$('plot').innerHTML=out+'<g id="cursor"></g>';show()
+}
+function show(){
+ const t=+$('slider').value,x=coord(t)
+ $('cursor').innerHTML='<path d="M'+x+' 12 V'+(geom.h-40)+'" stroke="#ddeeff" opacity=".7"/>'+[geom.Y(calc[t]),geom.Z(diff[t])].map(y=>'<circle cx="'+x+'" cy="'+y+'" r="4" fill="#eee"/>').join('')
+ $('stats').innerHTML=['相位','原工程','本地复算','差值'].map((s,i)=>'<div class="'+['','orange','cyan','rose'][i]+'">'+s+'<b>'+[t+'% · '+10*t+' ms',short(orig[t]),short(calc[t]),short(diff[t])][i]+'</b></div>').join('')
+}
+$('worst').onclick=()=>{$('seg').value=r.worst[field];draw();$('slider').value=peak;show()}
+$('run').onchange=change;$('seg').onchange=draw;$('slider').oninput=show
+$('plot').onpointermove=e=>{let v=$('plot').getBoundingClientRect();$('slider').value=Math.round(99*((e.clientX-v.left)/v.width*geom.w-geom.L)/(geom.R-geom.L));show()}
+window.onresize=draw;$('run').value='v5';change()
+</script></html>

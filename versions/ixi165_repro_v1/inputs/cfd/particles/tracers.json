@@ -1,0 +1,16 @@
+{
+ "count": 100000,
+ "frames": 100,
+ "dt_s": 0.01,
+ "t0_s": 0.01,
+ "periodic": true,
+ "layout": "[frame][particle][xyz]",
+ "units": "mm",
+ "space": "subject:ixi:IXI165",
+ "speed": "tracers.speed.f32",
+ "speed_units": "cm/s",
+ "respawn": "tracers.respawn.u8",
+ "respawn_note": "1 where the particle left through an outlet (or reached the wall) during the frame and re-entered at an inlet cut plane, drawn in proportion to the local inflow; do not draw a trail across that frame",
+ "provenance": "simulated",
+ "method": "massless tracers advected in the lattice velocity field (trilinear, RK2, every 10 lattice steps) over the last simulated cycle"
+}

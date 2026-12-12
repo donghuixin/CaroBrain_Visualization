@@ -1,0 +1,429 @@
+{
+ "format": "ba-hemo-sim-v0/outlets",
+ "scenario": "baseline",
+ "outlets": [
+  {
+   "segment": "thoracic-aorta",
+   "territory": null,
+   "bed": "thoracic",
+   "flow_ml_min": 4169.45,
+   "pressure_mmHg": 93.78
+  },
+  {
+   "segment": "r-brachial",
+   "territory": null,
+   "bed": "r-brachial",
+   "flow_ml_min": 278.23,
+   "pressure_mmHg": 93.16
+  },
+  {
+   "segment": "l-brachial",
+   "territory": null,
+   "bed": "l-brachial",
+   "flow_ml_min": 278.4,
+   "pressure_mmHg": 93.23
+  },
+  {
+   "segment": "r-eca",
+   "territory": null,
+   "bed": "r-eca",
+   "flow_ml_min": 114.69,
+   "pressure_mmHg": 77.9
+  },
+  {
+   "segment": "l-eca",
+   "territory": null,
+   "bed": "l-eca",
+   "flow_ml_min": 113.48,
+   "pressure_mmHg": 77.09
+  },
+  {
+   "segment": "r-pica",
+   "territory": "r-pica",
+   "bed": "r-post",
+   "flow_ml_min": 15.33,
+   "pressure_mmHg": 70.89
+  },
+  {
+   "segment": "l-pica",
+   "territory": "l-pica",
+   "bed": "l-post",
+   "flow_ml_min": 15.39,
+   "pressure_mmHg": 71.15
+  },
+  {
+   "segment": "l-aica",
+   "territory": "l-aica",
+   "bed": "l-post",
+   "flow_ml_min": 8.4,
+   "pressure_mmHg": 67.74
+  },
+  {
+   "segment": "r-aica",
+   "territory": "r-aica",
+   "bed": "r-post",
+   "flow_ml_min": 8.34,
+   "pressure_mmHg": 67.3
+  },
+  {
+   "segment": "l-sca",
+   "territory": "l-sca",
+   "bed": "l-post",
+   "flow_ml_min": 13.52,
+   "pressure_mmHg": 72.59
+  },
+  {
+   "segment": "r-sca",
+   "territory": "r-sca",
+   "bed": "r-post",
+   "flow_ml_min": 13.68,
+   "pressure_mmHg": 73.39
+  },
+  {
+   "segment": "l-thalamoperf",
+   "territory": "l-posterior-choroidal-thalamoperforators",
+   "bed": "l-post",
+   "flow_ml_min": 6.18,
+   "pressure_mmHg": 67.21
+  },
+  {
+   "segment": "r-thalamoperf",
+   "territory": "r-posterior-choroidal-thalamoperforators",
+   "bed": "r-post",
+   "flow_ml_min": 6.18,
+   "pressure_mmHg": 67.25
+  },
+  {
+   "segment": "l-pca-po",
+   "territory": "l-pca-occipital",
+   "bed": "l-post",
+   "flow_ml_min": 24.13,
+   "pressure_mmHg": 63.16
+  },
+  {
+   "segment": "l-pca-calc",
+   "territory": "l-pca-occipital",
+   "bed": "l-post",
+   "flow_ml_min": 16.11,
+   "pressure_mmHg": 61.46
+  },
+  {
+   "segment": "l-pca-temp",
+   "territory": "l-pca-temporal",
+   "bed": "l-post",
+   "flow_ml_min": 18.07,
+   "pressure_mmHg": 63.15
+  },
+  {
+   "segment": "r-pca-po",
+   "territory": "r-pca-occipital",
+   "bed": "r-post",
+   "flow_ml_min": 34.19,
+   "pressure_mmHg": 64.46
+  },
+  {
+   "segment": "r-pca-to",
+   "territory": "r-pca-temporal",
+   "bed": "r-post",
+   "flow_ml_min": 24.92,
+   "pressure_mmHg": 62.65
+  },
+  {
+   "segment": "l-ophthalmic",
+   "territory": "l-ophthalmic",
+   "bed": "l-ant",
+   "flow_ml_min": 18.21,
+   "pressure_mmHg": 78.98
+  },
+  {
+   "segment": "r-ophthalmic",
+   "territory": "r-ophthalmic",
+   "bed": "r-ant",
+   "flow_ml_min": 18.77,
+   "pressure_mmHg": 81.38
+  },
+  {
+   "segment": "l-acha",
+   "territory": "l-acha",
+   "bed": "l-ant",
+   "flow_ml_min": 10.3,
+   "pressure_mmHg": 71.78
+  },
+  {
+   "segment": "r-acha",
+   "territory": "r-acha",
+   "bed": "r-ant",
+   "flow_ml_min": 10.38,
+   "pressure_mmHg": 72.32
+  },
+  {
+   "segment": "l-lsa",
+   "territory": "l-lateral-lenticulostriate",
+   "bed": "l-ant",
+   "flow_ml_min": 20.89,
+   "pressure_mmHg": 72.74
+  },
+  {
+   "segment": "r-lsa",
+   "territory": "r-lateral-lenticulostriate",
+   "bed": "r-ant",
+   "flow_ml_min": 21.04,
+   "pressure_mmHg": 73.87
+  },
+  {
+   "segment": "l-m3-f1",
+   "territory": "l-mca-frontal",
+   "bed": "l-ant",
+   "flow_ml_min": 26.1,
+   "pressure_mmHg": 51.19
+  },
+  {
+   "segment": "l-m3-f2",
+   "territory": "l-mca-frontal",
+   "bed": "l-ant",
+   "flow_ml_min": 24.6,
+   "pressure_mmHg": 51.43
+  },
+  {
+   "segment": "l-m3-p1",
+   "territory": "l-mca-parietal",
+   "bed": "l-ant",
+   "flow_ml_min": 37.68,
+   "pressure_mmHg": 53.89
+  },
+  {
+   "segment": "l-m3-p2",
+   "territory": "l-mca-temporal",
+   "bed": "l-ant",
+   "flow_ml_min": 30.16,
+   "pressure_mmHg": 57.83
+  },
+  {
+   "segment": "r-m3-f1",
+   "territory": "r-mca-frontal",
+   "bed": "r-ant",
+   "flow_ml_min": 35.29,
+   "pressure_mmHg": 58.85
+  },
+  {
+   "segment": "r-m3-f2",
+   "territory": "r-mca-frontal",
+   "bed": "r-ant",
+   "flow_ml_min": 31.72,
+   "pressure_mmHg": 55.8
+  },
+  {
+   "segment": "r-m3-p1",
+   "territory": "r-mca-parietal",
+   "bed": "r-ant",
+   "flow_ml_min": 28.44,
+   "pressure_mmHg": 59.47
+  },
+  {
+   "segment": "r-m3-p2",
+   "territory": "r-mca-occipital",
+   "bed": "r-ant",
+   "flow_ml_min": 32.86,
+   "pressure_mmHg": 58.03
+  },
+  {
+   "segment": "third-a2",
+   "territory": "l-aca",
+   "bed": "l-aca",
+   "flow_ml_min": 58.19,
+   "pressure_mmHg": 74.73
+  },
+  {
+   "segment": "l-frontopolar",
+   "territory": "l-aca",
+   "bed": "l-aca",
+   "flow_ml_min": 32.55,
+   "pressure_mmHg": 63.12
+  },
+  {
+   "segment": "l-callosomarginal",
+   "territory": "l-aca",
+   "bed": "l-aca",
+   "flow_ml_min": 44.31,
+   "pressure_mmHg": 60.52
+  },
+  {
+   "segment": "r-pericallosal",
+   "territory": "r-aca",
+   "bed": "r-aca",
+   "flow_ml_min": 59.88,
+   "pressure_mmHg": 50.55
+  },
+  {
+   "segment": "r-callosomarginal",
+   "territory": "r-aca",
+   "bed": "r-aca",
+   "flow_ml_min": 43.38,
+   "pressure_mmHg": 52.22
+  }
+ ],
+ "territories": {
+  "r-pica": {
+   "flow_ml_min": 15.33,
+   "outlets": [
+    "r-pica"
+   ]
+  },
+  "l-pica": {
+   "flow_ml_min": 15.39,
+   "outlets": [
+    "l-pica"
+   ]
+  },
+  "l-aica": {
+   "flow_ml_min": 8.4,
+   "outlets": [
+    "l-aica"
+   ]
+  },
+  "r-aica": {
+   "flow_ml_min": 8.34,
+   "outlets": [
+    "r-aica"
+   ]
+  },
+  "l-sca": {
+   "flow_ml_min": 13.52,
+   "outlets": [
+    "l-sca"
+   ]
+  },
+  "r-sca": {
+   "flow_ml_min": 13.68,
+   "outlets": [
+    "r-sca"
+   ]
+  },
+  "l-posterior-choroidal-thalamoperforators": {
+   "flow_ml_min": 6.18,
+   "outlets": [
+    "l-thalamoperf"
+   ]
+  },
+  "r-posterior-choroidal-thalamoperforators": {
+   "flow_ml_min": 6.18,
+   "outlets": [
+    "r-thalamoperf"
+   ]
+  },
+  "l-pca-occipital": {
+   "flow_ml_min": 40.24,
+   "outlets": [
+    "l-pca-po",
+    "l-pca-calc"
+   ]
+  },
+  "l-pca-temporal": {
+   "flow_ml_min": 18.07,
+   "outlets": [
+    "l-pca-temp"
+   ]
+  },
+  "r-pca-occipital": {
+   "flow_ml_min": 34.19,
+   "outlets": [
+    "r-pca-po"
+   ]
+  },
+  "r-pca-temporal": {
+   "flow_ml_min": 24.92,
+   "outlets": [
+    "r-pca-to"
+   ]
+  },
+  "l-ophthalmic": {
+   "flow_ml_min": 18.21,
+   "outlets": [
+    "l-ophthalmic"
+   ]
+  },
+  "r-ophthalmic": {
+   "flow_ml_min": 18.77,
+   "outlets": [
+    "r-ophthalmic"
+   ]
+  },
+  "l-acha": {
+   "flow_ml_min": 10.3,
+   "outlets": [
+    "l-acha"
+   ]
+  },
+  "r-acha": {
+   "flow_ml_min": 10.38,
+   "outlets": [
+    "r-acha"
+   ]
+  },
+  "l-lateral-lenticulostriate": {
+   "flow_ml_min": 20.89,
+   "outlets": [
+    "l-lsa"
+   ]
+  },
+  "r-lateral-lenticulostriate": {
+   "flow_ml_min": 21.04,
+   "outlets": [
+    "r-lsa"
+   ]
+  },
+  "l-mca-frontal": {
+   "flow_ml_min": 50.7,
+   "outlets": [
+    "l-m3-f1",
+    "l-m3-f2"
+   ]
+  },
+  "l-mca-parietal": {
+   "flow_ml_min": 37.68,
+   "outlets": [
+    "l-m3-p1"
+   ]
+  },
+  "l-mca-temporal": {
+   "flow_ml_min": 30.16,
+   "outlets": [
+    "l-m3-p2"
+   ]
+  },
+  "r-mca-frontal": {
+   "flow_ml_min": 67.01,
+   "outlets": [
+    "r-m3-f1",
+    "r-m3-f2"
+   ]
+  },
+  "r-mca-parietal": {
+   "flow_ml_min": 28.44,
+   "outlets": [
+    "r-m3-p1"
+   ]
+  },
+  "r-mca-occipital": {
+   "flow_ml_min": 32.86,
+   "outlets": [
+    "r-m3-p2"
+   ]
+  },
+  "l-aca": {
+   "flow_ml_min": 135.06,
+   "outlets": [
+    "third-a2",
+    "l-frontopolar",
+    "l-callosomarginal"
+   ]
+  },
+  "r-aca": {
+   "flow_ml_min": 103.26,
+   "outlets": [
+    "r-pericallosal",
+    "r-callosomarginal"
+   ]
+  }
+ }
+}

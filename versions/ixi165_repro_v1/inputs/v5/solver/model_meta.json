@@ -1,0 +1,6102 @@
+{
+ "scenario": "baseline",
+ "clot": null,
+ "node_numbers": {
+  "AO0": 1,
+  "AO2": 2,
+  "AO3": 3,
+  "BC": 4,
+  "AO5": 5,
+  "AOT": 6,
+  "RSC": 7,
+  "LSC": 8,
+  "RBR": 9,
+  "LBR": 10,
+  "RCB": 11,
+  "LCB": 12,
+  "RECA": 13,
+  "LECA": 14,
+  "RICA0": 15,
+  "LICA0": 16,
+  "RPICA0": 17,
+  "LPICA0": 18,
+  "VBJ": 19,
+  "RPICA1": 20,
+  "LPICA1": 21,
+  "BA0": 22,
+  "LAICA": 23,
+  "RAICA": 24,
+  "LSCA": 25,
+  "RSCA": 26,
+  "BAT": 27,
+  "LAICA1": 28,
+  "RAICA1": 29,
+  "LSCA1": 30,
+  "RSCA1": 31,
+  "LTP": 32,
+  "RTP": 33,
+  "LTP1": 34,
+  "RTP1": 35,
+  "LPCOM_P": 36,
+  "RPCOM_P": 37,
+  "LP2E": 38,
+  "RP2E": 39,
+  "l-pca-po__j1": 40,
+  "LPO1": 41,
+  "l-m3-p1__j2": 42,
+  "LP3": 43,
+  "LCALC1": 44,
+  "l-pca-temp__j1": 45,
+  "LPT1": 46,
+  "l-m3-p2__j1": 47,
+  "r-pca-po__j1": 48,
+  "RPO1": 49,
+  "r-m3-p1__j2": 50,
+  "r-pca-to__j1": 51,
+  "RTO1": 52,
+  "r-m3-p2__j1": 53,
+  "LOPH": 54,
+  "ROPH": 55,
+  "LOPH1": 56,
+  "ROPH1": 57,
+  "LPCOM_I": 58,
+  "RPCOM_I": 59,
+  "LACHA": 60,
+  "RACHA": 61,
+  "LACHA1": 62,
+  "RACHA1": 63,
+  "LT": 64,
+  "RT": 65,
+  "LLSA": 66,
+  "RLSA": 67,
+  "LLSA1": 68,
+  "RLSA1": 69,
+  "LB": 70,
+  "RB": 71,
+  "LM2A": 72,
+  "LM2P": 73,
+  "RM2A": 74,
+  "RM2P": 75,
+  "l-m3-f1__j1": 76,
+  "LM3F1": 77,
+  "l-m3-f2__j1": 78,
+  "LM3F2": 79,
+  "l-m3-p1__j1": 80,
+  "LM3P1": 81,
+  "LM3P2": 82,
+  "r-m3-f1__j1": 83,
+  "RM3F1": 84,
+  "r-m3-f2__j1": 85,
+  "RM3F2": 86,
+  "r-m3-p1__j1": 87,
+  "RM3P1": 88,
+  "RM3P2": 89,
+  "LJ": 90,
+  "RJ": 91,
+  "MJ": 92,
+  "A2M1": 93,
+  "LA2E": 94,
+  "RA2E": 95,
+  "l-frontopolar__j1": 96,
+  "LFP1": 97,
+  "l-callosomarginal__j1": 98,
+  "l-callosomarginal__j2": 99,
+  "LCM1": 100,
+  "r-pericallosal__j1": 101,
+  "RPC1": 102,
+  "r-callosomarginal__j1": 103,
+  "r-callosomarginal__j2": 104,
+  "RCM1": 105
+ },
+ "cerebral_scale": 0.59648,
+ "refine": 1,
+ "pcom": "best-estimate",
+ "pcom_mm": {
+  "l-pcom": 0.3,
+  "r-pcom": 0.0
+ },
+ "friction": "womersley",
+ "beds": "r3",
+ "pial": "lit",
+ "pial_r_mm": null,
+ "pial_length_radii": null,
+ "junctions": "total-pressure-loss",
+ "period_s": 1.0,
+ "friction_record": {
+  "name": "womersley",
+  "rule": "womersley-heart-rate-harmonic",
+  "version": 1,
+  "period_s": 1.0,
+  "heart_rate_bpm": 60.0,
+  "womersley_py_sha256": "e3fa351aa8ee63282dccdf75a929ffe33ace12830513f34a4734f4e53ef72ebd"
+ },
+ "absent_side": [],
+ "absent": [
+  "r-pcom"
+ ],
+ "solver": {
+  "Ccfl": 0.9,
+  "cycles": 30,
+  "convergence_tolerance_mmhg": 0.2,
+  "jump": 101
+ },
+ "vessels": [
+  {
+   "id": "asc-aorta",
+   "name": "Ascending aorta",
+   "sn": "AO0",
+   "tn": "AO2",
+   "E_MPa": 0.4,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 43.99,
+   "model_length_mm": 40.0,
+   "r_published_mm": 12.0,
+   "Rp_mm": 12.0,
+   "Rd_mm": 12.0,
+   "part_of": "asc-aorta",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 40,
+   "R_solver_mm": 12.0,
+   "gamma_profile": 11,
+   "womersley_alpha": 15.4844
+  },
+  {
+   "id": "arch-1",
+   "name": "Aortic arch I",
+   "sn": "AO2",
+   "tn": "AO3",
+   "E_MPa": 0.4,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 19.0,
+   "model_length_mm": 20.0,
+   "r_published_mm": 11.2,
+   "Rp_mm": 11.2,
+   "Rd_mm": 11.2,
+   "part_of": "arch-1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 20,
+   "R_solver_mm": 11.2,
+   "gamma_profile": 10,
+   "womersley_alpha": 14.4521
+  },
+  {
+   "id": "brachiocephalic",
+   "name": "Brachiocephalic trunk",
+   "sn": "AO2",
+   "tn": "BC",
+   "E_MPa": 0.4,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 30.82,
+   "model_length_mm": 34.0,
+   "r_published_mm": 6.2,
+   "Rp_mm": 6.2,
+   "Rd_mm": 6.2,
+   "part_of": "brachiocephalic",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 34,
+   "R_solver_mm": 6.2,
+   "gamma_profile": 5,
+   "womersley_alpha": 8.0003
+  },
+  {
+   "id": "arch-2",
+   "name": "Aortic arch II",
+   "sn": "AO3",
+   "tn": "AO5",
+   "E_MPa": 0.4,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 24.7,
+   "model_length_mm": 39.0,
+   "r_published_mm": 10.7,
+   "Rp_mm": 10.7,
+   "Rd_mm": 10.7,
+   "part_of": "arch-2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 39,
+   "R_solver_mm": 10.7,
+   "gamma_profile": 9,
+   "womersley_alpha": 13.8069
+  },
+  {
+   "id": "thoracic-aorta",
+   "name": "Thoracic aorta",
+   "sn": "AO5",
+   "tn": "AOT",
+   "E_MPa": 0.4,
+   "structure": null,
+   "bed": "thoracic",
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 160.46,
+   "model_length_mm": 156.0,
+   "r_published_mm": 9.99,
+   "Rp_mm": 9.99,
+   "Rd_mm": 9.99,
+   "wk": {
+    "R1": 18595528.923525378,
+    "R2": 161404471.0764746,
+    "Cc": 3.87e-09,
+    "R_T": 180000000.0,
+    "weight": 1.0,
+    "c0": 5.500263803889564,
+    "Z0": 18595528.923525378,
+    "matched": true
+   },
+   "part_of": "thoracic-aorta",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 156,
+   "R_solver_mm": 9.99,
+   "gamma_profile": 9,
+   "womersley_alpha": 12.8908
+  },
+  {
+   "id": "r-subclavian",
+   "name": "Right subclavian artery",
+   "sn": "BC",
+   "tn": "RSC",
+   "E_MPa": 0.4,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 24.54,
+   "model_length_mm": 34.0,
+   "r_published_mm": 4.23,
+   "Rp_mm": 4.23,
+   "Rd_mm": 4.23,
+   "part_of": "r-subclavian",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 34,
+   "R_solver_mm": 4.23,
+   "gamma_profile": 4,
+   "womersley_alpha": 5.4582
+  },
+  {
+   "id": "l-subclavian",
+   "name": "Left subclavian artery",
+   "sn": "AO5",
+   "tn": "LSC",
+   "E_MPa": 0.4,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 33.35,
+   "model_length_mm": 34.0,
+   "r_published_mm": 4.23,
+   "Rp_mm": 4.23,
+   "Rd_mm": 4.23,
+   "part_of": "l-subclavian",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 34,
+   "R_solver_mm": 4.23,
+   "gamma_profile": 4,
+   "womersley_alpha": 5.4582
+  },
+  {
+   "id": "r-brachial",
+   "name": "Right brachial artery",
+   "sn": "RSC",
+   "tn": "RBR",
+   "E_MPa": 0.4,
+   "structure": null,
+   "bed": "r-brachial",
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 189.19,
+   "model_length_mm": 422.0,
+   "r_published_mm": 4.03,
+   "Rp_mm": 4.03,
+   "Rd_mm": 4.03,
+   "wk": {
+    "R1": 133099594.20508033,
+    "R2": 2546900405.7949195,
+    "Cc": 2.58e-10,
+    "R_T": 2680000000.0,
+    "weight": 1.0,
+    "c0": 6.406647526045411,
+    "Z0": 133099594.20508033,
+    "matched": true
+   },
+   "part_of": "r-brachial",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 422,
+   "R_solver_mm": 4.03,
+   "gamma_profile": 3,
+   "womersley_alpha": 5.2002
+  },
+  {
+   "id": "l-brachial",
+   "name": "Left brachial artery",
+   "sn": "LSC",
+   "tn": "LBR",
+   "E_MPa": 0.4,
+   "structure": null,
+   "bed": "l-brachial",
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 189.88,
+   "model_length_mm": 422.0,
+   "r_published_mm": 4.03,
+   "Rp_mm": 4.03,
+   "Rd_mm": 4.03,
+   "wk": {
+    "R1": 133099594.20508033,
+    "R2": 2546900405.7949195,
+    "Cc": 2.58e-10,
+    "R_T": 2680000000.0,
+    "weight": 1.0,
+    "c0": 6.406647526045411,
+    "Z0": 133099594.20508033,
+    "matched": true
+   },
+   "part_of": "l-brachial",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 422,
+   "R_solver_mm": 4.03,
+   "gamma_profile": 3,
+   "womersley_alpha": 5.2002
+  },
+  {
+   "id": "r-cca",
+   "name": "Right common carotid artery",
+   "sn": "BC",
+   "tn": "RCB",
+   "E_MPa": 0.4,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 86.97,
+   "model_length_mm": 177.0,
+   "r_published_mm": 2.5,
+   "Rp_mm": 2.5,
+   "Rd_mm": 2.5,
+   "part_of": "r-cca",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 177,
+   "R_solver_mm": 2.5,
+   "gamma_profile": 2,
+   "womersley_alpha": 3.2259
+  },
+  {
+   "id": "l-cca",
+   "name": "Left common carotid artery",
+   "sn": "AO3",
+   "tn": "LCB",
+   "E_MPa": 0.4,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 112.77,
+   "model_length_mm": 208.0,
+   "r_published_mm": 2.5,
+   "Rp_mm": 2.5,
+   "Rd_mm": 2.5,
+   "part_of": "l-cca",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 209,
+   "R_solver_mm": 2.5,
+   "gamma_profile": 2,
+   "womersley_alpha": 3.2259
+  },
+  {
+   "id": "r-eca",
+   "name": "Right external carotid artery",
+   "sn": "RCB",
+   "tn": "RECA",
+   "E_MPa": 0.8,
+   "structure": null,
+   "bed": "r-eca",
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 58.52,
+   "model_length_mm": 177.0,
+   "r_published_mm": 1.5,
+   "Rp_mm": 1.5,
+   "Rd_mm": 1.5,
+   "wk": {
+    "R1": 1720157540.2063386,
+    "R2": 3709842459.793661,
+    "Cc": 1.27e-10,
+    "R_T": 5430000000.0,
+    "weight": 1.0,
+    "c0": 11.470827505180166,
+    "Z0": 1720157540.2063386,
+    "matched": true
+   },
+   "part_of": "r-eca",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 177,
+   "R_solver_mm": 1.5,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.9355
+  },
+  {
+   "id": "l-eca",
+   "name": "Left external carotid artery",
+   "sn": "LCB",
+   "tn": "LECA",
+   "E_MPa": 0.8,
+   "structure": null,
+   "bed": "l-eca",
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 59.3,
+   "model_length_mm": 177.0,
+   "r_published_mm": 1.5,
+   "Rp_mm": 1.5,
+   "Rd_mm": 1.5,
+   "wk": {
+    "R1": 1720157540.2063386,
+    "R2": 3709842459.793661,
+    "Cc": 1.27e-10,
+    "R_T": 5430000000.0,
+    "weight": 1.0,
+    "c0": 11.470827505180166,
+    "Z0": 1720157540.2063386,
+    "matched": true
+   },
+   "part_of": "l-eca",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 177,
+   "R_solver_mm": 1.5,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.9355
+  },
+  {
+   "id": "r-ica-cervical",
+   "name": "Right ICA, cervical and petrous",
+   "sn": "RCB",
+   "tn": "RICA0",
+   "E_MPa": 0.8,
+   "structure": "ba:right-ica",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 87.08,
+   "model_length_mm": 87.08,
+   "r_published_mm": 2.0,
+   "Rp_mm": 2.0,
+   "Rd_mm": 2.0,
+   "part_of": "r-ica-cervical",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 88,
+   "R_solver_mm": 2.0,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.5807
+  },
+  {
+   "id": "l-ica-cervical",
+   "name": "Left ICA, cervical and petrous",
+   "sn": "LCB",
+   "tn": "LICA0",
+   "E_MPa": 0.8,
+   "structure": "ba:left-ica",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 86.11,
+   "model_length_mm": 86.11,
+   "r_published_mm": 2.0,
+   "Rp_mm": 2.0,
+   "Rd_mm": 2.0,
+   "part_of": "l-ica-cervical",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 87,
+   "R_solver_mm": 2.0,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.5807
+  },
+  {
+   "id": "r-va-1",
+   "name": "Right vertebral artery V1\u2013V3",
+   "sn": "RSC",
+   "tn": "RPICA0",
+   "E_MPa": 0.8,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 166.63,
+   "model_length_mm": 166.63,
+   "r_published_mm": 1.36,
+   "Rp_mm": 1.36,
+   "Rd_mm": 1.36,
+   "part_of": "r-va-1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 167,
+   "R_solver_mm": 1.36,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.7549
+  },
+  {
+   "id": "l-va-1",
+   "name": "Left vertebral artery V1\u2013V3",
+   "sn": "LSC",
+   "tn": "LPICA0",
+   "E_MPa": 0.8,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 164.19,
+   "model_length_mm": 164.19,
+   "r_published_mm": 1.36,
+   "Rp_mm": 1.36,
+   "Rd_mm": 1.36,
+   "part_of": "l-va-1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 165,
+   "R_solver_mm": 1.36,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.7549
+  },
+  {
+   "id": "r-va-4",
+   "name": "Right vertebral artery V4",
+   "sn": "RPICA0",
+   "tn": "VBJ",
+   "E_MPa": 0.8,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 13.3,
+   "model_length_mm": 13.3,
+   "r_published_mm": 1.36,
+   "Rp_mm": 1.36,
+   "Rd_mm": 1.36,
+   "part_of": "r-va-4",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 14,
+   "R_solver_mm": 1.36,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.7549
+  },
+  {
+   "id": "l-va-4",
+   "name": "Left vertebral artery V4",
+   "sn": "LPICA0",
+   "tn": "VBJ",
+   "E_MPa": 0.8,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 16.03,
+   "model_length_mm": 16.03,
+   "r_published_mm": 1.36,
+   "Rp_mm": 1.36,
+   "Rd_mm": 1.36,
+   "part_of": "l-va-4",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 17,
+   "R_solver_mm": 1.36,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.7549
+  },
+  {
+   "id": "r-pica",
+   "name": "Right PICA",
+   "sn": "RPICA0",
+   "tn": "RPICA1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-post",
+   "territory": "r-pica",
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 37.87,
+   "model_length_mm": 37.87,
+   "r_published_mm": 0.7,
+   "Rp_mm": 0.7,
+   "Rd_mm": 0.7,
+   "wk": {
+    "R1": 12511819314.007769,
+    "R2": 34695312114.56366,
+    "Cc": 1.4552038626609445e-11,
+    "R_T": 47207131428.57143,
+    "weight": 0.14,
+    "c0": 18.170235305250518,
+    "Z0": 12511819314.007769,
+    "matched": true
+   },
+   "part_of": "r-pica",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 38,
+   "R_solver_mm": 0.7,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.9033
+  },
+  {
+   "id": "l-pica",
+   "name": "Left PICA",
+   "sn": "LPICA0",
+   "tn": "LPICA1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-post",
+   "territory": "l-pica",
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 37.87,
+   "model_length_mm": 37.87,
+   "r_published_mm": 0.7,
+   "Rp_mm": 0.7,
+   "Rd_mm": 0.7,
+   "wk": {
+    "R1": 12511819314.007769,
+    "R2": 34695312114.56366,
+    "Cc": 1.4552038626609445e-11,
+    "R_T": 47207131428.57143,
+    "weight": 0.14,
+    "c0": 18.170235305250518,
+    "Z0": 12511819314.007769,
+    "matched": true
+   },
+   "part_of": "l-pica",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 38,
+   "R_solver_mm": 0.7,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.9033
+  },
+  {
+   "id": "ba-0",
+   "name": "Basilar artery (proximal, below the TOF slab)",
+   "sn": "VBJ",
+   "tn": "BA0",
+   "E_MPa": 1.6,
+   "structure": "ba:basilar-artery",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 13.98,
+   "model_length_mm": 13.98,
+   "r_published_mm": 1.6,
+   "Rp_mm": 1.6,
+   "Rd_mm": 1.6,
+   "part_of": "ba-0",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 14,
+   "R_solver_mm": 1.6,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.0646
+  },
+  {
+   "id": "ba-1",
+   "name": "Basilar artery 1",
+   "sn": "BA0",
+   "tn": "LAICA",
+   "E_MPa": 1.6,
+   "structure": "ba:basilar-artery",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.51,
+    "I_med": 3.451,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 3.13,
+   "model_length_mm": 3.13,
+   "Rp_mm": 1.3,
+   "Rd_mm": 1.3,
+   "part_of": "ba-1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 1.3,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.6775
+  },
+  {
+   "id": "ba-2",
+   "name": "Basilar artery 2",
+   "sn": "LAICA",
+   "tn": "RAICA",
+   "E_MPa": 1.6,
+   "structure": "ba:basilar-artery",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 3.779,
+    "I_med": 3.889,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 2.89,
+   "model_length_mm": 2.89,
+   "Rp_mm": 1.3,
+   "Rd_mm": 1.3,
+   "part_of": "ba-2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 1.3,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.6775
+  },
+  {
+   "id": "ba-3",
+   "name": "Basilar artery 3",
+   "sn": "RAICA",
+   "tn": "LSCA",
+   "E_MPa": 1.6,
+   "structure": "ba:basilar-artery",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 3.562,
+    "I_med": 3.873,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 6.69,
+   "model_length_mm": 6.69,
+   "Rp_mm": 1.351100416196778,
+   "Rd_mm": 1.679568823325178,
+   "part_of": "ba-3",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 7,
+   "R_solver_mm": 1.5004983080047976,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.9362
+  },
+  {
+   "id": "ba-4",
+   "name": "Basilar artery 4",
+   "sn": "LSCA",
+   "tn": "RSCA",
+   "E_MPa": 1.6,
+   "structure": "ba:basilar-artery",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 2.726,
+    "I_med": 3.657,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 2.9,
+   "model_length_mm": 2.9,
+   "Rp_mm": 1.735,
+   "Rd_mm": 1.735,
+   "part_of": "ba-4",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 1.735,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.2388
+  },
+  {
+   "id": "ba-5",
+   "name": "Basilar artery 5 (tip)",
+   "sn": "RSCA",
+   "tn": "BAT",
+   "E_MPa": 1.6,
+   "structure": "ba:basilar-artery",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 2.446,
+    "I_med": 2.697,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 3.1,
+   "model_length_mm": 3.1,
+   "Rp_mm": 1.7502226421460485,
+   "Rd_mm": 1.7502226421460485,
+   "part_of": "ba-5",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 1.7502226421460485,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.2584
+  },
+  {
+   "id": "l-aica",
+   "name": "Left AICA",
+   "sn": "LAICA",
+   "tn": "LAICA1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-post",
+   "territory": "l-aica",
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 26.2,
+   "model_length_mm": 26.2,
+   "r_published_mm": 0.55,
+   "Rp_mm": 0.55,
+   "Rd_mm": 0.55,
+   "wk": {
+    "R1": 20746623444.934223,
+    "R2": 61865856555.06578,
+    "Cc": 8.315450643776825e-12,
+    "R_T": 82612480000.0,
+    "weight": 0.08,
+    "c0": 18.600165603701164,
+    "Z0": 20746623444.934223,
+    "matched": true
+   },
+   "part_of": "l-aica",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 27,
+   "R_solver_mm": 0.55,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.7097
+  },
+  {
+   "id": "r-aica",
+   "name": "Right AICA",
+   "sn": "RAICA",
+   "tn": "RAICA1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-post",
+   "territory": "r-aica",
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 26.23,
+   "model_length_mm": 26.23,
+   "r_published_mm": 0.55,
+   "Rp_mm": 0.55,
+   "Rd_mm": 0.55,
+   "wk": {
+    "R1": 20746623444.934223,
+    "R2": 61865856555.06578,
+    "Cc": 8.315450643776825e-12,
+    "R_T": 82612480000.0,
+    "weight": 0.08,
+    "c0": 18.600165603701164,
+    "Z0": 20746623444.934223,
+    "matched": true
+   },
+   "part_of": "r-aica",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 27,
+   "R_solver_mm": 0.55,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.7097
+  },
+  {
+   "id": "l-sca",
+   "name": "Left superior cerebellar artery",
+   "sn": "LSCA",
+   "tn": "LSCA1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-post",
+   "territory": "l-sca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.765,
+    "I_med": 2.212,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 29.64,
+   "model_length_mm": 29.64,
+   "Rp_mm": 0.9,
+   "Rd_mm": 0.899,
+   "wk": {
+    "R1": 7352770905.442588,
+    "R2": 47722215761.22408,
+    "Cc": 1.2473175965665237e-11,
+    "R_T": 55074986666.66667,
+    "weight": 0.12,
+    "c0": 17.63182041396207,
+    "Z0": 7352770905.442588,
+    "matched": true
+   },
+   "part_of": "l-sca",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 30,
+   "R_solver_mm": 0.8994997683898467,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1607
+  },
+  {
+   "id": "r-sca",
+   "name": "Right superior cerebellar artery",
+   "sn": "RSCA",
+   "tn": "RSCA1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-post",
+   "territory": "r-sca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 2.037,
+    "I_med": 2.397,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 12.59,
+   "model_length_mm": 12.59,
+   "Rp_mm": 0.9,
+   "Rd_mm": 0.79,
+   "wk": {
+    "R1": 8462982261.3011465,
+    "R2": 46612004405.365524,
+    "Cc": 1.2473175965665237e-11,
+    "R_T": 55074986666.66667,
+    "weight": 0.12,
+    "c0": 17.783150133891915,
+    "Z0": 8462982261.3011465,
+    "matched": true
+   },
+   "part_of": "r-sca",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 13,
+   "R_solver_mm": 0.8420165515147089,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0865
+  },
+  {
+   "id": "l-p1a",
+   "name": "Left PCA P1 (proximal)",
+   "sn": "BAT",
+   "tn": "LTP",
+   "E_MPa": 1.6,
+   "structure": "ba:left-pca",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 2.827,
+    "I_med": 3.58,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 5.67,
+   "model_length_mm": 5.67,
+   "Rp_mm": 1.4711992710372757,
+   "Rd_mm": 1.4711992710372757,
+   "part_of": "l-p1a",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 6,
+   "R_solver_mm": 1.4711992710372757,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.8984
+  },
+  {
+   "id": "r-p1a",
+   "name": "Right PCA P1 (proximal)",
+   "sn": "BAT",
+   "tn": "RTP",
+   "E_MPa": 1.6,
+   "structure": "ba:right-pca",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 3.877,
+    "I_med": 4.088,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 3.65,
+   "model_length_mm": 3.65,
+   "Rp_mm": 1.2203607272309887,
+   "Rd_mm": 1.2203607272309887,
+   "part_of": "r-p1a",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 1.2203607272309887,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.5748
+  },
+  {
+   "id": "l-thalamoperf",
+   "name": "Left thalamoperforators",
+   "sn": "LTP",
+   "tn": "LTP1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-post",
+   "territory": "l-posterior-choroidal-thalamoperforators",
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 13.52,
+   "model_length_mm": 13.52,
+   "r_published_mm": 0.45,
+   "Rp_mm": 0.45,
+   "Rd_mm": 0.45,
+   "wk": {
+    "R1": 31490205072.565998,
+    "R2": 78659768260.76735,
+    "Cc": 6.236587982832618e-12,
+    "R_T": 110149973333.33334,
+    "weight": 0.06,
+    "c0": 18.89924799574708,
+    "Z0": 31490205072.565998,
+    "matched": true
+   },
+   "part_of": "l-thalamoperf",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 14,
+   "R_solver_mm": 0.45,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.5807
+  },
+  {
+   "id": "r-thalamoperf",
+   "name": "Right thalamoperforators",
+   "sn": "RTP",
+   "tn": "RTP1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-post",
+   "territory": "r-posterior-choroidal-thalamoperforators",
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 13.21,
+   "model_length_mm": 13.21,
+   "r_published_mm": 0.45,
+   "Rp_mm": 0.45,
+   "Rd_mm": 0.45,
+   "wk": {
+    "R1": 31490205072.565998,
+    "R2": 78659768260.76735,
+    "Cc": 6.236587982832618e-12,
+    "R_T": 110149973333.33334,
+    "weight": 0.06,
+    "c0": 18.89924799574708,
+    "Z0": 31490205072.565998,
+    "matched": true
+   },
+   "part_of": "r-thalamoperf",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 14,
+   "R_solver_mm": 0.45,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.5807
+  },
+  {
+   "id": "l-p1b",
+   "name": "Left PCA P1 (distal)",
+   "sn": "LTP",
+   "tn": "LPCOM_P",
+   "E_MPa": 1.6,
+   "structure": "ba:left-pca",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.779,
+    "I_med": 3.334,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 10.49,
+   "model_length_mm": 10.49,
+   "Rp_mm": 1.1732958935009754,
+   "Rd_mm": 0.8552215879848077,
+   "part_of": "l-p1b",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 11,
+   "R_solver_mm": 0.9934684510750328,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.282
+  },
+  {
+   "id": "r-p1b",
+   "name": "Right PCA P1 (distal)",
+   "sn": "RTP",
+   "tn": "RPCOM_P",
+   "E_MPa": 1.6,
+   "structure": "ba:right-pca",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 2.425,
+    "I_med": 3.538,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 6.25,
+   "model_length_mm": 6.25,
+   "Rp_mm": 1.208,
+   "Rd_mm": 1.0920888803175401,
+   "part_of": "r-p1b",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 7,
+   "R_solver_mm": 1.1476104832384293,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.4808
+  },
+  {
+   "id": "l-p2",
+   "name": "Left PCA P2",
+   "sn": "LPCOM_P",
+   "tn": "LP2E",
+   "E_MPa": 1.6,
+   "structure": "ba:left-pca",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.779,
+    "I_med": 2.51,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 21.98,
+   "model_length_mm": 21.98,
+   "Rp_mm": 1.0395372461818129,
+   "Rd_mm": 0.9438163162436624,
+   "part_of": "l-p2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 22,
+   "R_solver_mm": 0.9897518313035272,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.2772
+  },
+  {
+   "id": "r-p2",
+   "name": "Right PCA P2",
+   "sn": "RPCOM_P",
+   "tn": "RP2E",
+   "E_MPa": 1.6,
+   "structure": "ba:right-pca",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.939,
+    "I_med": 2.568,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 17.37,
+   "model_length_mm": 17.37,
+   "Rp_mm": 1.0604941566680135,
+   "Rd_mm": 0.9309265008476569,
+   "part_of": "r-p2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 18,
+   "R_solver_mm": 0.9921975560684405,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.2803
+  },
+  {
+   "id": "l-pca-po__a",
+   "name": "Left parieto-occipital artery",
+   "sn": "LP2E",
+   "tn": "l-pca-po__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-post",
+   "territory": "l-pca-occipital",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.886,
+    "I_med": 2.126,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 37.65,
+   "model_length_mm": 33.885,
+   "Rp_mm": 0.938,
+   "Rd_mm": 0.8515999999999999,
+   "part_of": "l-pca-po",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 34,
+   "R_solver_mm": 0.8930618899094209,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1524
+  },
+  {
+   "id": "l-pca-po__b",
+   "name": "Left parieto-occipital artery",
+   "sn": "l-pca-po__j1",
+   "tn": "LPO1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-post",
+   "territory": "l-pca-occipital",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.886,
+    "I_med": 2.126,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 37.65,
+   "model_length_mm": 3.7649999999999992,
+   "Rp_mm": 0.8515999999999999,
+   "Rd_mm": 0.842,
+   "wk": {
+    "R1": 8362136152.892506,
+    "R2": 18419568039.541775,
+    "Cc": 2.565034678390867e-11,
+    "R_T": 26781704192.43428,
+    "weight": 0.24677288467202974,
+    "c0": 17.770501463481803,
+    "Z0": 8362136152.892506,
+    "matched": true
+   },
+   "part_of": "l-pca-po",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.8467773263931468,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0927
+  },
+  {
+   "id": "l-lma-po-p1",
+   "name": "Left PCA-MCA anastomoses, parieto-occipital to angular",
+   "kind": "pial-link",
+   "geometry": "illustrative",
+   "E_MPa": 1.6,
+   "structure": null,
+   "Rp_mm": 0.21132987946992332,
+   "Rd_mm": 0.21132987946992332,
+   "model_length_mm": 9.0,
+   "gamma_fixed": 2,
+   "join": {
+    "parent": "l-pca-po",
+    "s": 0.9,
+    "recipient": "l-m3-p1",
+    "s_recipient": 0.92
+   },
+   "lma": {
+    "family": "pca-mca",
+    "n": 1.9,
+    "r_mm": 0.18,
+    "r_eq_mm": 0.21132987946992332,
+    "length_mm": 9.0
+   },
+   "sn": "l-pca-po__j1",
+   "tn": "l-m3-p1__j2",
+   "path": "cortical-surface",
+   "drawn_length_mm": 48.59981743962495,
+   "centreline_mm": [
+    [
+     -8.965,
+     -23.567,
+     29.876
+    ],
+    [
+     -10.956,
+     -23.391,
+     30.072
+    ],
+    [
+     -12.962,
+     -23.477,
+     30.131
+    ],
+    [
+     -14.882,
+     -22.951,
+     30.285
+    ],
+    [
+     -15.948,
+     -22.808,
+     28.797
+    ],
+    [
+     -16.824,
+     -22.937,
+     27.002
+    ],
+    [
+     -17.654,
+     -23.291,
+     25.207
+    ],
+    [
+     -18.664,
+     -23.606,
+     23.501
+    ],
+    [
+     -19.964,
+     -23.717,
+     22.393
+    ],
+    [
+     -21.761,
+     -23.104,
+     23.008
+    ],
+    [
+     -23.243,
+     -21.89,
+     23.601
+    ],
+    [
+     -24.426,
+     -20.321,
+     23.973
+    ],
+    [
+     -25.346,
+     -18.552,
+     23.763
+    ],
+    [
+     -26.139,
+     -17.159,
+     22.586
+    ],
+    [
+     -26.978,
+     -16.564,
+     21.721
+    ],
+    [
+     -27.831,
+     -15.694,
+     23.318
+    ],
+    [
+     -28.684,
+     -14.823,
+     24.915
+    ],
+    [
+     -29.536,
+     -13.952,
+     26.512
+    ],
+    [
+     -30.389,
+     -13.082,
+     28.109
+    ],
+    [
+     -31.242,
+     -12.211,
+     29.706
+    ],
+    [
+     -32.093,
+     -11.355,
+     31.312
+    ],
+    [
+     -32.936,
+     -10.541,
+     32.944
+    ],
+    [
+     -33.779,
+     -9.728,
+     34.576
+    ],
+    [
+     -34.242,
+     -9.028,
+     35.936
+    ],
+    [
+     -34.483,
+     -7.127,
+     35.35
+    ],
+    [
+     -34.49,
+     -5.226,
+     34.702
+    ]
+   ],
+   "part_of": "l-lma-po-p1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 10,
+   "R_solver_mm": 0.21132987946992332,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.2727
+  },
+  {
+   "id": "l-p3",
+   "name": "Left PCA P3",
+   "sn": "LP2E",
+   "tn": "LP3",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.944,
+    "I_med": 2.163,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 5.51,
+   "model_length_mm": 5.51,
+   "Rp_mm": 0.931,
+   "Rd_mm": 0.931,
+   "part_of": "l-p3",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 6,
+   "R_solver_mm": 0.931,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.2013
+  },
+  {
+   "id": "l-pca-calc",
+   "name": "Left calcarine artery",
+   "sn": "LP3",
+   "tn": "LCALC1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-post",
+   "territory": "l-pca-occipital",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.446,
+    "I_med": 1.086,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 45.0,
+   "Rp_mm": 0.866,
+   "Rd_mm": 0.742,
+   "wk": {
+    "R1": 9434239653.235521,
+    "R2": 29700528706.06955,
+    "Cc": 1.7553700425485248e-11,
+    "R_T": 39134768359.30507,
+    "weight": 0.16887792306118452,
+    "c0": 17.895653122218697,
+    "Z0": 9434239653.235521,
+    "matched": true
+   },
+   "part_of": "l-pca-calc",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 45,
+   "R_solver_mm": 0.8000153514448143,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0323
+  },
+  {
+   "id": "l-pca-temp__a",
+   "name": "Left posterior temporal arteries",
+   "sn": "LP3",
+   "tn": "l-pca-temp__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-post",
+   "territory": "l-pca-temporal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.802,
+    "I_med": 1.157,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 28.81,
+   "model_length_mm": 25.929,
+   "Rp_mm": 0.8414999999999999,
+   "Rd_mm": 0.77175,
+   "part_of": "l-pca-temp",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 26,
+   "R_solver_mm": 0.8053684229388302,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0393
+  },
+  {
+   "id": "l-pca-temp__b",
+   "name": "Left posterior temporal arteries",
+   "sn": "l-pca-temp__j1",
+   "tn": "LPT1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-post",
+   "territory": "l-pca-temporal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.802,
+    "I_med": 1.157,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 28.81,
+   "model_length_mm": 2.8809999999999993,
+   "Rp_mm": 0.77175,
+   "Rd_mm": 0.764,
+   "wk": {
+    "R1": 10290895088.472717,
+    "R2": 25559538096.15236,
+    "Cc": 1.9161832618932254e-11,
+    "R_T": 35850433184.62508,
+    "weight": 0.18434919226678564,
+    "c0": 17.982902170858182,
+    "Z0": 10290895088.472717,
+    "matched": true
+   },
+   "part_of": "l-pca-temp",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.7678587043449194,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.9909
+  },
+  {
+   "id": "l-lma-pt-p2",
+   "name": "Left PCA-MCA anastomoses, posterior temporal",
+   "kind": "pial-link",
+   "geometry": "illustrative",
+   "E_MPa": 1.6,
+   "structure": null,
+   "Rp_mm": 0.21132987946992332,
+   "Rd_mm": 0.21132987946992332,
+   "model_length_mm": 9.0,
+   "gamma_fixed": 2,
+   "join": {
+    "parent": "l-pca-temp",
+    "s": 0.9,
+    "recipient": "l-m3-p2",
+    "s_recipient": 0.9
+   },
+   "lma": {
+    "family": "pca-mca",
+    "n": 1.9,
+    "r_mm": 0.18,
+    "r_eq_mm": 0.21132987946992332,
+    "length_mm": 9.0
+   },
+   "sn": "l-pca-temp__j1",
+   "tn": "l-m3-p2__j1",
+   "path": "cortical-surface",
+   "drawn_length_mm": 72.54008980039681,
+   "centreline_mm": [
+    [
+     -20.73,
+     -16.467,
+     9.786
+    ],
+    [
+     -22.696,
+     -16.335,
+     10.184
+    ],
+    [
+     -24.693,
+     -16.463,
+     10.368
+    ],
+    [
+     -26.687,
+     -16.653,
+     10.279
+    ],
+    [
+     -28.636,
+     -16.298,
+     9.978
+    ],
+    [
+     -30.387,
+     -15.657,
+     9.235
+    ],
+    [
+     -31.973,
+     -14.804,
+     8.359
+    ],
+    [
+     -33.693,
+     -14.53,
+     8.405
+    ],
+    [
+     -35.498,
+     -14.53,
+     9.29
+    ],
+    [
+     -37.272,
+     -14.702,
+     10.219
+    ],
+    [
+     -38.994,
+     -14.891,
+     11.232
+    ],
+    [
+     -40.644,
+     -15.095,
+     12.362
+    ],
+    [
+     -41.133,
+     -14.932,
+     10.669
+    ],
+    [
+     -42.864,
+     -14.571,
+     11.137
+    ],
+    [
+     -44.717,
+     -14.195,
+     11.821
+    ],
+    [
+     -46.587,
+     -13.827,
+     12.458
+    ],
+    [
+     -48.408,
+     -13.313,
+     13.135
+    ],
+    [
+     -49.324,
+     -12.092,
+     13.423
+    ],
+    [
+     -49.314,
+     -10.21,
+     13.322
+    ],
+    [
+     -49.739,
+     -9.016,
+     14.882
+    ],
+    [
+     -50.197,
+     -8.238,
+     16.658
+    ],
+    [
+     -50.681,
+     -7.625,
+     18.507
+    ],
+    [
+     -51.276,
+     -7.226,
+     20.385
+    ],
+    [
+     -52.206,
+     -7.608,
+     21.848
+    ],
+    [
+     -53.738,
+     -8.459,
+     22.812
+    ],
+    [
+     -55.33,
+     -8.973,
+     23.924
+    ],
+    [
+     -57.068,
+     -9.135,
+     24.916
+    ],
+    [
+     -58.72,
+     -9.01,
+     26.053
+    ],
+    [
+     -60.187,
+     -8.56,
+     27.351
+    ],
+    [
+     -61.26,
+     -7.845,
+     28.889
+    ],
+    [
+     -61.94,
+     -6.696,
+     30.382
+    ],
+    [
+     -62.186,
+     -5.181,
+     31.652
+    ],
+    [
+     -61.815,
+     -3.666,
+     32.896
+    ],
+    [
+     -60.959,
+     -2.09,
+     33.795
+    ],
+    [
+     -59.635,
+     -0.733,
+     34.452
+    ],
+    [
+     -58.613,
+     0.575,
+     35.173
+    ],
+    [
+     -58.472,
+     1.801,
+     36.742
+    ],
+    [
+     -58.518,
+     2.982,
+     38.367
+    ]
+   ],
+   "part_of": "l-lma-pt-p2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 10,
+   "R_solver_mm": 0.21132987946992332,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.2727
+  },
+  {
+   "id": "r-pca-po__a",
+   "name": "Right parieto-occipital artery",
+   "sn": "RP2E",
+   "tn": "r-pca-po__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-post",
+   "territory": "r-pca-occipital",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.79,
+    "I_med": 2.244,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 33.76,
+   "model_length_mm": 30.384,
+   "Rp_mm": 0.9309265008476569,
+   "Rd_mm": 0.9044426500847657,
+   "part_of": "r-pca-po",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 31,
+   "R_solver_mm": 0.9175253439235447,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1839
+  },
+  {
+   "id": "r-pca-po__b",
+   "name": "Right parieto-occipital artery",
+   "sn": "r-pca-po__j1",
+   "tn": "RPO1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-post",
+   "territory": "r-pca-occipital",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.79,
+    "I_med": 2.244,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 33.76,
+   "model_length_mm": 3.375999999999999,
+   "Rp_mm": 0.9044426500847657,
+   "Rd_mm": 0.9015,
+   "wk": {
+    "R1": 7292635336.720615,
+    "R2": 11981579599.027504,
+    "Cc": 3.564139978152298e-11,
+    "R_T": 19274214935.74812,
+    "weight": 0.342893260349723,
+    "c0": 17.62278330812905,
+    "Z0": 7292635336.720615,
+    "matched": true
+   },
+   "part_of": "r-pca-po",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.9029693271961096,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1652
+  },
+  {
+   "id": "r-lma-po-p1",
+   "name": "Right PCA-MCA anastomoses, parieto-occipital to parietal",
+   "kind": "pial-link",
+   "geometry": "illustrative",
+   "E_MPa": 1.6,
+   "structure": null,
+   "Rp_mm": 0.21132987946992332,
+   "Rd_mm": 0.21132987946992332,
+   "model_length_mm": 9.0,
+   "gamma_fixed": 2,
+   "join": {
+    "parent": "r-pca-po",
+    "s": 0.9,
+    "recipient": "r-m3-p1",
+    "s_recipient": 0.92
+   },
+   "lma": {
+    "family": "pca-mca",
+    "n": 1.9,
+    "r_mm": 0.18,
+    "r_eq_mm": 0.21132987946992332,
+    "length_mm": 9.0
+   },
+   "sn": "r-pca-po__j1",
+   "tn": "r-m3-p1__j2",
+   "path": "cortical-surface",
+   "drawn_length_mm": 49.77886926992333,
+   "centreline_mm": [
+    [
+     13.142,
+     -15.332,
+     29.044
+    ],
+    [
+     15.134,
+     -15.764,
+     29.023
+    ],
+    [
+     17.137,
+     -16.131,
+     29.08
+    ],
+    [
+     19.085,
+     -16.67,
+     29.342
+    ],
+    [
+     21.046,
+     -17.101,
+     29.499
+    ],
+    [
+     21.185,
+     -16.214,
+     28.256
+    ],
+    [
+     20.418,
+     -15.106,
+     26.972
+    ],
+    [
+     20.919,
+     -13.146,
+     27.217
+    ],
+    [
+     21.53,
+     -11.233,
+     27.519
+    ],
+    [
+     22.315,
+     -9.393,
+     27.908
+    ],
+    [
+     23.216,
+     -7.639,
+     28.409
+    ],
+    [
+     24.165,
+     -5.921,
+     28.957
+    ],
+    [
+     25.232,
+     -4.872,
+     30.229
+    ],
+    [
+     26.495,
+     -4.317,
+     31.728
+    ],
+    [
+     27.759,
+     -3.762,
+     33.227
+    ],
+    [
+     29.023,
+     -3.206,
+     34.726
+    ],
+    [
+     30.286,
+     -2.651,
+     36.226
+    ],
+    [
+     31.55,
+     -2.095,
+     37.725
+    ],
+    [
+     32.813,
+     -1.54,
+     39.224
+    ],
+    [
+     34.077,
+     -0.984,
+     40.723
+    ],
+    [
+     35.341,
+     -0.429,
+     42.223
+    ],
+    [
+     36.359,
+     0.288,
+     43.543
+    ],
+    [
+     35.48,
+     2.122,
+     43.67
+    ],
+    [
+     34.891,
+     3.882,
+     44.088
+    ],
+    [
+     34.927,
+     5.206,
+     45.611
+    ],
+    [
+     35.107,
+     6.312,
+     47.313
+    ]
+   ],
+   "part_of": "r-lma-po-p1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 10,
+   "R_solver_mm": 0.21132987946992332,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.2727
+  },
+  {
+   "id": "r-pca-to__a",
+   "name": "Right temporo-occipital arteries",
+   "sn": "RP2E",
+   "tn": "r-pca-to__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-post",
+   "territory": "r-pca-temporal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.261,
+    "I_med": 1.789,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 50.0,
+   "model_length_mm": 45.0,
+   "Rp_mm": 0.9259999999999999,
+   "Rd_mm": 0.8297,
+   "part_of": "r-pca-to",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 45,
+   "R_solver_mm": 0.8756490355457593,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1298
+  },
+  {
+   "id": "r-pca-to__b",
+   "name": "Right temporo-occipital arteries",
+   "sn": "r-pca-to__j1",
+   "tn": "RTO1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-post",
+   "territory": "r-pca-temporal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.261,
+    "I_med": 1.789,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 50.0,
+   "model_length_mm": 4.999999999999999,
+   "Rp_mm": 0.8297,
+   "Rd_mm": 0.819,
+   "wk": {
+    "R1": 8853663832.817242,
+    "R2": 16851607094.696068,
+    "Cc": 2.6724480046803208e-11,
+    "R_T": 25705270927.51331,
+    "weight": 0.257106739650277,
+    "c0": 17.83034852706726,
+    "Z0": 8853663832.817242,
+    "matched": true
+   },
+   "part_of": "r-pca-to",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.8243210655667137,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0636
+  },
+  {
+   "id": "r-lma-to-p2",
+   "name": "Right PCA-MCA anastomoses, temporo-occipital to angular",
+   "kind": "pial-link",
+   "geometry": "illustrative",
+   "E_MPa": 1.6,
+   "structure": null,
+   "Rp_mm": 0.21132987946992332,
+   "Rd_mm": 0.21132987946992332,
+   "model_length_mm": 9.0,
+   "gamma_fixed": 2,
+   "join": {
+    "parent": "r-pca-to",
+    "s": 0.9,
+    "recipient": "r-m3-p2",
+    "s_recipient": 0.9
+   },
+   "lma": {
+    "family": "pca-mca",
+    "n": 1.9,
+    "r_mm": 0.18,
+    "r_eq_mm": 0.21132987946992332,
+    "length_mm": 9.0
+   },
+   "sn": "r-pca-to__j1",
+   "tn": "r-m3-p2__j1",
+   "path": "cortical-surface",
+   "drawn_length_mm": 34.50725177162144,
+   "centreline_mm": [
+    [
+     25.115,
+     -26.382,
+     18.591
+    ],
+    [
+     26.37,
+     -24.8,
+     18.351
+    ],
+    [
+     27.121,
+     -23.036,
+     17.719
+    ],
+    [
+     27.173,
+     -21.286,
+     16.721
+    ],
+    [
+     27.225,
+     -19.484,
+     15.78
+    ],
+    [
+     27.361,
+     -17.642,
+     14.928
+    ],
+    [
+     27.255,
+     -15.682,
+     14.403
+    ],
+    [
+     27.06,
+     -13.676,
+     14.152
+    ],
+    [
+     26.995,
+     -11.645,
+     14.09
+    ],
+    [
+     27.137,
+     -9.645,
+     13.858
+    ],
+    [
+     26.448,
+     -7.752,
+     13.663
+    ],
+    [
+     25.206,
+     -6.19,
+     13.272
+    ],
+    [
+     23.763,
+     -4.847,
+     12.77
+    ],
+    [
+     22.29,
+     -3.65,
+     12.039
+    ],
+    [
+     20.967,
+     -2.167,
+     11.607
+    ],
+    [
+     19.662,
+     -0.61,
+     11.67
+    ],
+    [
+     18.756,
+     1.16,
+     12.091
+    ],
+    [
+     18.188,
+     2.994,
+     12.761
+    ]
+   ],
+   "part_of": "r-lma-to-p2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 10,
+   "R_solver_mm": 0.21132987946992332,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.2727
+  },
+  {
+   "id": "l-ica-1",
+   "name": "Left ICA, cavernous",
+   "sn": "LICA0",
+   "tn": "LOPH",
+   "E_MPa": 0.8,
+   "structure": "ba:left-ica",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.948,
+    "I_med": 2.429,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 23.51,
+   "model_length_mm": 23.51,
+   "Rp_mm": 2.199156897712459,
+   "Rd_mm": 1.9343610580037514,
+   "part_of": "l-ica-1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 24,
+   "R_solver_mm": 2.0596905736791586,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.6578
+  },
+  {
+   "id": "r-ica-1",
+   "name": "Right ICA, cavernous",
+   "sn": "RICA0",
+   "tn": "ROPH",
+   "E_MPa": 0.8,
+   "structure": "ba:right-ica",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.231,
+    "I_med": 2.45,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 23.56,
+   "model_length_mm": 23.56,
+   "Rp_mm": 2.0014706206403217,
+   "Rd_mm": 1.9505823336681527,
+   "part_of": "r-ica-1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 24,
+   "R_solver_mm": 1.9757534518703825,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.5495
+  },
+  {
+   "id": "l-ophthalmic",
+   "name": "Left ophthalmic artery",
+   "sn": "LOPH",
+   "tn": "LOPH1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-ophthalmic",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.728,
+    "I_med": 1.277,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 32.36,
+   "model_length_mm": 32.36,
+   "Rp_mm": 0.9,
+   "Rd_mm": 0.75,
+   "wk": {
+    "R1": 8968869975.450981,
+    "R2": 35543450024.54902,
+    "Cc": 1.5557939914163092e-11,
+    "R_T": 44512320000.0,
+    "weight": 0.08,
+    "c0": 17.843747405348203,
+    "Z0": 8968869975.450981,
+    "matched": true
+   },
+   "part_of": "l-ophthalmic",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 33,
+   "R_solver_mm": 0.819317376499146,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0572
+  },
+  {
+   "id": "r-ophthalmic",
+   "name": "Right ophthalmic artery",
+   "sn": "ROPH",
+   "tn": "ROPH1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-ophthalmic",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.213,
+    "I_med": 0.596,
+    "frac_below_0.25": 0.029
+   },
+   "drawn_length_mm": 30.88,
+   "model_length_mm": 30.88,
+   "Rp_mm": 0.9,
+   "Rd_mm": 0.9,
+   "wk": {
+    "R1": 7344056618.578834,
+    "R2": 37168263381.421165,
+    "Cc": 1.5557939914163092e-11,
+    "R_T": 44512320000.0,
+    "weight": 0.08,
+    "c0": 17.630516792060906,
+    "Z0": 7344056618.578834,
+    "matched": true
+   },
+   "part_of": "r-ophthalmic",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 31,
+   "R_solver_mm": 0.9,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1613
+  },
+  {
+   "id": "l-ica-2",
+   "name": "Left ICA, clinoid and ophthalmic segments",
+   "sn": "LOPH",
+   "tn": "LPCOM_I",
+   "E_MPa": 0.8,
+   "structure": "ba:left-ica",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.469,
+    "I_med": 2.44,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 12.89,
+   "model_length_mm": 12.89,
+   "Rp_mm": 1.928623896755533,
+   "Rd_mm": 1.6,
+   "part_of": "l-ica-2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 13,
+   "R_solver_mm": 1.7515579500442935,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.2602
+  },
+  {
+   "id": "r-ica-2",
+   "name": "Right ICA, clinoid and ophthalmic segments",
+   "sn": "ROPH",
+   "tn": "RPCOM_I",
+   "E_MPa": 0.8,
+   "structure": "ba:right-ica",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.186,
+    "I_med": 2.317,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 15.22,
+   "model_length_mm": 15.22,
+   "Rp_mm": 1.877,
+   "Rd_mm": 1.6,
+   "part_of": "r-ica-2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 16,
+   "R_solver_mm": 1.729304177814282,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.2314
+  },
+  {
+   "id": "l-pcom",
+   "name": "Left posterior communicating artery",
+   "sn": "LPCOM_P",
+   "tn": "LPCOM_I",
+   "E_MPa": 1.6,
+   "structure": "ba:left-pcom",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.779,
+    "I_med": 1.052,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 26.13,
+   "model_length_mm": 26.13,
+   "Rp_mm": 0.3,
+   "Rd_mm": 0.3,
+   "part_of": "l-pcom",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 27,
+   "R_solver_mm": 0.3,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.3871
+  },
+  {
+   "id": "l-ica-3",
+   "name": "Left ICA, communicating segment",
+   "sn": "LPCOM_I",
+   "tn": "LACHA",
+   "E_MPa": 1.6,
+   "structure": "ba:left-ica",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.097,
+    "I_med": 1.306,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 2.48,
+   "model_length_mm": 2.48,
+   "Rp_mm": 1.6,
+   "Rd_mm": 1.6,
+   "part_of": "l-ica-3",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 1.6,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.0646
+  },
+  {
+   "id": "r-ica-3",
+   "name": "Right ICA, communicating segment",
+   "sn": "RPCOM_I",
+   "tn": "RACHA",
+   "E_MPa": 1.6,
+   "structure": "ba:right-ica",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.268,
+    "I_med": 1.79,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 3.32,
+   "model_length_mm": 3.32,
+   "Rp_mm": 1.6,
+   "Rd_mm": 1.6,
+   "part_of": "r-ica-3",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 1.6,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.0646
+  },
+  {
+   "id": "l-acha",
+   "name": "Left anterior choroidal artery",
+   "sn": "LACHA",
+   "tn": "LACHA1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-acha",
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 18.52,
+   "model_length_mm": 18.52,
+   "r_published_mm": 0.5,
+   "Rp_mm": 0.5,
+   "Rd_mm": 0.5,
+   "wk": {
+    "R1": 25303528408.983887,
+    "R2": 45916183591.01611,
+    "Cc": 9.723712446351932e-12,
+    "R_T": 71219712000.0,
+    "weight": 0.05,
+    "c0": 18.74843843385953,
+    "Z0": 25303528408.983887,
+    "matched": true
+   },
+   "part_of": "l-acha",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 19,
+   "R_solver_mm": 0.5,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.6452
+  },
+  {
+   "id": "r-acha",
+   "name": "Right anterior choroidal artery",
+   "sn": "RACHA",
+   "tn": "RACHA1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-acha",
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 18.21,
+   "model_length_mm": 18.21,
+   "r_published_mm": 0.5,
+   "Rp_mm": 0.5,
+   "Rd_mm": 0.5,
+   "wk": {
+    "R1": 25303528408.983887,
+    "R2": 45916183591.01611,
+    "Cc": 9.723712446351932e-12,
+    "R_T": 71219712000.0,
+    "weight": 0.05,
+    "c0": 18.74843843385953,
+    "Z0": 25303528408.983887,
+    "matched": true
+   },
+   "part_of": "r-acha",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 19,
+   "R_solver_mm": 0.5,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.6452
+  },
+  {
+   "id": "l-ica-4",
+   "name": "Left ICA, terminal",
+   "sn": "LACHA",
+   "tn": "LT",
+   "E_MPa": 1.6,
+   "structure": "ba:left-ica",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 3.1,
+    "I_med": 3.212,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 2.35,
+   "model_length_mm": 2.35,
+   "Rp_mm": 1.6,
+   "Rd_mm": 1.6,
+   "part_of": "l-ica-4",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 1.6,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.0646
+  },
+  {
+   "id": "r-ica-4",
+   "name": "Right ICA, terminal",
+   "sn": "RACHA",
+   "tn": "RT",
+   "E_MPa": 1.6,
+   "structure": "ba:right-ica",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 3.109,
+    "I_med": 3.49,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 2.43,
+   "model_length_mm": 2.43,
+   "Rp_mm": 1.6,
+   "Rd_mm": 1.6,
+   "part_of": "r-ica-4",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 1.6,
+   "gamma_profile": 2,
+   "womersley_alpha": 2.0646
+  },
+  {
+   "id": "l-m1a",
+   "name": "Left MCA M1 (proximal)",
+   "sn": "LT",
+   "tn": "LLSA",
+   "E_MPa": 1.6,
+   "structure": "ba:left-mca-m1",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 2.659,
+    "I_med": 2.894,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 10.28,
+   "model_length_mm": 10.28,
+   "Rp_mm": 1.340300750123797,
+   "Rd_mm": 1.358190920647262,
+   "part_of": "l-m1a",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 11,
+   "R_solver_mm": 1.3491964160439578,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.741
+  },
+  {
+   "id": "r-m1a",
+   "name": "Right MCA M1 (proximal)",
+   "sn": "RT",
+   "tn": "RLSA",
+   "E_MPa": 1.6,
+   "structure": "ba:right-mca-m1",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 2.075,
+    "I_med": 2.65,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 5.25,
+   "model_length_mm": 5.25,
+   "Rp_mm": 1.319,
+   "Rd_mm": 1.319,
+   "part_of": "r-m1a",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 6,
+   "R_solver_mm": 1.319,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.702
+  },
+  {
+   "id": "l-lsa",
+   "name": "Left lenticulostriate arteries",
+   "sn": "LLSA",
+   "tn": "LLSA1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-lateral-lenticulostriate",
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 14.28,
+   "model_length_mm": 14.28,
+   "r_published_mm": 0.6,
+   "Rp_mm": 0.6,
+   "Rd_mm": 0.6,
+   "wk": {
+    "R1": 17296304836.9237,
+    "R2": 18313551163.0763,
+    "Cc": 1.9447424892703864e-11,
+    "R_T": 35609856000.0,
+    "weight": 0.1,
+    "c0": 18.454396146768367,
+    "Z0": 17296304836.9237,
+    "matched": true
+   },
+   "part_of": "l-lsa",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 15,
+   "R_solver_mm": 0.6,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.7742
+  },
+  {
+   "id": "r-lsa",
+   "name": "Right lenticulostriate arteries",
+   "sn": "RLSA",
+   "tn": "RLSA1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-lateral-lenticulostriate",
+   "rclass": null,
+   "geometry": "illustrative",
+   "method": "smooth curve through hand-placed waypoints (outside the TOF slab or below its resolution); radius from Alastruey 2007 or the literature",
+   "drawn_length_mm": 13.75,
+   "model_length_mm": 13.75,
+   "r_published_mm": 0.6,
+   "Rp_mm": 0.6,
+   "Rd_mm": 0.6,
+   "wk": {
+    "R1": 17296304836.9237,
+    "R2": 18313551163.0763,
+    "Cc": 1.9447424892703864e-11,
+    "R_T": 35609856000.0,
+    "weight": 0.1,
+    "c0": 18.454396146768367,
+    "Z0": 17296304836.9237,
+    "matched": true
+   },
+   "part_of": "r-lsa",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 14,
+   "R_solver_mm": 0.6,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.7742
+  },
+  {
+   "id": "l-m1b",
+   "name": "Left MCA M1 (distal)",
+   "sn": "LLSA",
+   "tn": "LB",
+   "E_MPa": 1.6,
+   "structure": "ba:left-mca-m1",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.078,
+    "I_med": 2.686,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 18.76,
+   "model_length_mm": 18.76,
+   "Rp_mm": 1.2029628598574575,
+   "Rd_mm": 1.14,
+   "part_of": "l-m1b",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 19,
+   "R_solver_mm": 1.1707764163422507,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.5108
+  },
+  {
+   "id": "r-m1b",
+   "name": "Right MCA M1 (distal)",
+   "sn": "RLSA",
+   "tn": "RB",
+   "E_MPa": 1.6,
+   "structure": "ba:right-mca-m1",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 2.283,
+    "I_med": 2.723,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 7.29,
+   "model_length_mm": 7.29,
+   "Rp_mm": 1.3228109464074183,
+   "Rd_mm": 1.4156960135741874,
+   "part_of": "r-m1b",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 8,
+   "R_solver_mm": 1.3679407510230754,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.7651
+  },
+  {
+   "id": "l-m2a",
+   "name": "Left MCA M2, anterior trunk",
+   "sn": "LB",
+   "tn": "LM2A",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.586,
+    "I_med": 1.893,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 30.46,
+   "model_length_mm": 30.46,
+   "Rp_mm": 0.93,
+   "Rd_mm": 0.709,
+   "part_of": "l-m2a",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 31,
+   "R_solver_mm": 0.8070796350857584,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0415
+  },
+  {
+   "id": "l-m2p",
+   "name": "Left MCA M2, posterior trunk",
+   "sn": "LB",
+   "tn": "LM2P",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.114,
+    "I_med": 2.177,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 30.7,
+   "model_length_mm": 30.7,
+   "Rp_mm": 0.953,
+   "Rd_mm": 0.85,
+   "part_of": "l-m2p",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 31,
+   "R_solver_mm": 0.8990481642543634,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.16
+  },
+  {
+   "id": "r-m2a",
+   "name": "Right MCA M2, anterior trunk",
+   "sn": "RB",
+   "tn": "RM2A",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.723,
+    "I_med": 1.83,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 31.19,
+   "model_length_mm": 31.19,
+   "Rp_mm": 0.98,
+   "Rd_mm": 0.8685,
+   "part_of": "r-m2a",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 32,
+   "R_solver_mm": 0.9214474994355447,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1889
+  },
+  {
+   "id": "r-m2p",
+   "name": "Right MCA M2, posterior trunk",
+   "sn": "RB",
+   "tn": "RM2P",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.051,
+    "I_med": 2.197,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 43.21,
+   "model_length_mm": 43.21,
+   "Rp_mm": 0.942,
+   "Rd_mm": 0.941,
+   "part_of": "r-m2p",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 44,
+   "R_solver_mm": 0.9414997787218913,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.2149
+  },
+  {
+   "id": "l-m3-f1__a",
+   "name": "Left MCA M3, frontal (precentral)",
+   "sn": "LM2A",
+   "tn": "l-m3-f1__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-mca-frontal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.472,
+    "I_med": 1.202,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 40.5,
+   "Rp_mm": 0.709,
+   "Rd_mm": 0.7585,
+   "part_of": "l-m3-f1",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 41,
+   "R_solver_mm": 0.7330542882882604,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.946
+  },
+  {
+   "id": "l-m3-f1__b",
+   "name": "Left MCA M3, frontal (precentral)",
+   "sn": "l-m3-f1__j1",
+   "tn": "LM3F1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-mca-frontal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.472,
+    "I_med": 1.202,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 4.499999999999999,
+   "Rp_mm": 0.7585,
+   "Rd_mm": 0.764,
+   "wk": {
+    "R1": 10043261473.051485,
+    "R2": 10043261473.051485,
+    "Cc": 3.447684807660339e-11,
+    "R_T": 20086522946.10297,
+    "weight": 0.17728233052355508,
+    "c0": 18.000976585904123,
+    "Z0": 10481100715.931671,
+    "matched": false
+   },
+   "part_of": "l-m3-f1",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.7612417213994039,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.9822
+  },
+  {
+   "id": "l-m3-f2__a",
+   "name": "Left MCA M3, prefrontal",
+   "sn": "LM2A",
+   "tn": "l-m3-f2__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-mca-frontal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.773,
+    "I_med": 0.967,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 40.5,
+   "Rp_mm": 0.709,
+   "Rd_mm": 0.7441,
+   "part_of": "l-m3-f2",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 41,
+   "R_solver_mm": 0.7261967259636631,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.9371
+  },
+  {
+   "id": "l-m3-f2__b",
+   "name": "Left MCA M3, prefrontal",
+   "sn": "l-m3-f2__j1",
+   "tn": "LM3F2",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-mca-frontal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.773,
+    "I_med": 0.967,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 4.499999999999999,
+   "Rp_mm": 0.7441,
+   "Rd_mm": 0.748,
+   "wk": {
+    "R1": 10701632961.003462,
+    "R2": 10701632961.003462,
+    "Cc": 3.235580974060357e-11,
+    "R_T": 21403265922.006924,
+    "weight": 0.16637580512133807,
+    "c0": 18.042641600410548,
+    "Z0": 10937679428.916424,
+    "matched": false
+   },
+   "part_of": "l-m3-f2",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.7460457526300379,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.9626
+  },
+  {
+   "id": "l-m3-p1__a",
+   "name": "Left MCA M3, angular/posterior parietal",
+   "sn": "LM2P",
+   "tn": "l-m3-p1__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-mca-parietal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.34,
+    "I_med": 2.093,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 50.0,
+   "model_length_mm": 42.0,
+   "Rp_mm": 0.85,
+   "Rd_mm": 0.85,
+   "part_of": "l-m3-p1",
+   "part_s": [
+    0.0,
+    0.84
+   ],
+   "M": 42,
+   "R_solver_mm": 0.85,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0968
+  },
+  {
+   "id": "l-m3-p1__b",
+   "name": "Left MCA M3, angular/posterior parietal",
+   "sn": "l-m3-p1__j1",
+   "tn": "l-m3-p1__j2",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-mca-parietal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.34,
+    "I_med": 2.093,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 50.0,
+   "model_length_mm": 4.0000000000000036,
+   "Rp_mm": 0.85,
+   "Rd_mm": 0.85,
+   "part_of": "l-m3-p1",
+   "part_s": [
+    0.84,
+    0.92
+   ],
+   "M": 5,
+   "R_solver_mm": 0.85,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0968
+  },
+  {
+   "id": "l-m3-p1__c",
+   "name": "Left MCA M3, angular/posterior parietal",
+   "sn": "l-m3-p1__j2",
+   "tn": "LM3P1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-mca-parietal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.34,
+    "I_med": 2.093,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 50.0,
+   "model_length_mm": 3.9999999999999982,
+   "Rp_mm": 0.85,
+   "Rd_mm": 0.85,
+   "wk": {
+    "R1": 7292863217.200953,
+    "R2": 7292863217.200953,
+    "Cc": 4.7479294439982215e-11,
+    "R_T": 14585726434.401905,
+    "weight": 0.24414180644448785,
+    "c0": 17.76195119226845,
+    "Z0": 8294855283.263389,
+    "matched": false
+   },
+   "part_of": "l-m3-p1",
+   "part_s": [
+    0.92,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.85,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0968
+  },
+  {
+   "id": "l-m3-p2__a",
+   "name": "Left MCA M3, supramarginal/temporal",
+   "sn": "LM2P",
+   "tn": "l-m3-p2__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-mca-temporal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.83,
+    "I_med": 1.423,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 31.91,
+   "model_length_mm": 28.719,
+   "Rp_mm": 0.816,
+   "Rd_mm": 0.7755,
+   "part_of": "l-m3-p2",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 29,
+   "R_solver_mm": 0.7953205655713979,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0262
+  },
+  {
+   "id": "l-m3-p2__b",
+   "name": "Left MCA M3, supramarginal/temporal",
+   "sn": "l-m3-p2__j1",
+   "tn": "LM3P2",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-ant",
+   "territory": "l-mca-temporal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.83,
+    "I_med": 1.423,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 31.91,
+   "model_length_mm": 3.1909999999999994,
+   "Rp_mm": 0.7755,
+   "Rd_mm": 0.771,
+   "wk": {
+    "R1": 9772185697.51195,
+    "R2": 9772185697.51195,
+    "Cc": 3.543321941663058e-11,
+    "R_T": 19544371395.0239,
+    "weight": 0.18220005791061902,
+    "c0": 17.968221178375067,
+    "Z0": 10139752364.07629,
+    "matched": false
+   },
+   "part_of": "l-m3-p2",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.7732445441311415,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.9977
+  },
+  {
+   "id": "r-m3-f1__a",
+   "name": "Right MCA M3, frontal (precentral)",
+   "sn": "RM2A",
+   "tn": "r-m3-f1__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-mca-frontal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.918,
+    "I_med": 1.42,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 40.5,
+   "Rp_mm": 0.8685,
+   "Rd_mm": 0.76185,
+   "part_of": "r-m3-f1",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 41,
+   "R_solver_mm": 0.8122678926632948,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0482
+  },
+  {
+   "id": "r-m3-f1__b",
+   "name": "Right MCA M3, frontal (precentral)",
+   "sn": "r-m3-f1__j1",
+   "tn": "RM3F1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-mca-frontal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.918,
+    "I_med": 1.42,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 4.499999999999999,
+   "Rp_mm": 0.76185,
+   "Rd_mm": 0.75,
+   "wk": {
+    "R1": 8544630898.473344,
+    "R2": 8544630898.473344,
+    "Cc": 4.0523693078640266e-11,
+    "R_T": 17089261796.946688,
+    "weight": 0.20837562454782194,
+    "c0": 18.01563535280934,
+    "Z0": 10638799591.366024,
+    "matched": false
+   },
+   "part_of": "r-m3-f1",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.755886299444441,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.9754
+  },
+  {
+   "id": "r-m3-f2__a",
+   "name": "Right MCA M3, prefrontal",
+   "sn": "RM2A",
+   "tn": "r-m3-f2__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-mca-frontal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.415,
+    "I_med": 0.856,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 40.5,
+   "Rp_mm": 0.75,
+   "Rd_mm": 0.7383,
+   "part_of": "r-m3-f2",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 41,
+   "R_solver_mm": 0.7441116760338896,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.9602
+  },
+  {
+   "id": "r-m3-f2__b",
+   "name": "Right MCA M3, prefrontal",
+   "sn": "r-m3-f2__j1",
+   "tn": "RM3F2",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-mca-frontal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.415,
+    "I_med": 0.856,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 4.499999999999999,
+   "Rp_mm": 0.7383,
+   "Rd_mm": 0.737,
+   "wk": {
+    "R1": 9004811662.397345,
+    "R2": 9004811662.397345,
+    "Cc": 3.8452775358525985e-11,
+    "R_T": 18009623324.79469,
+    "weight": 0.19772682280908258,
+    "c0": 18.06575681560218,
+    "Z0": 11202424380.06373,
+    "matched": false
+   },
+   "part_of": "r-m3-f2",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.7376495226959415,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.9518
+  },
+  {
+   "id": "r-m3-p1__a",
+   "name": "Right MCA M3, parietal",
+   "sn": "RM2P",
+   "tn": "r-m3-p1__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-mca-parietal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.507,
+    "I_med": 1.924,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 37.8,
+   "Rp_mm": 0.941,
+   "Rd_mm": 0.73478,
+   "part_of": "r-m3-p1",
+   "part_s": [
+    0.0,
+    0.84
+   ],
+   "M": 38,
+   "R_solver_mm": 0.8273133348130416,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0675
+  },
+  {
+   "id": "r-m3-p1__b",
+   "name": "Right MCA M3, parietal",
+   "sn": "r-m3-p1__j1",
+   "tn": "r-m3-p1__j2",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-mca-parietal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.507,
+    "I_med": 1.924,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 3.600000000000003,
+   "Rp_mm": 0.73478,
+   "Rd_mm": 0.71514,
+   "part_of": "r-m3-p1",
+   "part_s": [
+    0.84,
+    0.92
+   ],
+   "M": 5,
+   "R_solver_mm": 0.7248491517059744,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.9353
+  },
+  {
+   "id": "r-m3-p1__c",
+   "name": "Right MCA M3, parietal",
+   "sn": "r-m3-p1__j2",
+   "tn": "RM3P1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-mca-parietal",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.507,
+    "I_med": 1.924,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 3.5999999999999983,
+   "Rp_mm": 0.71514,
+   "Rd_mm": 0.6955,
+   "wk": {
+    "R1": 10714840103.17897,
+    "R2": 10714840103.17897,
+    "Cc": 3.231592787812751e-11,
+    "R_T": 21429680206.35794,
+    "weight": 0.16617072983401293,
+    "c0": 18.155707399894112,
+    "Z0": 12317911798.696632,
+    "matched": false
+   },
+   "part_of": "r-m3-p1",
+   "part_s": [
+    0.92,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.7052060650582272,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.91
+  },
+  {
+   "id": "r-m3-p2__a",
+   "name": "Right MCA M3, angular/posterior parietal",
+   "sn": "RM2P",
+   "tn": "r-m3-p2__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-mca-occipital",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.522,
+    "I_med": 1.017,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 50.0,
+   "model_length_mm": 45.0,
+   "Rp_mm": 0.941,
+   "Rd_mm": 0.7574,
+   "part_of": "r-m3-p2",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 45,
+   "R_solver_mm": 0.8409285398653732,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0851
+  },
+  {
+   "id": "r-m3-p2__b",
+   "name": "Right MCA M3, angular/posterior parietal",
+   "sn": "r-m3-p2__j1",
+   "tn": "RM3P2",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-ant",
+   "territory": "r-mca-occipital",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.522,
+    "I_med": 1.017,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 50.0,
+   "model_length_mm": 4.999999999999999,
+   "Rp_mm": 0.7574,
+   "Rd_mm": 0.737,
+   "wk": {
+    "R1": 9004811662.397345,
+    "R2": 9004811662.397345,
+    "Cc": 3.8452775358525985e-11,
+    "R_T": 18009623324.79469,
+    "weight": 0.19772682280908258,
+    "c0": 18.039788005132493,
+    "Z0": 10905575541.516,
+    "matched": false
+   },
+   "part_of": "r-m3-p2",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.747083966448809,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.964
+  },
+  {
+   "id": "l-a1",
+   "name": "Left ACA A1",
+   "sn": "LT",
+   "tn": "LJ",
+   "E_MPa": 1.6,
+   "structure": "ba:left-aca",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.725,
+    "I_med": 2.758,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 19.01,
+   "model_length_mm": 19.01,
+   "Rp_mm": 1.2924463378633413,
+   "Rd_mm": 1.0009239771458627,
+   "part_of": "l-a1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 20,
+   "R_solver_mm": 1.1312403711272219,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.4597
+  },
+  {
+   "id": "r-a1",
+   "name": "Right ACA A1",
+   "sn": "RT",
+   "tn": "RJ",
+   "E_MPa": 1.6,
+   "structure": "ba:right-aca",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.872,
+    "I_med": 2.394,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 17.13,
+   "model_length_mm": 17.13,
+   "Rp_mm": 1.053554959376847,
+   "Rd_mm": 0.958837971289681,
+   "part_of": "r-a1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 18,
+   "R_solver_mm": 1.004338883765503,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.2959
+  },
+  {
+   "id": "acom-l",
+   "name": "Anterior communicating artery (left half)",
+   "sn": "LJ",
+   "tn": "MJ",
+   "E_MPa": 1.6,
+   "structure": "ba:acom",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 2.561,
+    "I_med": 2.914,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 1.53,
+   "model_length_mm": 1.53,
+   "Rp_mm": 1.0009239771458627,
+   "Rd_mm": 1.088,
+   "part_of": "acom-l",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 1.042949556263726,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.3457
+  },
+  {
+   "id": "acom-r",
+   "name": "Anterior communicating artery (right half)",
+   "sn": "MJ",
+   "tn": "RJ",
+   "E_MPa": 1.6,
+   "structure": "ba:acom",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 2.564,
+    "I_med": 3.06,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 2.01,
+   "model_length_mm": 2.01,
+   "Rp_mm": 1.088,
+   "Rd_mm": 1.088,
+   "part_of": "acom-r",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 1.088,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.4039
+  },
+  {
+   "id": "third-a2",
+   "name": "Third A2 (median callosal artery)",
+   "sn": "MJ",
+   "tn": "A2M1",
+   "E_MPa": 1.6,
+   "structure": "ba:third-a2",
+   "bed": "l-aca",
+   "territory": "l-aca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.923,
+    "I_med": 2.745,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 6.32,
+   "model_length_mm": 6.32,
+   "Rp_mm": 0.9,
+   "Rd_mm": 0.88,
+   "wk": {
+    "R1": 6580666462.8877535,
+    "R2": 6580666462.8877535,
+    "Cc": 5.2833554467586514e-11,
+    "R_T": 13161332925.775507,
+    "weight": 0.38431900693690246,
+    "c0": 17.65686531890983,
+    "Z0": 7522825171.451679,
+    "matched": false
+   },
+   "part_of": "third-a2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 7,
+   "R_solver_mm": 0.889906366844097,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1483
+  },
+  {
+   "id": "l-a2",
+   "name": "Left ACA A2",
+   "sn": "LJ",
+   "tn": "LA2E",
+   "E_MPa": 1.6,
+   "structure": "ba:left-aca",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.732,
+    "I_med": 2.691,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 15.97,
+   "model_length_mm": 15.97,
+   "Rp_mm": 0.96,
+   "Rd_mm": 0.96,
+   "part_of": "l-a2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 16,
+   "R_solver_mm": 0.96,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.2388
+  },
+  {
+   "id": "r-a2",
+   "name": "Right ACA A2",
+   "sn": "RJ",
+   "tn": "RA2E",
+   "E_MPa": 1.6,
+   "structure": "ba:right-aca",
+   "bed": null,
+   "territory": null,
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.238,
+    "I_med": 2.471,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 17.15,
+   "model_length_mm": 17.15,
+   "Rp_mm": 0.96,
+   "Rd_mm": 0.96,
+   "part_of": "r-a2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 18,
+   "R_solver_mm": 0.96,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.2388
+  },
+  {
+   "id": "l-frontopolar__a",
+   "name": "Left frontopolar and orbitofrontal arteries",
+   "sn": "LA2E",
+   "tn": "l-frontopolar__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-aca",
+   "territory": "l-aca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.925,
+    "I_med": 1.746,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 40.5,
+   "Rp_mm": 0.953,
+   "Rd_mm": 0.7856,
+   "part_of": "l-frontopolar",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 41,
+   "R_solver_mm": 0.8625830939752046,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1131
+  },
+  {
+   "id": "l-frontopolar__b",
+   "name": "Left frontopolar and orbitofrontal arteries",
+   "sn": "l-frontopolar__j1",
+   "tn": "LFP1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-aca",
+   "territory": "l-aca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 0.925,
+    "I_med": 1.746,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 45.0,
+   "model_length_mm": 4.499999999999999,
+   "Rp_mm": 0.7856,
+   "Rd_mm": 0.767,
+   "wk": {
+    "R1": 9938750859.132574,
+    "R2": 9938750859.132574,
+    "Cc": 3.498226335762526e-11,
+    "R_T": 19877501718.26515,
+    "weight": 0.25446610301897943,
+    "c0": 17.96015720905865,
+    "Z0": 10057981729.935223,
+    "matched": false
+   },
+   "part_of": "l-frontopolar",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.776207155516569,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0016
+  },
+  {
+   "id": "l-lma-fp-f2",
+   "name": "Left ACA-MCA anastomoses, frontopolar to prefrontal",
+   "kind": "pial-link",
+   "geometry": "illustrative",
+   "E_MPa": 1.6,
+   "structure": null,
+   "Rp_mm": 0.18532674964612306,
+   "Rd_mm": 0.18532674964612306,
+   "model_length_mm": 8.0,
+   "gamma_fixed": 2,
+   "join": {
+    "parent": "l-frontopolar",
+    "s": 0.9,
+    "recipient": "l-m3-f2",
+    "s_recipient": 0.9
+   },
+   "lma": {
+    "family": "aca-mca",
+    "n": 1.8,
+    "r_mm": 0.16,
+    "r_eq_mm": 0.18532674964612306,
+    "length_mm": 8.0
+   },
+   "sn": "l-frontopolar__j1",
+   "tn": "l-m3-f2__j1",
+   "path": "cortical-surface",
+   "drawn_length_mm": 59.634847345164346,
+   "centreline_mm": [
+    [
+     -12.61,
+     88.63,
+     28.071
+    ],
+    [
+     -13.949,
+     87.252,
+     27.415
+    ],
+    [
+     -15.122,
+     85.747,
+     26.733
+    ],
+    [
+     -16.714,
+     85.381,
+     27.096
+    ],
+    [
+     -18.6,
+     85.571,
+     27.823
+    ],
+    [
+     -20.484,
+     85.848,
+     28.525
+    ],
+    [
+     -22.366,
+     86.173,
+     29.213
+    ],
+    [
+     -24.249,
+     86.498,
+     29.901
+    ],
+    [
+     -26.131,
+     86.823,
+     30.589
+    ],
+    [
+     -27.473,
+     87.607,
+     31.472
+    ],
+    [
+     -28.889,
+     87.689,
+     32.874
+    ],
+    [
+     -30.623,
+     86.921,
+     33.538
+    ],
+    [
+     -32.608,
+     86.677,
+     33.457
+    ],
+    [
+     -34.546,
+     86.352,
+     33.463
+    ],
+    [
+     -36.405,
+     85.62,
+     33.761
+    ],
+    [
+     -38.013,
+     84.416,
+     34.056
+    ],
+    [
+     -39.4,
+     82.957,
+     33.973
+    ],
+    [
+     -39.964,
+     81.657,
+     32.991
+    ],
+    [
+     -39.904,
+     80.613,
+     31.251
+    ],
+    [
+     -40.118,
+     79.175,
+     31.331
+    ],
+    [
+     -40.488,
+     77.789,
+     32.767
+    ],
+    [
+     -40.826,
+     76.557,
+     34.345
+    ],
+    [
+     -41.108,
+     75.303,
+     35.917
+    ],
+    [
+     -41.169,
+     74.121,
+     37.341
+    ],
+    [
+     -41.04,
+     73.064,
+     36.587
+    ],
+    [
+     -41.72,
+     71.473,
+     35.524
+    ],
+    [
+     -42.487,
+     69.879,
+     34.527
+    ],
+    [
+     -43.255,
+     68.285,
+     33.531
+    ],
+    [
+     -44.023,
+     66.691,
+     32.535
+    ],
+    [
+     -44.456,
+     65.684,
+     33.314
+    ],
+    [
+     -44.721,
+     64.069,
+     34.422
+    ],
+    [
+     -44.917,
+     62.05,
+     34.516
+    ]
+   ],
+   "part_of": "l-lma-fp-f2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 8,
+   "R_solver_mm": 0.18532674964612306,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.2391
+  },
+  {
+   "id": "l-callosomarginal__a",
+   "name": "Left callosomarginal artery",
+   "sn": "LA2E",
+   "tn": "l-callosomarginal__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-aca",
+   "territory": "l-aca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.045,
+    "I_med": 1.865,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 55.0,
+   "model_length_mm": 46.199999999999996,
+   "Rp_mm": 0.96,
+   "Rd_mm": 0.87768,
+   "part_of": "l-callosomarginal",
+   "part_s": [
+    0.0,
+    0.84
+   ],
+   "M": 47,
+   "R_solver_mm": 0.9173034587655875,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1837
+  },
+  {
+   "id": "l-callosomarginal__b",
+   "name": "Left callosomarginal artery",
+   "sn": "l-callosomarginal__j1",
+   "tn": "l-callosomarginal__j2",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-aca",
+   "territory": "l-aca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.045,
+    "I_med": 1.865,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 55.0,
+   "model_length_mm": 4.400000000000004,
+   "Rp_mm": 0.87768,
+   "Rd_mm": 0.86984,
+   "part_of": "l-callosomarginal",
+   "part_s": [
+    0.84,
+    0.92
+   ],
+   "M": 5,
+   "R_solver_mm": 0.8737453445595716,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1274
+  },
+  {
+   "id": "l-callosomarginal__c",
+   "name": "Left callosomarginal artery",
+   "sn": "l-callosomarginal__j2",
+   "tn": "LCM1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "l-aca",
+   "territory": "l-aca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.045,
+    "I_med": 1.865,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 55.0,
+   "model_length_mm": 4.399999999999998,
+   "Rp_mm": 0.86984,
+   "Rd_mm": 0.862,
+   "wk": {
+    "R1": 7001580692.565313,
+    "R2": 7001580692.565313,
+    "Cc": 4.965735814045347e-11,
+    "R_T": 14003161385.130627,
+    "weight": 0.3612148900441181,
+    "c0": 17.71989243597886,
+    "Z0": 7974002482.479554,
+    "matched": false
+   },
+   "part_of": "l-callosomarginal",
+   "part_s": [
+    0.92,
+    1.0
+   ],
+   "M": 5,
+   "R_solver_mm": 0.8659052118697947,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1173
+  },
+  {
+   "id": "l-lma-cm-f1",
+   "name": "Left ACA-MCA anastomoses, callosomarginal to precentral",
+   "kind": "pial-link",
+   "geometry": "illustrative",
+   "E_MPa": 1.6,
+   "structure": null,
+   "Rp_mm": 0.18532674964612306,
+   "Rd_mm": 0.18532674964612306,
+   "model_length_mm": 8.0,
+   "gamma_fixed": 2,
+   "join": {
+    "parent": "l-callosomarginal",
+    "s": 0.84,
+    "recipient": "l-m3-f1",
+    "s_recipient": 0.9
+   },
+   "lma": {
+    "family": "aca-mca",
+    "n": 1.8,
+    "r_mm": 0.16,
+    "r_eq_mm": 0.18532674964612306,
+    "length_mm": 8.0
+   },
+   "sn": "l-callosomarginal__j1",
+   "tn": "l-m3-f1__j1",
+   "path": "cortical-surface",
+   "drawn_length_mm": 76.13485565236772,
+   "centreline_mm": [
+    [
+     -2.157,
+     75.181,
+     49.918
+    ],
+    [
+     -4.126,
+     75.332,
+     49.843
+    ],
+    [
+     -6.018,
+     74.858,
+     49.704
+    ],
+    [
+     -7.504,
+     73.666,
+     49.257
+    ],
+    [
+     -9.189,
+     72.652,
+     49.092
+    ],
+    [
+     -10.839,
+     71.684,
+     48.6
+    ],
+    [
+     -12.423,
+     71.477,
+     48.704
+    ],
+    [
+     -14.212,
+     71.9,
+     49.43
+    ],
+    [
+     -16.0,
+     72.323,
+     50.156
+    ],
+    [
+     -17.789,
+     72.746,
+     50.882
+    ],
+    [
+     -19.579,
+     73.213,
+     51.576
+    ],
+    [
+     -21.369,
+     73.698,
+     52.258
+    ],
+    [
+     -22.676,
+     74.946,
+     51.975
+    ],
+    [
+     -24.144,
+     76.08,
+     51.321
+    ],
+    [
+     -25.89,
+     76.924,
+     50.972
+    ],
+    [
+     -27.816,
+     77.303,
+     50.935
+    ],
+    [
+     -29.74,
+     77.606,
+     51.267
+    ],
+    [
+     -31.636,
+     77.516,
+     51.547
+    ],
+    [
+     -33.332,
+     76.512,
+     51.394
+    ],
+    [
+     -34.715,
+     75.152,
+     51.159
+    ],
+    [
+     -35.931,
+     73.625,
+     50.858
+    ],
+    [
+     -37.297,
+     72.385,
+     50.762
+    ],
+    [
+     -39.187,
+     72.189,
+     51.275
+    ],
+    [
+     -41.013,
+     71.481,
+     51.512
+    ],
+    [
+     -42.388,
+     70.062,
+     51.541
+    ],
+    [
+     -43.382,
+     68.385,
+     51.227
+    ],
+    [
+     -43.919,
+     66.594,
+     50.606
+    ],
+    [
+     -44.572,
+     64.793,
+     50.151
+    ],
+    [
+     -45.539,
+     63.098,
+     50.298
+    ],
+    [
+     -46.968,
+     61.8,
+     50.701
+    ],
+    [
+     -48.598,
+     60.698,
+     50.86
+    ],
+    [
+     -50.12,
+     59.531,
+     50.385
+    ],
+    [
+     -51.18,
+     58.072,
+     49.59
+    ],
+    [
+     -51.597,
+     56.382,
+     48.678
+    ],
+    [
+     -51.617,
+     54.517,
+     48.035
+    ],
+    [
+     -51.475,
+     52.563,
+     47.776
+    ],
+    [
+     -51.124,
+     50.623,
+     47.68
+    ],
+    [
+     -50.795,
+     48.73,
+     47.44
+    ],
+    [
+     -51.231,
+     46.838,
+     47.191
+    ],
+    [
+     -52.016,
+     45.036,
+     46.981
+    ]
+   ],
+   "part_of": "l-lma-cm-f1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 8,
+   "R_solver_mm": 0.18532674964612306,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.2391
+  },
+  {
+   "id": "l-lma-cm-p1",
+   "name": "Left ACA-MCA anastomoses, paracentral to parietal",
+   "kind": "pial-link",
+   "geometry": "illustrative",
+   "E_MPa": 1.6,
+   "structure": null,
+   "Rp_mm": 0.18532674964612306,
+   "Rd_mm": 0.18532674964612306,
+   "model_length_mm": 8.0,
+   "gamma_fixed": 2,
+   "join": {
+    "parent": "l-callosomarginal",
+    "s": 0.92,
+    "recipient": "l-m3-p1",
+    "s_recipient": 0.84
+   },
+   "lma": {
+    "family": "aca-mca",
+    "n": 1.8,
+    "r_mm": 0.16,
+    "r_eq_mm": 0.18532674964612306,
+    "length_mm": 8.0
+   },
+   "sn": "l-callosomarginal__j2",
+   "tn": "l-m3-p1__j1",
+   "path": "cortical-surface",
+   "drawn_length_mm": 129.21063542434453,
+   "centreline_mm": [
+    [
+     -0.97,
+     78.759,
+     51.334
+    ],
+    [
+     -2.874,
+     78.173,
+     51.414
+    ],
+    [
+     -4.595,
+     77.274,
+     51.138
+    ],
+    [
+     -5.556,
+     75.806,
+     50.287
+    ],
+    [
+     -6.744,
+     74.364,
+     49.602
+    ],
+    [
+     -8.217,
+     73.047,
+     49.337
+    ],
+    [
+     -10.018,
+     72.224,
+     49.194
+    ],
+    [
+     -11.661,
+     71.481,
+     48.587
+    ],
+    [
+     -13.545,
+     71.745,
+     49.183
+    ],
+    [
+     -15.413,
+     72.039,
+     49.808
+    ],
+    [
+     -17.245,
+     72.407,
+     50.502
+    ],
+    [
+     -19.077,
+     72.775,
+     51.196
+    ],
+    [
+     -20.91,
+     73.142,
+     51.889
+    ],
+    [
+     -21.894,
+     72.613,
+     52.728
+    ],
+    [
+     -21.74,
+     70.789,
+     53.472
+    ],
+    [
+     -22.99,
+     69.941,
+     53.407
+    ],
+    [
+     -24.93,
+     69.579,
+     53.132
+    ],
+    [
+     -26.857,
+     69.15,
+     52.856
+    ],
+    [
+     -28.765,
+     68.807,
+     52.426
+    ],
+    [
+     -30.655,
+     68.545,
+     51.851
+    ],
+    [
+     -30.563,
+     68.13,
+     50.078
+    ],
+    [
+     -30.819,
+     66.911,
+     49.397
+    ],
+    [
+     -31.63,
+     65.123,
+     49.725
+    ],
+    [
+     -32.514,
+     63.374,
+     50.085
+    ],
+    [
+     -33.265,
+     61.545,
+     50.336
+    ],
+    [
+     -33.574,
+     59.659,
+     50.231
+    ],
+    [
+     -33.734,
+     57.735,
+     49.761
+    ],
+    [
+     -34.212,
+     55.849,
+     49.344
+    ],
+    [
+     -34.896,
+     53.986,
+     49.317
+    ],
+    [
+     -35.402,
+     52.131,
+     49.819
+    ],
+    [
+     -35.729,
+     50.411,
+     50.767
+    ],
+    [
+     -35.844,
+     48.691,
+     51.598
+    ],
+    [
+     -36.054,
+     47.557,
+     49.972
+    ],
+    [
+     -36.273,
+     46.433,
+     48.341
+    ],
+    [
+     -36.524,
+     45.351,
+     46.686
+    ],
+    [
+     -36.787,
+     44.28,
+     45.026
+    ],
+    [
+     -37.071,
+     43.229,
+     43.356
+    ],
+    [
+     -37.255,
+     42.274,
+     44.125
+    ],
+    [
+     -37.185,
+     40.878,
+     45.381
+    ],
+    [
+     -36.679,
+     40.588,
+     46.199
+    ],
+    [
+     -36.301,
+     39.427,
+     44.648
+    ],
+    [
+     -35.922,
+     38.252,
+     43.083
+    ],
+    [
+     -35.549,
+     37.061,
+     41.529
+    ],
+    [
+     -35.181,
+     35.854,
+     39.986
+    ],
+    [
+     -34.807,
+     34.647,
+     38.445
+    ],
+    [
+     -34.337,
+     33.429,
+     36.939
+    ],
+    [
+     -33.866,
+     32.212,
+     35.432
+    ],
+    [
+     -33.471,
+     30.819,
+     34.315
+    ],
+    [
+     -34.584,
+     29.339,
+     34.933
+    ],
+    [
+     -35.454,
+     27.656,
+     35.546
+    ],
+    [
+     -36.023,
+     25.842,
+     36.059
+    ],
+    [
+     -35.935,
+     23.897,
+     36.464
+    ],
+    [
+     -35.465,
+     22.012,
+     36.902
+    ],
+    [
+     -34.763,
+     20.204,
+     37.361
+    ],
+    [
+     -33.968,
+     18.412,
+     37.716
+    ],
+    [
+     -33.359,
+     16.542,
+     38.034
+    ],
+    [
+     -32.946,
+     14.634,
+     38.436
+    ],
+    [
+     -32.808,
+     12.676,
+     38.779
+    ],
+    [
+     -32.814,
+     10.716,
+     39.143
+    ],
+    [
+     -32.795,
+     8.73,
+     39.295
+    ],
+    [
+     -32.894,
+     6.743,
+     39.429
+    ],
+    [
+     -32.946,
+     4.752,
+     39.501
+    ],
+    [
+     -32.951,
+     2.775,
+     39.753
+    ],
+    [
+     -32.906,
+     0.8,
+     40.018
+    ],
+    [
+     -33.014,
+     -1.186,
+     40.07
+    ],
+    [
+     -33.15,
+     -3.117,
+     39.595
+    ],
+    [
+     -32.821,
+     -4.81,
+     38.6
+    ],
+    [
+     -31.905,
+     -6.119,
+     37.409
+    ]
+   ],
+   "part_of": "l-lma-cm-p1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 8,
+   "R_solver_mm": 0.18532674964612306,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.2391
+  },
+  {
+   "id": "r-pericallosal__a",
+   "name": "Right pericallosal artery",
+   "sn": "RA2E",
+   "tn": "r-pericallosal__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-aca",
+   "territory": "r-aca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.267,
+    "I_med": 2.014,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 70.0,
+   "model_length_mm": 63.0,
+   "Rp_mm": 0.902,
+   "Rd_mm": 0.9370999999999999,
+   "part_of": "r-pericallosal",
+   "part_s": [
+    0.0,
+    0.9
+   ],
+   "M": 63,
+   "R_solver_mm": 0.9192708740033775,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1862
+  },
+  {
+   "id": "r-pericallosal__b",
+   "name": "Right pericallosal artery",
+   "sn": "r-pericallosal__j1",
+   "tn": "RPC1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-aca",
+   "territory": "r-aca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.267,
+    "I_med": 2.014,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 70.0,
+   "model_length_mm": 6.999999999999998,
+   "Rp_mm": 0.9370999999999999,
+   "Rd_mm": 0.941,
+   "wk": {
+    "R1": 4302495620.558053,
+    "R2": 4302495620.558053,
+    "Cc": 8.080891432840189e-11,
+    "R_T": 8604991241.116106,
+    "weight": 0.5878158685195751,
+    "c0": 17.529460727171056,
+    "Z0": 6707338670.260553,
+    "matched": false
+   },
+   "part_of": "r-pericallosal",
+   "part_s": [
+    0.9,
+    1.0
+   ],
+   "M": 7,
+   "R_solver_mm": 0.9390466255788005,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.2117
+  },
+  {
+   "id": "r-lma-pc-p1",
+   "name": "Right ACA-MCA anastomoses, pericallosal to parietal",
+   "kind": "pial-link",
+   "geometry": "illustrative",
+   "E_MPa": 1.6,
+   "structure": null,
+   "Rp_mm": 0.18532674964612306,
+   "Rd_mm": 0.18532674964612306,
+   "model_length_mm": 8.0,
+   "gamma_fixed": 2,
+   "join": {
+    "parent": "r-pericallosal",
+    "s": 0.9,
+    "recipient": "r-m3-p1",
+    "s_recipient": 0.84
+   },
+   "lma": {
+    "family": "aca-mca",
+    "n": 1.8,
+    "r_mm": 0.16,
+    "r_eq_mm": 0.18532674964612306,
+    "length_mm": 8.0
+   },
+   "sn": "r-pericallosal__j1",
+   "tn": "r-m3-p1__j1",
+   "path": "cortical-surface",
+   "drawn_length_mm": 113.77143121404568,
+   "centreline_mm": [
+    [
+     -2.098,
+     31.972,
+     51.611
+    ],
+    [
+     -0.213,
+     31.363,
+     51.763
+    ],
+    [
+     1.3,
+     30.133,
+     51.56
+    ],
+    [
+     2.094,
+     28.38,
+     51.096
+    ],
+    [
+     2.699,
+     26.504,
+     50.89
+    ],
+    [
+     2.85,
+     24.61,
+     50.577
+    ],
+    [
+     1.838,
+     23.058,
+     50.971
+    ],
+    [
+     0.825,
+     22.29,
+     52.432
+    ],
+    [
+     0.258,
+     21.695,
+     54.207
+    ],
+    [
+     0.143,
+     21.162,
+     56.084
+    ],
+    [
+     0.694,
+     20.675,
+     57.93
+    ],
+    [
+     1.624,
+     20.123,
+     59.565
+    ],
+    [
+     2.89,
+     19.599,
+     60.981
+    ],
+    [
+     4.487,
+     19.257,
+     62.078
+    ],
+    [
+     6.397,
+     19.256,
+     62.6
+    ],
+    [
+     8.293,
+     19.693,
+     62.835
+    ],
+    [
+     9.246,
+     21.124,
+     62.865
+    ],
+    [
+     10.237,
+     21.938,
+     63.792
+    ],
+    [
+     11.922,
+     22.482,
+     64.694
+    ],
+    [
+     13.61,
+     23.025,
+     65.591
+    ],
+    [
+     15.317,
+     23.559,
+     66.457
+    ],
+    [
+     17.023,
+     24.093,
+     67.324
+    ],
+    [
+     18.748,
+     24.6,
+     68.169
+    ],
+    [
+     20.485,
+     25.09,
+     69.001
+    ],
+    [
+     22.2,
+     25.495,
+     69.811
+    ],
+    [
+     24.108,
+     25.617,
+     69.87
+    ],
+    [
+     26.012,
+     26.144,
+     69.662
+    ],
+    [
+     27.957,
+     26.509,
+     69.587
+    ],
+    [
+     29.132,
+     27.094,
+     68.972
+    ],
+    [
+     29.718,
+     28.307,
+     67.512
+    ],
+    [
+     30.187,
+     29.498,
+     65.994
+    ],
+    [
+     30.611,
+     30.68,
+     64.454
+    ],
+    [
+     31.087,
+     31.743,
+     62.845
+    ],
+    [
+     31.725,
+     32.353,
+     61.413
+    ],
+    [
+     33.406,
+     31.375,
+     61.211
+    ],
+    [
+     35.253,
+     31.007,
+     61.6
+    ],
+    [
+     35.66,
+     29.081,
+     61.498
+    ],
+    [
+     36.055,
+     27.137,
+     61.384
+    ],
+    [
+     36.585,
+     25.264,
+     61.029
+    ],
+    [
+     37.169,
+     23.419,
+     60.577
+    ],
+    [
+     37.743,
+     21.578,
+     60.098
+    ],
+    [
+     38.299,
+     19.743,
+     59.577
+    ],
+    [
+     38.879,
+     18.016,
+     59.017
+    ],
+    [
+     39.745,
+     19.131,
+     57.707
+    ],
+    [
+     40.54,
+     20.423,
+     56.427
+    ],
+    [
+     40.713,
+     21.252,
+     55.398
+    ],
+    [
+     40.36,
+     20.443,
+     53.617
+    ],
+    [
+     40.007,
+     19.635,
+     51.836
+    ],
+    [
+     39.576,
+     18.798,
+     50.087
+    ],
+    [
+     39.145,
+     17.961,
+     48.337
+    ],
+    [
+     38.661,
+     17.12,
+     46.603
+    ],
+    [
+     38.155,
+     16.277,
+     44.876
+    ],
+    [
+     37.085,
+     15.71,
+     43.826
+    ],
+    [
+     35.695,
+     14.548,
+     43.272
+    ],
+    [
+     35.027,
+     12.761,
+     42.723
+    ],
+    [
+     34.57,
+     10.877,
+     42.291
+    ],
+    [
+     34.207,
+     8.929,
+     42.164
+    ],
+    [
+     34.163,
+     6.981,
+     42.504
+    ],
+    [
+     34.178,
+     5.301,
+     43.557
+    ],
+    [
+     34.121,
+     4.0,
+     45.057
+    ]
+   ],
+   "part_of": "r-lma-pc-p1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 8,
+   "R_solver_mm": 0.18532674964612306,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.2391
+  },
+  {
+   "id": "r-callosomarginal__a",
+   "name": "Right callosomarginal and paracentral arteries",
+   "sn": "RA2E",
+   "tn": "r-callosomarginal__j1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-aca",
+   "territory": "r-aca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.193,
+    "I_med": 1.681,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 70.0,
+   "model_length_mm": 58.8,
+   "Rp_mm": 0.905,
+   "Rd_mm": 0.84704,
+   "part_of": "r-callosomarginal",
+   "part_s": [
+    0.0,
+    0.84
+   ],
+   "M": 59,
+   "R_solver_mm": 0.8752210686807714,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.1293
+  },
+  {
+   "id": "r-callosomarginal__b",
+   "name": "Right callosomarginal and paracentral arteries",
+   "sn": "r-callosomarginal__j1",
+   "tn": "r-callosomarginal__j2",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-aca",
+   "territory": "r-aca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.193,
+    "I_med": 1.681,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 70.0,
+   "model_length_mm": 5.600000000000005,
+   "Rp_mm": 0.84704,
+   "Rd_mm": 0.8415199999999999,
+   "part_of": "r-callosomarginal",
+   "part_s": [
+    0.84,
+    0.92
+   ],
+   "M": 6,
+   "R_solver_mm": 0.844272481166046,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0895
+  },
+  {
+   "id": "r-callosomarginal__c",
+   "name": "Right callosomarginal and paracentral arteries",
+   "sn": "r-callosomarginal__j2",
+   "tn": "RCM1",
+   "E_MPa": 1.6,
+   "structure": null,
+   "bed": "r-aca",
+   "territory": "r-aca",
+   "rclass": null,
+   "geometry": "derived",
+   "method": "minimal path on this person's TOF-MRA (cost 1/I^p), re-centred in the normal plane; radius = max(half-maximum of the TOF cross-section, distance to the wall of the pack's vessel label map + half a voxel)",
+   "trace": {
+    "I_min": 1.193,
+    "I_med": 1.681,
+    "frac_below_0.25": 0.0
+   },
+   "drawn_length_mm": 70.0,
+   "model_length_mm": 5.599999999999997,
+   "Rp_mm": 0.8415199999999999,
+   "Rd_mm": 0.836,
+   "wk": {
+    "R1": 6135789825.087211,
+    "R2": 6135789825.087211,
+    "Cc": 5.666426163726335e-11,
+    "R_T": 12271579650.174421,
+    "weight": 0.4121841314804249,
+    "c0": 17.7918345354737,
+    "Z0": 8533145265.792702,
+    "matched": false
+   },
+   "part_of": "r-callosomarginal",
+   "part_s": [
+    0.92,
+    1.0
+   ],
+   "M": 6,
+   "R_solver_mm": 0.8387524316835022,
+   "gamma_profile": 2,
+   "womersley_alpha": 1.0824
+  },
+  {
+   "id": "r-lma-cm-f2",
+   "name": "Right ACA-MCA anastomoses, callosomarginal to prefrontal",
+   "kind": "pial-link",
+   "geometry": "illustrative",
+   "E_MPa": 1.6,
+   "structure": null,
+   "Rp_mm": 0.18532674964612306,
+   "Rd_mm": 0.18532674964612306,
+   "model_length_mm": 8.0,
+   "gamma_fixed": 2,
+   "join": {
+    "parent": "r-callosomarginal",
+    "s": 0.84,
+    "recipient": "r-m3-f2",
+    "s_recipient": 0.9
+   },
+   "lma": {
+    "family": "aca-mca",
+    "n": 1.8,
+    "r_mm": 0.16,
+    "r_eq_mm": 0.18532674964612306,
+    "length_mm": 8.0
+   },
+   "sn": "r-callosomarginal__j1",
+   "tn": "r-m3-f2__j1",
+   "path": "cortical-surface",
+   "drawn_length_mm": 85.08472084375687,
+   "centreline_mm": [
+    [
+     -2.629,
+     40.298,
+     58.063
+    ],
+    [
+     -1.018,
+     41.497,
+     57.828
+    ],
+    [
+     0.47,
+     42.853,
+     57.634
+    ],
+    [
+     1.747,
+     44.408,
+     57.445
+    ],
+    [
+     2.755,
+     45.983,
+     56.674
+    ],
+    [
+     3.156,
+     47.685,
+     55.687
+    ],
+    [
+     2.578,
+     49.453,
+     55.085
+    ],
+    [
+     1.658,
+     51.151,
+     55.59
+    ],
+    [
+     1.202,
+     52.772,
+     56.646
+    ],
+    [
+     1.505,
+     54.358,
+     57.795
+    ],
+    [
+     2.439,
+     55.857,
+     58.736
+    ],
+    [
+     3.812,
+     57.212,
+     59.206
+    ],
+    [
+     5.42,
+     58.376,
+     59.016
+    ],
+    [
+     7.037,
+     58.676,
+     58.433
+    ],
+    [
+     9.053,
+     58.518,
+     58.415
+    ],
+    [
+     11.069,
+     58.36,
+     58.397
+    ],
+    [
+     13.086,
+     58.202,
+     58.378
+    ],
+    [
+     15.102,
+     58.044,
+     58.36
+    ],
+    [
+     17.119,
+     57.886,
+     58.342
+    ],
+    [
+     19.135,
+     57.728,
+     58.324
+    ],
+    [
+     20.603,
+     58.151,
+     57.932
+    ],
+    [
+     20.924,
+     59.857,
+     56.902
+    ],
+    [
+     21.041,
+     61.734,
+     56.172
+    ],
+    [
+     21.084,
+     63.74,
+     56.082
+    ],
+    [
+     20.998,
+     65.744,
+     56.312
+    ],
+    [
+     21.361,
+     67.723,
+     56.406
+    ],
+    [
+     22.053,
+     69.56,
+     55.979
+    ],
+    [
+     23.165,
+     71.064,
+     55.215
+    ],
+    [
+     24.504,
+     72.287,
+     54.324
+    ],
+    [
+     25.978,
+     73.585,
+     53.924
+    ],
+    [
+     27.676,
+     73.638,
+     54.098
+    ],
+    [
+     29.473,
+     72.746,
+     54.264
+    ],
+    [
+     31.201,
+     71.717,
+     54.048
+    ],
+    [
+     32.936,
+     70.844,
+     53.511
+    ],
+    [
+     34.213,
+     70.878,
+     52.545
+    ],
+    [
+     34.886,
+     72.313,
+     51.301
+    ],
+    [
+     35.988,
+     73.574,
+     50.203
+    ],
+    [
+     37.525,
+     74.267,
+     49.111
+    ],
+    [
+     39.286,
+     74.328,
+     48.15
+    ],
+    [
+     40.913,
+     74.077,
+     46.984
+    ],
+    [
+     42.464,
+     73.571,
+     45.791
+    ],
+    [
+     43.93,
+     73.072,
+     44.493
+    ],
+    [
+     45.539,
+     72.776,
+     43.304
+    ],
+    [
+     47.187,
+     72.616,
+     42.142
+    ]
+   ],
+   "part_of": "r-lma-cm-f2",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 8,
+   "R_solver_mm": 0.18532674964612306,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.2391
+  },
+  {
+   "id": "r-lma-cm-f1",
+   "name": "Right ACA-MCA anastomoses, paracentral to precentral",
+   "kind": "pial-link",
+   "geometry": "illustrative",
+   "E_MPa": 1.6,
+   "structure": null,
+   "Rp_mm": 0.18532674964612306,
+   "Rd_mm": 0.18532674964612306,
+   "model_length_mm": 8.0,
+   "gamma_fixed": 2,
+   "join": {
+    "parent": "r-callosomarginal",
+    "s": 0.92,
+    "recipient": "r-m3-f1",
+    "s_recipient": 0.9
+   },
+   "lma": {
+    "family": "aca-mca",
+    "n": 1.8,
+    "r_mm": 0.16,
+    "r_eq_mm": 0.18532674964612306,
+    "length_mm": 8.0
+   },
+   "sn": "r-callosomarginal__j2",
+   "tn": "r-m3-f1__j1",
+   "path": "cortical-surface",
+   "drawn_length_mm": 86.29704731335235,
+   "centreline_mm": [
+    [
+     -2.25,
+     35.658,
+     61.013
+    ],
+    [
+     -0.706,
+     36.882,
+     61.175
+    ],
+    [
+     0.4,
+     38.489,
+     61.516
+    ],
+    [
+     1.556,
+     40.046,
+     61.859
+    ],
+    [
+     3.158,
+     41.209,
+     61.811
+    ],
+    [
+     4.846,
+     42.026,
+     61.189
+    ],
+    [
+     5.939,
+     42.564,
+     59.672
+    ],
+    [
+     6.317,
+     43.09,
+     57.801
+    ],
+    [
+     6.891,
+     43.128,
+     56.681
+    ],
+    [
+     7.322,
+     42.396,
+     58.463
+    ],
+    [
+     7.719,
+     41.895,
+     60.334
+    ],
+    [
+     9.258,
+     42.061,
+     61.403
+    ],
+    [
+     10.99,
+     42.323,
+     62.326
+    ],
+    [
+     12.722,
+     42.572,
+     63.253
+    ],
+    [
+     14.453,
+     42.793,
+     64.188
+    ],
+    [
+     16.185,
+     43.015,
+     65.123
+    ],
+    [
+     17.924,
+     43.262,
+     66.037
+    ],
+    [
+     19.665,
+     43.515,
+     66.946
+    ],
+    [
+     21.05,
+     43.223,
+     67.367
+    ],
+    [
+     22.467,
+     41.951,
+     66.823
+    ],
+    [
+     23.88,
+     40.676,
+     66.276
+    ],
+    [
+     25.287,
+     39.397,
+     65.721
+    ],
+    [
+     26.739,
+     38.455,
+     64.941
+    ],
+    [
+     28.277,
+     38.154,
+     63.731
+    ],
+    [
+     29.815,
+     37.852,
+     62.52
+    ],
+    [
+     31.334,
+     37.595,
+     61.299
+    ],
+    [
+     32.436,
+     38.346,
+     59.835
+    ],
+    [
+     33.537,
+     39.098,
+     58.371
+    ],
+    [
+     34.602,
+     39.859,
+     56.885
+    ],
+    [
+     35.666,
+     40.619,
+     55.398
+    ],
+    [
+     35.399,
+     40.25,
+     53.514
+    ],
+    [
+     35.748,
+     39.654,
+     51.67
+    ],
+    [
+     36.577,
+     39.223,
+     49.95
+    ],
+    [
+     37.026,
+     38.662,
+     48.45
+    ],
+    [
+     36.778,
+     37.689,
+     46.743
+    ],
+    [
+     36.491,
+     36.741,
+     45.03
+    ],
+    [
+     36.126,
+     35.845,
+     43.302
+    ],
+    [
+     35.76,
+     34.948,
+     41.575
+    ],
+    [
+     35.395,
+     34.052,
+     39.847
+    ],
+    [
+     35.03,
+     33.156,
+     38.12
+    ],
+    [
+     35.909,
+     33.467,
+     37.532
+    ],
+    [
+     37.031,
+     32.104,
+     36.731
+    ],
+    [
+     37.586,
+     30.543,
+     35.666
+    ],
+    [
+     37.598,
+     29.124,
+     34.293
+    ],
+    [
+     37.103,
+     27.892,
+     32.825
+    ],
+    [
+     36.289,
+     26.904,
+     31.314
+    ]
+   ],
+   "part_of": "r-lma-cm-f1",
+   "part_s": [
+    0.0,
+    1.0
+   ],
+   "M": 8,
+   "R_solver_mm": 0.18532674964612306,
+   "gamma_profile": 2,
+   "womersley_alpha": 0.2391
+  }
+ ]
+}

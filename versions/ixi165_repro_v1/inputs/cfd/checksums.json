@@ -1,0 +1,67 @@
+{
+  "display/header.json": {
+    "remote": "ixi165-cfd-v2-baseline-display-v1/header.json",
+    "bytes": 9647,
+    "sha256": "7f8da9ec4be1a6f15de4cc10f38f79f23d817a1f17cb3fe3e13a20af147396db"
+  },
+  "header.json": {
+    "remote": "ixi165-cfd-v2-baseline/header.json",
+    "bytes": 4832,
+    "sha256": "825f54df5758099ee70572e86facfd4ffb973f3a2a7fc440714e06d3b4ce90b4"
+  },
+  "particles/tracers.respawn.u8": {
+    "remote": "ixi165-cfd-v2-baseline/particles/tracers.respawn.u8",
+    "bytes": 10000000,
+    "sha256": "0b4b56d4a3648aabd7b22730a8c1eb04088291ceac467eeab6d5bcc5f0b103b5"
+  },
+  "particles/tracers.json": {
+    "remote": "ixi165-cfd-v2-baseline/particles/tracers.json",
+    "bytes": 648,
+    "sha256": "d574cbd44d20d6fc127bb4769509a27ff68c53c8c0abaa4e3ad72ac2634e395c"
+  },
+  "surfaces/wall.glb": {
+    "remote": "ixi165-cfd-v2-baseline/surfaces/wall.glb",
+    "bytes": 11627996,
+    "sha256": "bc86a6a10a8b550552af84373995986c8eec5ba17b020b79d16fae937df4a5be"
+  },
+  "surfaces/wall.tawss.f32": {
+    "remote": "ixi165-cfd-v2-baseline/surfaces/wall.tawss.f32",
+    "bytes": 970728,
+    "sha256": "33f98f60bec33fac15406528c95febe5f5bd583cd660c0a27ccef4d6eb4fc8e4"
+  },
+  "surfaces/wall.osi.f32": {
+    "remote": "ixi165-cfd-v2-baseline/surfaces/wall.osi.f32",
+    "bytes": 970728,
+    "sha256": "96b5e4b510b4b4fb58d1ffdd8ae1ffede1e0bd25285aa22376833d6d2c3cc6cd"
+  },
+  "surfaces/wall.segment.f32": {
+    "remote": "ixi165-cfd-v2-baseline/surfaces/wall.segment.f32",
+    "bytes": 970728,
+    "sha256": "a480cdf99c7b3268dc7c8ff9f0bcc470248169d1e0f2e73e619ae69c26f12b0d"
+  },
+  "surfaces/wall.pressure.f32": {
+    "remote": "ixi165-cfd-v2-baseline/surfaces/wall.pressure.f32",
+    "bytes": 970728,
+    "sha256": "093d7d29871bce06dd04b0986f27971a5ec87c9c32d0f26bf76328e0bcfdb590"
+  },
+  "caps.json": {
+    "remote": "ixi165-cfd-v2-baseline/caps.json",
+    "bytes": 530226,
+    "sha256": "aed598a352358835fac1b8641cfe87104d28a7d76e62d2bdc49742ab7adf5afc"
+  },
+  "particles/tracers.f32": {
+    "remote": "ixi165-cfd-v2-baseline/particles/tracers.f32",
+    "bytes": 120000000,
+    "sha256": "bd453295ead7f8efa7214e8d42b1b0ce667825002e3dd1980e1a580d806392e8"
+  },
+  "particles/tracers.speed.f32": {
+    "remote": "ixi165-cfd-v2-baseline/particles/tracers.speed.f32",
+    "bytes": 40000000,
+    "sha256": "a9184284d4c1399454e3f877f082ebc39ac031c63e06af38405eb625a5f06cf4"
+  },
+  "surfaces/wall.wss.f32": {
+    "remote": "ixi165-cfd-v2-baseline/surfaces/wall.wss.f32",
+    "bytes": 97072800,
+    "sha256": "3b9495eaaff8f4d8c0f9ae6dbd4f3e10b7db5bbb847c670bd61e69f2d38d00b4"
+  }
+}

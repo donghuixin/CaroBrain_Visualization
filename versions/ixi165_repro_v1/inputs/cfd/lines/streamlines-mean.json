@@ -1,0 +1,15 @@
+{
+ "count": 2499,
+ "points": 2046077,
+ "space": "subject:ixi:IXI165",
+ "units": "mm",
+ "fields": {
+  "speed": {
+   "file": "streamlines-mean.speed.f32",
+   "units": "cm/s",
+   "per": "point"
+  }
+ },
+ "what": "cycle-mean velocity field",
+ "provenance": "simulated"
+}

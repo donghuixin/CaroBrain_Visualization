@@ -1,0 +1,62 @@
+{
+  "lines/streamlines.json": {
+    "remote": "ixi165-cfd-v2-baseline/lines/streamlines.json",
+    "bytes": 264,
+    "sha256": "573579984647bdc9a99347d9aae9d7109d5cb3a478acaa512aa448d63ef3abdc"
+  },
+  "lines/streamlines-mean.json": {
+    "remote": "ixi165-cfd-v2-baseline/lines/streamlines-mean.json",
+    "bytes": 265,
+    "sha256": "dc0f2bed1e3d9342981bbf4c027d82b830caf5a0dd272ab5d59d9217798e2848"
+  },
+  "volumes/velocity-mean.json": {
+    "remote": "ixi165-cfd-v2-baseline/volumes/velocity-mean.json",
+    "bytes": 546,
+    "sha256": "f3b49470367326efd658f9048b273180a62b4cb824a2f97ea2ff4114bf398b35"
+  },
+  "volumes/velocity.json": {
+    "remote": "ixi165-cfd-v2-baseline/volumes/velocity.json",
+    "bytes": 733,
+    "sha256": "c974ebf84eb93f9c413e993672a2ae20471ec53edb2ee97dcefcdfa100ce29a2"
+  },
+  "lines/streamlines.offsets.u32": {
+    "remote": "ixi165-cfd-v2-baseline/lines/streamlines.offsets.u32",
+    "bytes": 10000,
+    "sha256": "cc28b1b992f18e468191cb0ac99b7b5764699cd4a0d4abe9b6885e1e87ff364b"
+  },
+  "lines/streamlines.speed.f32": {
+    "remote": "ixi165-cfd-v2-baseline/lines/streamlines.speed.f32",
+    "bytes": 8150940,
+    "sha256": "a0a1a16a88f283d39df3e3dadb4c362db252a0f1889e8e4f9a04e970a516895d"
+  },
+  "lines/streamlines-mean.speed.f32": {
+    "remote": "ixi165-cfd-v2-baseline/lines/streamlines-mean.speed.f32",
+    "bytes": 8184308,
+    "sha256": "e82c6576098885139ad099af396b030b27643a314c01ad7d82099f69b3a89c3e"
+  },
+  "lines/streamlines-mean.offsets.u32": {
+    "remote": "ixi165-cfd-v2-baseline/lines/streamlines-mean.offsets.u32",
+    "bytes": 10000,
+    "sha256": "6a911ae5fe2098357a01451865f4d0a05037575b3ecef4e0f83a9a7d30a5cff2"
+  },
+  "volumes/velocity-mean.raw": {
+    "remote": "ixi165-cfd-v2-baseline/volumes/velocity-mean.raw",
+    "bytes": 15148560,
+    "sha256": "1d01683c1715b7c38fbd78832f5b5e74032dea2c3276afeb83f6e62ba161ee7f"
+  },
+  "volumes/velocity.raw": {
+    "remote": "ixi165-cfd-v2-baseline/volumes/velocity.raw",
+    "bytes": 151485600,
+    "sha256": "4a0f5e223ba7d913dc02bfcfc2fa9c858868ef2c9dff82fc449c718fb93a08b2"
+  },
+  "lines/streamlines.positions.f32": {
+    "remote": "ixi165-cfd-v2-baseline/lines/streamlines.positions.f32",
+    "bytes": 24452820,
+    "sha256": "c17c8871cbc45aee439a36f94f6ce1f5f1193613fb52ec533e1592c8b82370f5"
+  },
+  "lines/streamlines-mean.positions.f32": {
+    "remote": "ixi165-cfd-v2-baseline/lines/streamlines-mean.positions.f32",
+    "bytes": 24552924,
+    "sha256": "a3fb939cf6126c54bd24b3298ee1d31cbd90cb4f68ebee9fa73319c93c514626"
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "count": 2499,
+ "points": 2037735,
+ "space": "subject:ixi:IXI165",
+ "units": "mm",
+ "fields": {
+  "speed": {
+   "file": "streamlines.speed.f32",
+   "units": "cm/s",
+   "per": "point"
+  }
+ },
+ "time_s": 0.25,
+ "what": "peak systole",
+ "provenance": "simulated"
+}

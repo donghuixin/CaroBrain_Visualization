@@ -1,7 +1,7 @@
-MediaPipe Tasks Vision (@mediapipe/tasks-vision 0.10.14) and the BlazeFace short-range face detection model
+MediaPipe Tasks Vision (@mediapipe/tasks-vision 0.10.14), the BlazeFace short-range face detection model and the Face Landmarker model bundle
 Copyright The MediaPipe Authors. Licensed under the Apache License, Version 2.0.
 https://www.apache.org/licenses/LICENSE-2.0
-Files: rppg/vendor/mediapipe/, rppg/models/blaze_face_short_range.tflite
+Files: rppg/vendor/mediapipe/, rppg/models/blaze_face_short_range.tflite, rppg/models/face_landmarker.task
 
 onnxruntime-web 1.22.0, Copyright Microsoft Corporation, MIT License. Files: rppg/vendor/ort/
 qrcode-generator 1.4.4, Copyright Kazuhiko Arase, MIT License. Files: rppg/vendor/qrcode.js

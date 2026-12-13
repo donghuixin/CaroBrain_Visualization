@@ -1,5 +1,6 @@
 import * as T from 'three';
-import {createAtlas,bendGLSL} from './head.js';
+// the ?v= number must match the one in index.html; raise both when viewer.js, head.js or style.css change (see README)
+import {createAtlas,bendGLSL} from './head.js?v=5';
 import {OrbitControls} from './OrbitControls.js';
 const $=id=>document.getElementById(id), $$=s=>Array.from(document.querySelectorAll(s));
 const V=(...a)=>new T.Vector3(...a);
@@ -197,7 +198,7 @@ function streaks(points,offsets,sim,layer=null){
 }
 
 async function init(){
- const [config,b,tracks,flow,head]=await Promise.all([fetchOk('./scene.json').then(r=>r.json()),read('brain'),read('traces'),read('flow'),read('atlas')]);
+ const [config,b,tracks,flow,head,parts]=await Promise.all([fetchOk('./scene.json').then(r=>r.json()),read('brain'),read('traces'),read('flow'),read('atlas'),read('vessels')]);
  document.querySelector('#info .eyebrow').textContent='CAROBRAIN  /  '+config.id.toUpperCase();
  const renderer=new T.WebGLRenderer({canvas:$('view'),antialias:true,alpha:true,powerPreference:'high-performance'});
  renderer.autoClear=false;
@@ -233,7 +234,7 @@ async function init(){
  const atlas=createAtlas(head,uniforms,streaks,id=>{
    if(!isHead())return;
    stopCamera();state.site=id;$('site').value=id;atlas.select(id);sync();
- });
+ },parts);
  const defaultView=Math.max(0,presets.findIndex(p=>p.slug===config.defaultView));
  const address=()=>{const n=presets.findIndex(p=>p.slug===location.hash.slice(1));return n<0?defaultView:n};
  const tags=tracks.meta.markers, svgNS='http://www.w3.org/2000/svg';
@@ -425,7 +426,7 @@ async function init(){
  }
  function styleRange(e){e.style.setProperty('--fill',((+e.value-e.min)/(e.max-e.min)*100)+'%')}
  const model=tracks.meta.model,N=model.n;
- const sites={5:'左颈总动脉',10:'左颈外动脉',11:'左颈内动脉',12:'右颈内动脉',17:'左椎动脉',18:'左颈内动脉 · 颅内段',22:'基底动脉',23:'左大脑中动脉',24:'右大脑中动脉',25:'左大脑前动脉',26:'右大脑前动脉',32:'左大脑后动脉',33:'右大脑后动脉'};
+ const sites={5:'左颈总动脉',6:'右颈总动脉',10:'左颈外动脉',11:'左颈内动脉',12:'右颈内动脉',13:'右颈外动脉',14:'右椎动脉',17:'左椎动脉',18:'左颈内动脉 · 颅内段',21:'右颈内动脉 · 颅内段',22:'基底动脉',23:'左大脑中动脉',24:'右大脑中动脉',25:'左大脑前动脉',26:'右大脑前动脉',32:'左大脑后动脉',33:'右大脑后动脉'};
  for(const [k,label] of Object.entries(sites))$('site').add(new Option(label,k));
  const locator=probe.clone();locator.renderOrder=8;neuro.add(locator);
  const locations={11:[-13,-32,-22],12:[5,-32,-22],22:[-1,-35,-6],23:[-27,-22,-22],24:[18,-21,-28],25:[-10,-19,-23],26:[4,-17,-23],32:[-14,-22,-1],33:[9,-22,-2]};
@@ -618,7 +619,9 @@ async function init(){
  $$('input,select').forEach(e=>e.oninput=e.id==='probe'?measure:sync);
  $('clock').oninput=()=>requestPhase(Number($('clock').value)/1000);
  // choosing a vessel to label also moves the cycle panel to that vessel's segment of the 1D model
- $('vessel').oninput=()=>{atlas.sync();state.site=atlas.sites()[0];$('site').value=state.site;atlas.select(state.site);sync()};
+ for(const id of ['vessel','vesselR'])$(id).oninput=()=>{
+  atlas.sync();state.site=atlas.sitesOf(+$(id).value)[0]??atlas.sites()[0];$('site').value=state.site;atlas.select(state.site);sync();
+ };
  $('site').oninput=()=>{state.site=Number($('site').value);if(isHead()){atlas.select(state.site);sync()}else{moveLocator();timeSeries()}};
  $('play').onclick=()=>{state.playing=!state.playing;sync()};
  $('home').onclick=()=>{

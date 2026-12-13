@@ -61,4 +61,4 @@ body:not(.atlas) .atlasOnly,body.atlas .brain,body.cf #views,.clean #landmarks,.
 #level .sum{transform:translate(-50%,-50%);padding:3px 11px;border-radius:20px;color:#bff5d6;background:#0a1420d9;box-shadow:inset 0 0 0 1px #4fd08a66;font-variant-numeric:tabular-nums}
 @media(max-width:800px){#level span{font-size:10px}}
 /* vessel chooser in the display panel */
-#vessel{flex:none;width:128px;margin-left:auto;text-overflow:ellipsis}label:has(#vessel) span{flex:none;white-space:nowrap}
+select.vesselPick{flex:none;width:128px;margin-left:auto;text-overflow:ellipsis}label:has(.vesselPick) span{flex:none;white-space:nowrap}

@@ -4,39 +4,9 @@ import * as T from 'three';
 const $=id=>document.getElementById(id),V=(...args)=>new T.Vector3(...args);
 const segments={5:['cca','颈总动脉',.46],11:['ica','颈内动脉',.54],10:['eca','颈外动脉',.36]};
 const layerNames=['cortex','skeleton','muscles','organs','blue','red'];
-// Vessels that can be chosen for pulsation and a label. sites: segments of the 1D model shown in the cycle panel.
-// The atlas merges all head arteries into one mesh, but each named BodyParts3D part is still a separate connected
-// piece of it. seeds are one vertex of each piece that belongs to the vessel; anchor is where the label points.
-// The left internal carotid, M1 and A1 are part of the fused left carotid mesh and are split by position (carotidPart).
-// The pieces were identified from their course (see rppg/README.md), not from part names, which the atlas file lacks.
-export const vessels=[
- {id:1,name:'颈动脉 · 颈段',sites:[5,11,10]},
- {id:2,name:'左椎动脉',sites:[17],anchor:[19.16,38.4,-14.36],seeds:[[18.87,-4.87,-15.24]]},
- {id:3,name:'基底动脉',sites:[22],anchor:[-.28,109.12,5.78],seeds:[[-.28,122.11,7.44]]},
- {id:4,name:'左颈内动脉 · 颅内段',sites:[18],anchor:[15.26,100.62,13.05]},
- {id:5,name:'左大脑中动脉',sites:[23],anchor:[27.99,131.01,23.96],seeds:[[47.01,147.22,19.88],[50.84,145.9,22.83],[57.92,167.86,28.56],[50.74,146.38,18.06],[55.89,145.15,14.45],[54.76,153.38,-1.22],[58.36,137.4,23.91]]},
- {id:6,name:'左大脑前动脉',sites:[25],anchor:[5.32,134.55,31.7],seeds:[[2.83,180.1,45.83],[3.1,159.19,40.49]]},
- {id:7,name:'左大脑后动脉',sites:[32],anchor:[14.91,123.81,-8.55],seeds:[[5.24,125.65,9.27],[2.5,136.05,-75.6]]}];
-// Left carotid mesh: neck vessels below the skull base (the external carotid ends lateral to the internal one), then the
-// internal carotid up to its end at about (11, 126, 22), where M1 leaves laterally and A1 forwards, medially and upwards.
-const carotidPart=(x,y,z)=>y<=75||y<92&&x>34?1:y>118&&x>14.5?5:y>118&&(z>25.5||y>129.5)?6:4;
-// Vessel id of every vertex of the merged artery mesh: connected pieces (union-find over the triangles) that contain a seed.
-function arteryParts(coords,index){
- const count=coords.length/3,parent=Int32Array.from({length:count},(_,i)=>i),out=new Float32Array(count);
- const find=i=>{while(parent[i]!==i)i=parent[i]=parent[parent[i]];return i};
- for(let i=0;i<index.length;i+=3){
-   const a=find(index[i]);
-   parent[find(index[i+1])]=a;parent[find(index[i+2])]=a;
- }
- const owner=new Map();
- for(const {id,seeds=[]} of vessels)for(const [x,y,z] of seeds){
-   let best=0,near=Infinity;
-   for(let i=0;i<count;i++){const d=(coords[3*i]-x)**2+(coords[3*i+1]-y)**2+(coords[3*i+2]-z)**2;if(d<near){near=d;best=i}}
-   if(near<1)owner.set(find(best),id);else console.warn('atlas vessel piece not found',id,[x,y,z]);
- }
- for(let i=0;i<count;i++)out[i]=owner.get(find(i))||0;
- return out;
-}
+// Vessels that can be chosen for pulsation, particles and a label come from data/vessels.{json,bin}, written by
+// tools/atlas_vessels.py: a vessel id for every vertex of the layers "arteries" and "carotid" (0 = not selectable,
+// 1-7 left, 11-17 right, 3 basilar), and for each vessel its name, 1D-model segments, label anchor and centrelines.
 // Neck bending. The head turns by (bendAxis, bendAngle) relative to the trunk. The cervical column between the base of C7
 // and the skull base takes that turn evenly along its length, so it bends as an arc of constant curvature and keeps its
 // length; everything above the skull base follows rigidly and everything below C7 stays where it is.
@@ -58,19 +28,19 @@ vec3 bend(vec3 p,out float a){
   vec3 base=vec3(${SPINE[0].toFixed(1)},low,${SPINE[1].toFixed(1)});
   return base+along*(u*len)+arc+bendTurn(p-base-up*(u*len),a);
 }`;
-// Pulsation of a chosen vessel other than the neck carotid, in mm of radius per unit of pulse. The neck carotid has its
-// own displacement field (shift); the thin atlas vessels move along their normals. This is a display effect, not a measured strain.
+// Pulsation of a chosen vessel other than the left neck carotid, in mm of radius per unit of pulse. The left neck carotid
+// has its own displacement field (shift); the other atlas vessels move along their normals. This is a display effect, not a measured strain.
 const SWELL=.07;
 const vert=`
 attribute vec3 shift;
 attribute float vessel;
 varying vec3 N,P;
 varying float lateral,picked;
-uniform float pulse,chosen;
+uniform float pulse;uniform vec2 chosen; // chosen: vessel ids picked on the left and on the right
 ${bendGLSL}
 void main(){
-  picked=step(.5,vessel)*step(abs(vessel-chosen),.5);
-  P=position+picked*pulse*(shift+normal*(vessel>1.5?${SWELL}:0.));
+  picked=step(.5,vessel)*max(step(abs(vessel-chosen.x),.5),step(abs(vessel-chosen.y),.5));
+  P=position+picked*pulse*(shift+normal*(abs(vessel-1.)>.5?${SWELL}:0.));
   float turn;
   vec3 W=bend((modelMatrix*vec4(P,1.)).xyz,turn);
   N=normalize(mat3(viewMatrix)*bendTurn(mat3(modelMatrix)*normal,turn));
@@ -119,7 +89,7 @@ void main(){
  #endif
  gl_FragColor=vec4(col,clamp(opacity,0.,1.));
 }`;
-function decode(data,name){
+function decode(data,name,parts){
  const {verts,triangles}=data.meta.layers[name];
  const unpack=(a,n)=>new Uint16Array(a.buffer,a.byteOffset,n);
  const coords=Float32Array.from(unpack(data[name],verts*3),v=>v*data.meta.scale+data.meta.bias);
@@ -129,19 +99,19 @@ function decode(data,name){
  geo.setAttribute('shift',new T.BufferAttribute(name==='carotid'?data.morph:new Float32Array(coords.length),3));
  const index=verts<65536?unpack(faces,triangles*3):faces;
  geo.setIndex(new T.BufferAttribute(index,1));
- const part=name==='arteries'?arteryParts(coords,index):new Float32Array(verts);
- if(name==='carotid')for(let i=0;i<verts;i++)part[i]=carotidPart(coords[3*i],coords[3*i+1],coords[3*i+2]);
- geo.setAttribute('vessel',new T.BufferAttribute(part,1));
+ geo.setAttribute('vessel',new T.BufferAttribute(parts[name]?.length===verts?parts[name]:new Float32Array(verts),1));
  geo.computeVertexNormals();
  return geo;
 }
-export function createAtlas(data,uniforms,streaks,choose){
- const displacement={value:0},chosenId={value:1};
+export function createAtlas(data,uniforms,streaks,choose,parts){
+ // an older cached viewer.js does not pass the vessel data: keep the neck carotid working until the page reloads
+ parts??={meta:{vessels:[{id:1,name:'左颈动脉 · 颈段',side:'left',sites:[5,11,10],anchor:null,lines:[]}]},lines:new Float32Array(0)};
+ const displacement={value:0},chosenId={value:new T.Vector2(1,0)},vessels=parts.meta.vessels;
  const groups=[],controls=[],selectable=[];
  function layer(name,parts) {
    const scene=new T.Scene(),rows=[];
    for(const [id,kind,tint,factor=1] of parts){
-     const geo=decode(data,id);
+     const geo=decode(data,id,parts);
      const mat=new T.ShaderMaterial({uniforms:{cut:uniforms.cut,bendAxis:uniforms.bendAxis,bendAngle:uniforms.bendAngle,facing:uniforms.facing,tint:{value:V(...tint)},alpha:{value:1},
        pulse:displacement,chosen:chosenId},defines:{KIND:kind},
        vertexShader:vert,fragmentShader:frag,transparent:true,side:T.DoubleSide,depthWrite:true});
@@ -180,6 +150,28 @@ export function createAtlas(data,uniforms,streaks,choose){
  }
  const streams=streaks(points,breaks,false,{cervical:true,lineFocus:new Float32Array(zones.length).fill(1),lineZone:zones});
  blood.add(streams);
+ // Particle lines of every other selectable vessel, along its traced centrelines and paced by the flow of its segment of
+ // the 1D model. Only the chosen vessels show theirs. The centrelines are resampled to 0.8 mm so the dots are evenly spaced.
+ const flows=new Map([[1,streams]]);
+ for(const {id,sites,lines} of vessels){
+   if(!lines.length)continue;
+   const pts=[],zone=[],ends=[0],L=parts.lines,at=V(),from=V(),to=V();
+   for(const [start,count] of lines){
+     let length=0;
+     for(let i=0;i<count-1;i++){
+       const a=4*(start+i),b=a+4;from.fromArray(L,a);to.fromArray(L,b);
+       const span=from.distanceTo(to),steps=Math.max(1,Math.round(span/.8));
+       for(let k=i?1:0;k<=steps;k++){
+         at.lerpVectors(from,to,k/steps);
+         pts.push(at.x,at.y,at.z,T.MathUtils.lerp(L[a+3],L[b+3],k/steps),length+span*k/steps);zone.push(sites[0]);
+       }
+       length+=span;
+     }
+     ends.push(zone.length);
+   }
+   const group=streaks(pts,ends,false,{cervical:true,lineFocus:new Float32Array(zone.length).fill(1),lineZone:zone});
+   group.visible=false;blood.add(group);flows.set(id,group);
+ }
  const halo=new T.Group();blood.add(halo);
  for(const [scale,width,opacity] of [[1,.028,1],[1.18,.009,.58]]){
    const ring=new T.Mesh(new T.TorusGeometry(scale,width,8,96),
@@ -194,14 +186,28 @@ export function createAtlas(data,uniforms,streaks,choose){
    svg.append(line,dot);annotations.append(btn);btn.onclick=()=>choose(+site);
    controls.push({site:+site,btn,line,dot});
  }
- // one more label for a chosen vessel outside the neck carotid
- const single={btn:document.createElement('span'),line:document.createElementNS(ns,'path'),dot:document.createElementNS(ns,'circle')};
- single.btn.className='tag chosen';single.dot.setAttribute('r','3.4');single.dot.setAttribute('fill','#ffce77');
- svg.append(single.line,single.dot);annotations.append(single.btn);
- for(const {id,name} of vessels)$('vessel').add(new Option(name,id));
- $('vessel').value=1;
- let current=5,fraction=.46,zoom=4,gain=5,showLabels=true,chosen=1;
- const sites=()=>(vessels.find(v=>v.id===chosen)||vessels[0]).sites;
+ // one label each for a vessel chosen on the left (other than the neck carotid, which has the three above) and on the right
+ const singles=[0,1].map(()=>{
+   const one={btn:document.createElement('span'),line:document.createElementNS(ns,'path'),dot:document.createElementNS(ns,'circle')};
+   one.btn.className='tag chosen';one.dot.setAttribute('r','3.4');one.dot.setAttribute('fill','#ffce77');
+   svg.append(one.line,one.dot);annotations.append(one.btn);
+   return one;
+ });
+ // Two choosers, one per side. The page has the left one (#vessel); the right one is made here next to it.
+ const pickLeft=$('vessel'),leftRow=pickLeft.closest('label'),rightRow=leftRow.cloneNode(true),pickRight=rightRow.querySelector('select');
+ leftRow.querySelector('span').textContent='左侧血管';rightRow.querySelector('span').textContent='右侧血管';
+ pickRight.id='vesselR';pickRight.setAttribute('aria-label','选择右侧搏动并标注的血管');leftRow.after(rightRow);
+ for(const pick of [pickLeft,pickRight]){pick.replaceChildren(new Option('不标注',0));pick.classList.add('vesselPick')}
+ for(const {id,name,side} of vessels){
+   if(side!=='right')pickLeft.add(new Option(name,id));
+   if(side!=='left')pickRight.add(new Option(name,id));
+ }
+ pickLeft.value=1;pickRight.value=0;
+ let current=5,fraction=.46,zoom=4,gain=5,showLabels=true,left=1,right=0;
+ const vessel=id=>vessels.find(v=>v.id===id);
+ // segments of the 1D model that the cycle panel offers: those of the chosen vessels
+ const sitesOf=id=>vessel(id)?.sites||[];
+ const sites=()=>{const list=[...new Set([...sitesOf(left),...sitesOf(right)])];return list.length?list:sitesOf(1)};
  // Same deformation as bendGLSL, for points placed from JavaScript (labels, measuring ring, level markers).
  const UP=V(0,1,0),BASE=V(SPINE[0],NECK[0],SPINE[1]),LENGTH=NECK[1]-NECK[0];
  function bent(p){
@@ -284,7 +290,7 @@ export function createAtlas(data,uniforms,streaks,choose){
  function reset(index,config){
    zoom=index;
    layerNames.forEach((key,i)=>$(key).value=config.layers[i]);
-   $('vessel').value=chosen=chosenId.value=1;
+   pickLeft.value=left=1;pickRight.value=right=0;chosenId.value.set(1,0);
    select(5);
  }
  function sync(){
@@ -296,34 +302,41 @@ export function createAtlas(data,uniforms,streaks,choose){
    }
    fraction=+$('station').value/100;
    gain=+$('gain').value;
-   streams.visible=$('particles').checked&&+$('red').value>0;
-   chosen=chosenId.value=+$('vessel').value;
-   showLabels=chosen>0&&+$('red').value>0;
-   $('station').disabled=chosen!==1;
+   left=+pickLeft.value;right=+pickRight.value;chosenId.value.set(left,right);
+   const seen=+$('red').value>0;
+   for(const [id,group] of flows)group.visible=$('particles').checked&&seen&&(id===left||id===right);
+   showLabels=(left>0||right>0)&&seen;
+   $('station').disabled=left!==1;
    annotations.hidden=!showLabels;
  }
  function project(camera){
    if(!showLabels)return;
    const w=innerWidth,h=innerHeight,small=w<=800;
    const centerX=w/2;
-   const neck=chosen===1,one=neck?null:vessels.find(v=>v.id===chosen);
-   single.btn.hidden=!one;single.line.style.display=single.dot.style.display=one?'':'none';
-   if(one){
-     const origin=V(...one.anchor),v=bent(origin).project(camera),x=(1+v.x)*w*.5,y=(1-v.y)*h*.5;
-     const hide=origin.y>uniforms.cut.value||Math.abs(v.x)>.94||y<(small?139:110)||y>h-65;
-     single.btn.hidden=hide;single.line.style.display=single.dot.style.display=hide?'none':'';
-     const side=x>=screenMiddle(camera,w)?1:-1,title=one.name+(gain>1?' · '+gain+'×':'');
-     if(single.btn.textContent!==title)single.btn.textContent=title;
+   const neck=left===1,middle=screenMiddle(camera,w);
+   [left===1?0:left,right].forEach((id,k)=>{
+     const one=singles[k],item=vessel(id);
+     let hide=!item||(k===1&&id===left);          // the basilar artery can be chosen on both sides: one label is enough
+     let x,y;
+     if(!hide){
+       const origin=V(...item.anchor),v=bent(origin).project(camera);x=(1+v.x)*w*.5;y=(1-v.y)*h*.5;
+       hide=origin.y>uniforms.cut.value||Math.abs(v.x)>.94||y<(small?139:110)||y>h-65;
+     }
+     one.btn.hidden=hide;one.line.style.display=one.dot.style.display=hide?'none':'';
+     if(hide)return;
+     // to the side of the picture the vessel is on; a midline vessel takes a fixed side per chooser
+     const side=Math.abs(x-middle)<6?(k?-1:1):x>=middle?1:-1,title=item.name+(gain>1?' · '+gain+'×':'');
+     if(one.btn.textContent!==title)one.btn.textContent=title;
      const ex=T.MathUtils.clamp(centerX+side*Math.min(w*(small?.33:.207),zoom===4?218:260),small?61:Math.min(w*.36,309),small?w-61:w-Math.min(w*.36,336));
      const ey=T.MathUtils.clamp(y-44,small?178:139,h-(small?161:128));
-     single.btn.style.left=ex+'px';single.btn.style.top=ey+'px';
-     single.line.setAttribute('d','M'+x+' '+y+' L'+(ex-side*52)+' '+ey+' L'+ex+' '+ey);
-     single.dot.setAttribute('cx',x);single.dot.setAttribute('cy',y);
-   }
+     one.btn.style.left=ex+'px';one.btn.style.top=ey+'px';
+     one.line.setAttribute('d','M'+x+' '+y+' L'+(ex-side*52)+' '+ey+' L'+ex+' '+ey);
+     one.dot.setAttribute('cx',x);one.dot.setAttribute('cy',y);
+   });
    if(!neck){for(const {btn,line,dot} of controls){btn.hidden=true;line.style.display=dot.style.display='none'}return}
    const f=id=>current===id?fraction:zoom===6?({5:.71,10:.24,11:.32})[id]:segments[id][2];
    const nearRight=bent(point(11,f(11)).pos).project(camera).x>=bent(point(10,f(10)).pos).project(camera).x;
-   const right=nearRight?11:10;
+   const rightSite=nearRight?11:10;
    for(const {site,btn,line,dot} of controls){
      const origin=point(site,f(site)).pos;
      const v=bent(origin).project(camera);
@@ -331,7 +344,7 @@ export function createAtlas(data,uniforms,streaks,choose){
      const hide=origin.y>uniforms.cut.value||Math.abs(v.x)>.94||y<(small?139:110)||y>h-65;
      btn.hidden=hide;line.style.display=dot.style.display=hide?'none':'';
      if(hide)continue;
-     const side=site===5?(x>centerX?1:-1):site===right?1:-1;
+     const side=site===5?(x>centerX?1:-1):site===rightSite?1:-1;
      const title=segments[site][1]+(site===current&&gain>1?' · '+gain+'×':'');
      if(btn.textContent!==title)btn.textContent=title;
      const reach=Math.min(w*(small?.33:.207),zoom===4?218:260);
@@ -355,16 +368,16 @@ export function createAtlas(data,uniforms,streaks,choose){
    const centre=bent(pos);
    halo.position.copy(centre);halo.quaternion.setFromUnitVectors(V(0,0,1),bent(pos.clone().add(axis)).sub(centre).normalize());
    halo.scale.setScalar((r+.62)*(1+.08*phase*gain*damp));
-   halo.visible=showLabels&&chosen===1&&pos.y<=uniforms.cut.value;
-   // the measuring ring and its diameter belong to the neck carotid centrelines only
-   $('atlasD').textContent=chosen===1?diameter.toFixed(2)+' mm':'—';
-   $('atlasAt').textContent=chosen===1?distance.toFixed(1)+' mm':'—';
-   $('atlasDelta').textContent=chosen===1?'+'+(8*phase*damp).toFixed(1)+'%':'—';
+   halo.visible=showLabels&&left===1&&pos.y<=uniforms.cut.value;
+   // the measuring ring and its diameter belong to the left neck carotid centrelines only
+   $('atlasD').textContent=left===1?diameter.toFixed(2)+' mm':'—';
+   $('atlasAt').textContent=left===1?distance.toFixed(1)+' mm':'—';
+   $('atlasDelta').textContent=left===1?'+'+(8*phase*damp).toFixed(1)+'%':'—';
    for(const {scene} of groups)if(scene.visible){
      renderer.clearDepth();renderer.render(scene,camera);
    }
    renderer.clearDepth();renderer.render(blood,camera);
    project(camera);drawLevel(camera);
  }
- return {sync,reset,render,select,selectable,pose,sites};
+ return {sync,reset,render,select,selectable,pose,sites,sitesOf};
 }

@@ -366,7 +366,8 @@ async function init(){
     v.hidden=section(i)!==section(j)||j===3;
     v.classList.toggle('active',i===j);v.setAttribute('aria-pressed',String(i===j))
   });
-  $('case').textContent=isHead()?'Z-ANATOMY  /  ATLAS':isCF()?'K012  /  LEFT  ·  CFD':'IXI165  /  3T  ·  MRA';
+  // data source label, hidden for now (its element is commented out in index.html)
+  // $('case').textContent=isHead()?'Z-ANATOMY  /  ATLAS':isCF()?'K012  /  LEFT  ·  CFD':'IXI165  /  3T  ·  MRA';
   $('title').textContent=isCF()?'颈动脉分叉':presets[i].title;
   $('detail').textContent=isHead()?'双侧图谱 · 左颈动脉搏动':isCF()?'K012 左侧 · 局部流场':'T1 脑组织  +  TOF 血管造影';
   if(isHead())atlas.reset(i,presets[i]);

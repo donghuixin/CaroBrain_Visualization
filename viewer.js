@@ -1,5 +1,5 @@
 import * as T from 'three';
-import {createAtlas} from './head.js';
+import {createAtlas,bendGLSL} from './head.js';
 import {OrbitControls} from './OrbitControls.js';
 const $=id=>document.getElementById(id), $$=s=>Array.from(document.querySelectorAll(s));
 const V=(...a)=>new T.Vector3(...a);
@@ -12,7 +12,7 @@ async function read(name){
  for(const [key,[off,count,kind]] of Object.entries(meta.fields))data[key]=new (kind==='float32'?Float32Array:Uint32Array)(raw,off,count);
  return data;
 }
-const uniforms={intensity:{value:1},transit:{value:new Float32Array(34)},cycle:{value:0},mixField:{value:1},expand:{value:0},focus:{value:0},paintFlow:{value:1},drive:{value:new Float32Array(34)},time:{value:0},cut:{value:1e3},fade:{value:1},density:{value:.78},tissue:{value:.49},wall:{value:.36},tone:{value:0},artery:{value:1},range:{value:new T.Vector2(0,1)}};
+const uniforms={intensity:{value:1},transit:{value:new Float32Array(34)},cycle:{value:0},mixField:{value:1},expand:{value:0},focus:{value:0},paintFlow:{value:1},drive:{value:new Float32Array(34)},time:{value:0},cut:{value:1e3},fade:{value:1},density:{value:.78},tissue:{value:.49},wall:{value:.36},tone:{value:0},artery:{value:1},range:{value:new T.Vector2(0,1)},bendAxis:{value:new T.Vector3(0,0,1)},bendAngle:{value:0},facing:{value:1}};
 const palette=`
 vec3 heat(float t){
  t=clamp(t,0.,1.)*4.;
@@ -137,7 +137,7 @@ function streaks(points,offsets,sim,layer=null){
   geo.setAttribute('params',new T.Float32BufferAttribute(dots?pointAttrs:attrib,4));
   const mat=new T.ShaderMaterial({uniforms,transparent:true,depthTest:false,depthWrite:false,blending:T.AdditiveBlending,
    defines:{ISCFD:Number(sim),DOTS:dots?1:0,ISNECK:layer?.cervical?1:0},
-   vertexShader:envelope+`attribute vec4 params;attribute vec2 region;varying vec4 D; varying float depth,weight,boost;uniform float time,cycle,focus,drive[34],transit[34];
+   vertexShader:envelope+(layer?.cervical?bendGLSL:'')+`attribute vec4 params;attribute vec2 region;varying vec4 D; varying float depth,weight,boost;uniform float time,cycle,focus,drive[34],transit[34];
     void main(){D=params;
     #if ISCFD==2
      D.x-=cycle;
@@ -146,7 +146,12 @@ function streaks(points,offsets,sim,layer=null){
     #else
      D.x-=time*params.y;
     #endif
-    boost=drive[int(region.y+.5)];weight=mix(1.,window3d(position),focus);depth=position.y;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);
+    boost=drive[int(region.y+.5)];weight=mix(1.,window3d(position),focus);depth=position.y;
+    #if ISNECK==1
+     float turn;gl_Position=projectionMatrix*modelViewMatrix*vec4(bend(position,turn),1.);
+    #else
+     gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);
+    #endif
     gl_PointSize=1.7+min(2.6,params.z*2.4);}`,
    fragmentShader:palette+`
     varying vec4 D;varying float depth,weight,boost;uniform float cut,density,tone,intensity;
@@ -296,32 +301,54 @@ async function init(){
   if(spin)spinTimer=setTimeout(()=>{if(spin&&!following){ctl.autoRotate=true;$('rotate').classList.add('active')}},delay);
  }
  // Mirror following: while rppg/embed.js reports a locked head pose (window.caroPose.q, rotation relative to the pose held
- // during locking, already flipped left to right), the camera circles the model so that the model appears to turn with the
- // visitor's head. The neutral pose looks at the model from the front. Without a pose the usual slow rotation returns.
+ // during locking, already flipped left to right), the model moves with the visitor's head. Without a pose the usual slow
+ // rotation returns.
+ // Brain view: the brain is rigid, so the camera circles it and only the direction of motion is mirrored.
+ // Head and neck view: the camera goes to the front and stays there with the trunk; the picture is mirrored left to right
+ // like a real mirror (the visitor's left side is on the left), and the neck bends to carry the head (head.js, bendGLSL).
  // Scene axes as [left, superior, anterior]: the atlas is X left, Y up, Z front; the IXI brain is X right, Y up, Z back.
  const front={head:new T.Quaternion(),brain:new T.Quaternion().setFromRotationMatrix(new T.Matrix4().makeBasis(V(-1,0,0),V(0,1,0),V(0,0,-1)))};
- const poseQ=new T.Quaternion(),easedQ=new T.Quaternion();
- let following=false,blend=0;
+ const poseQ=new T.Quaternion(),easedQ=new T.Quaternion(),viewQ=new T.Quaternion(),ease=k=>k*k*(3-2*k);
+ let following=false,blend=0,flex=0;
+ // Mirror the rendered picture left to right. OrbitControls and frame() rebuild the projection, so this is checked every frame.
+ function mirrorPicture(on){
+  const e=camera.projectionMatrix.elements;
+  if(e[0]<0!==on){e[0]*=-1;e[4]*=-1;e[8]*=-1;e[12]*=-1;camera.projectionMatrixInverse.copy(camera.projectionMatrix).invert()}
+  uniforms.facing.value=on?-1:1;
+ }
+ function release(){blend=flex=0;mirrorPicture(false);atlas.pose(null)}
  function follow(dt){
-  const pose=globalThis.caroPose,on=!!pose&&!isCF();
+  const pose=globalThis.caroPose,on=!!pose&&!isCF(),head=isHead();
   if(on!==following){
    following=on;ctl.enableRotate=!on;
    if(on){clearTimeout(spinTimer);ctl.autoRotate=false;$('rotate').classList.remove('active')}else resumeOrbit(1500);
   }
   if(on){
-   // camera orientation that shows the model turned by the head rotation: front view times the inverse rotation
-   poseQ.set(-pose.q[0],-pose.q[1],-pose.q[2],pose.q[3]).premultiply(front[section(state.view)]);
+   poseQ.fromArray(pose.q);
    if(blend===0)easedQ.copy(poseQ);
    // small differences are mostly landmark jitter and are smoothed more than large, deliberate movements
    const tau=T.MathUtils.lerp(.16,.05,T.MathUtils.smoothstep(easedQ.angleTo(poseQ),.02,.2));
    easedQ.slerp(poseQ,1-Math.exp(-dt/tau));
   }
-  blend=T.MathUtils.clamp(blend+dt/(on?.9:.6)*(on?1:-1),0,1);
+  if(head){
+   // In order: camera to the front, mirror the picture there (the model is nearly symmetric from the front), then let the
+   // neck bend. Leaving runs the same steps backwards.
+   if(on){blend=Math.min(1,blend+dt/.9);if(blend===1)flex=Math.min(1,flex+dt/.4)}
+   else{flex=Math.max(0,flex-dt/.3);if(flex===0)blend=Math.max(0,blend-dt/.6)}
+   mirrorPicture(flex>0||on&&blend===1);
+   // the reported rotation is flipped for an unmirrored picture; with the picture itself mirrored the model takes the true one
+   atlas.pose(flex>0?viewQ.set(easedQ.x,-easedQ.y,-easedQ.z,easedQ.w):null,ease(flex));
+  }else{
+   flex=0;mirrorPicture(false);atlas.pose(null);
+   blend=T.MathUtils.clamp(blend+dt/(on?.9:.6)*(on?1:-1),0,1);
+  }
   if(blend===0)return;
-  // OrbitControls has just set an upright camera on the current viewing direction. Blend from it to the mirror pose,
+  // OrbitControls has just set an upright camera on the current viewing direction. Blend from it to the followed view,
   // and put the camera back on its own axis so the controls keep a consistent direction for zoom and for the handover.
+  // Brain: front view times the inverse head rotation, which shows the model turned by that rotation.
+  if(head)viewQ.copy(front.head);else viewQ.copy(easedQ).conjugate().premultiply(front.brain);
   const distance=camera.position.distanceTo(ctl.target)||420;
-  camera.quaternion.slerp(easedQ,blend*blend*(3-2*blend));
+  camera.quaternion.slerp(viewQ,ease(blend));
   camera.position.set(0,0,distance).applyQuaternion(camera.quaternion).add(ctl.target);
  }
  function stopOrbit(){ctl.autoRotate=false;$('rotate').classList.remove('active');resumeOrbit()}
@@ -627,7 +654,7 @@ async function init(){
    }
    uniforms.time.value+=delta*(cycle()?.50+uniforms.drive.value[22]:1);
   }
-  if(state.anim){step(ms);blend=0}else{ctl.update(dt);follow(real)}
+  if(state.anim){step(ms);release()}else{ctl.update(dt);follow(real)}
   renderer.clear();
   if(isHead())atlas.render(renderer,camera,state.distention);
   else if(isCF())renderer.render(cfd,camera);

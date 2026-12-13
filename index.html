@@ -28,7 +28,8 @@
 <label class="layer muscles"><span>肌肉</span><input type="range" aria-label="肌肉不透明度调节" min="0" max="100" id="muscles"><output id="musclesPct"></output></label>
 <label class="layer organs"><span>软组织</span><input type="range" aria-label="软组织不透明度调节" min="0" max="100" id="organs"><output id="organsPct"></output></label>
 <label><span>迷走神经</span><input type="checkbox" id="nerve"></label>
-<label><span>颈部标注</span><input type="checkbox" id="showNames" checked></label>
+<label><span>血管标注</span><select id="vessel" aria-label="选择搏动并标注的血管"><option value="0">不标注</option></select></label>
+<label><span>静水压差</span><input type="checkbox" id="showLevel" checked></label>
 </section>
 <section class="brain">
 <label>脑组织 <output id="tissueValue"></output></label><input type="range" id="tissue" aria-label="脑组织不透明度" min="0" max="100" value="49">
@@ -96,7 +97,8 @@
 <h3>整周期 · 33 段动脉</h3><p>采用 <a href="https://doi.org/10.1016/j.jbiomech.2006.07.008" target="_blank" rel="noreferrer">Alastruey 等的动脉网络</a>与 openBF 示例参数，自编一维线性弹性波求解器，三元 Windkessel 出口。每周期 1 秒，256 个相位。压力和流量来自通用模型，不能视为 IXI165 或 K012 本人的测量。红蓝曲线分别使用独立纵轴。</p>
 <h3>RPPG 心率同步</h3><p>底部的“RPPG心率同步”用前置摄像头从面部肤色的微小变化估计心率（默认 FacePhys 模型，帧率不足时改用 POS 算法），并用它设定显示的心动周期时长。压力和流量曲线仍是通用模型的 1 秒解按时间缩放，没有按该心率重新求解。视频只在本机浏览器内处理，不上传。读数仅供研究演示，不用于诊断。</p>
 <h3>姿态锁定 · 镜像跟随</h3><p>摄像头开启后，同一画面还用于估计头部的三维姿态（MediaPipe Face Landmarker：478 点面部网格与刚体姿态矩阵，模型约 3.8 MB，随页面下载后在本机运行）。面部大致正对屏幕并保持约 1.5 秒后姿态锁定，以此刻为正面基准；之后“完整头颈”和“独立脑区”的模型像镜子一样随头部转动、点头和侧倾。人脸离开画面约 1 秒后解除锁定，恢复缓慢自转。信息条右下的标签显示锁定状态，点击可关闭或重新锁定。“完整头颈”中镜头停在正前方，画面左右镜像（你的左侧在画面左侧），颈段从 C7 下缘到颅底按等曲率弧线弯曲，头部随之转动，躯干不动；“独立脑区”仍是整体转动。</p>
-<h3>静水压差</h3><p>锁定后画面上有两条虚线，标出直立时太阳穴和颈动脉分叉的高度；两侧的绿色折线连接当前姿态下这两点，读数是它们的竖直高度差 Δh 和静水压差 ΔP = ρ·g·Δh（ρ = 1060 kg/m³，g = 9.81 m/s²，约 0.78 mmHg/cm），括号内是相对直立的变化。假设躯干直立、锁定时的头位为直立位；两点取自这具图谱的几何（直立时相距约 118 mm），不是你本人的尺寸，也没有计入血流的动压和沿程阻力。</p>
+<h3>静水压差</h3><p>锁定后画面上有两条虚线，标出直立时太阳穴和颈动脉分叉的高度；两侧的绿色折线连接当前姿态下这两点，读数是它们的竖直高度差 Δh 和静水压差 ΔP = ρ·g·Δh（ρ = 1060 kg/m³，g = 9.81 m/s²，约 0.78 mmHg/cm），括号内是相对直立的变化。假设躯干直立、锁定时的头位为直立位；两点取自这具图谱的几何（直立时相距约 118 mm），不是你本人的尺寸，也没有计入血流的动压和沿程阻力。左侧“静水压差”开关可以隐藏这组标记。</p>
+<h3>血管标注</h3><p>“完整头颈”左侧的“血管标注”下拉框选择要标注的血管：颈动脉颈段、左椎动脉、基底动脉、左颈内动脉颅内段、左大脑中动脉、左大脑前动脉、左大脑后动脉。只有选中的血管有搏动膨胀、高亮和文字标注，右侧周期面板同时切到一维模型中对应的血管段。图谱文件里头部动脉合并成了一个网格、没有分支名称，颅内血管是按走行逐段辨认的；颈段以外的搏动幅度是显示效果（5× 时半径约增 0.35 mm），不是测量值，测量环和管径读数只对颈动脉颈段有效。</p>
 <h3>颈动脉 · 局部 CFD</h3>
 <p>独立病例 K012 左侧，来自 Eulzer、Richter、Probst、Hundertmark 与 Lawonn 的公开数据。全周期使用一维颈总动脉流量归一化权重重建两组三维速度场之间的变化，经时变场积分获得粒子轨迹。压力取一维压力叠加局部压差，剪切应力与中心线速率按两场近似，管壁位移为视觉增强。未逐时刻重算三维 Navier–Stokes。收缩期和舒张期另可查看公开 CFD 快照与稳态流线。流速单位按配套论文采用 m/s，原始压力和 WSS 按 Pa 解释。</p>
 <p>上图横轴为时间，下图横轴为沿程距离。观测环表示中心线的局部内接球半径，读数是四面体内插值到中心线的点值。独立病例之间不传递血流边界条件。</p>

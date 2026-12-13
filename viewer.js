@@ -293,7 +293,36 @@ async function init(){
  let spin=true,spinTimer=0;
  function resumeOrbit(delay=5000){
   clearTimeout(spinTimer);
-  if(spin)spinTimer=setTimeout(()=>{if(spin){ctl.autoRotate=true;$('rotate').classList.add('active')}},delay);
+  if(spin)spinTimer=setTimeout(()=>{if(spin&&!following){ctl.autoRotate=true;$('rotate').classList.add('active')}},delay);
+ }
+ // Mirror following: while rppg/embed.js reports a locked head pose (window.caroPose.q, rotation relative to the pose held
+ // during locking, already flipped left to right), the camera circles the model so that the model appears to turn with the
+ // visitor's head. The neutral pose looks at the model from the front. Without a pose the usual slow rotation returns.
+ // Scene axes as [left, superior, anterior]: the atlas is X left, Y up, Z front; the IXI brain is X right, Y up, Z back.
+ const front={head:new T.Quaternion(),brain:new T.Quaternion().setFromRotationMatrix(new T.Matrix4().makeBasis(V(-1,0,0),V(0,1,0),V(0,0,-1)))};
+ const poseQ=new T.Quaternion(),easedQ=new T.Quaternion();
+ let following=false,blend=0;
+ function follow(dt){
+  const pose=globalThis.caroPose,on=!!pose&&!isCF();
+  if(on!==following){
+   following=on;ctl.enableRotate=!on;
+   if(on){clearTimeout(spinTimer);ctl.autoRotate=false;$('rotate').classList.remove('active')}else resumeOrbit(1500);
+  }
+  if(on){
+   // camera orientation that shows the model turned by the head rotation: front view times the inverse rotation
+   poseQ.set(-pose.q[0],-pose.q[1],-pose.q[2],pose.q[3]).premultiply(front[section(state.view)]);
+   if(blend===0)easedQ.copy(poseQ);
+   // small differences are mostly landmark jitter and are smoothed more than large, deliberate movements
+   const tau=T.MathUtils.lerp(.16,.05,T.MathUtils.smoothstep(easedQ.angleTo(poseQ),.02,.2));
+   easedQ.slerp(poseQ,1-Math.exp(-dt/tau));
+  }
+  blend=T.MathUtils.clamp(blend+dt/(on?.9:.6)*(on?1:-1),0,1);
+  if(blend===0)return;
+  // OrbitControls has just set an upright camera on the current viewing direction. Blend from it to the mirror pose,
+  // and put the camera back on its own axis so the controls keep a consistent direction for zoom and for the handover.
+  const distance=camera.position.distanceTo(ctl.target)||420;
+  camera.quaternion.slerp(easedQ,blend*blend*(3-2*blend));
+  camera.position.set(0,0,distance).applyQuaternion(camera.quaternion).add(ctl.target);
  }
  function stopOrbit(){ctl.autoRotate=false;$('rotate').classList.remove('active');resumeOrbit()}
  ctl.addEventListener('start',()=>{clearTimeout(spinTimer);ctl.autoRotate=false;$('rotate').classList.remove('active')});
@@ -565,7 +594,7 @@ async function init(){
  $('home').onclick=()=>{
    const p=presets[state.view];stopCamera();animate(V(...p.target),V(...p.dir),p.height);
  };
- $('rotate').onclick=()=>{spin=!ctl.autoRotate;clearTimeout(spinTimer);ctl.autoRotate=spin;$('rotate').classList.toggle('active',spin)};
+ $('rotate').onclick=()=>{spin=following?!spin:!ctl.autoRotate;clearTimeout(spinTimer);ctl.autoRotate=spin&&!following;$('rotate').classList.toggle('active',spin)};
  $('clean').onclick=()=>document.body.classList.toggle('clean');
  $('about').onclick=()=>$('info').showModal();
  $('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('clean').click()}};
@@ -598,7 +627,7 @@ async function init(){
    }
    uniforms.time.value+=delta*(cycle()?.50+uniforms.drive.value[22]:1);
   }
-  if(state.anim)step(ms);else ctl.update(dt);
+  if(state.anim){step(ms);blend=0}else{ctl.update(dt);follow(real)}
   renderer.clear();
   if(isHead())atlas.render(renderer,camera,state.distention);
   else if(isCF())renderer.render(cfd,camera);

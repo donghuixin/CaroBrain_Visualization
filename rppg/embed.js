@@ -1,7 +1,11 @@
 // RPPG heart-rate sync inside the CaroBrain viewer. A green button above the playback bar opens the camera;
 // while it runs, a translucent strip in the same place shows the camera picture, heart rate and pulse wave.
 // The measured heart rate sets the length of the displayed cardiac cycle (window.caroPulse.period, read by viewer.js).
+// The same camera picture gives the head pose. Once the pose has been steady for a moment it locks, and the 3D model
+// then turns with the visitor's head like a mirror (window.caroPose.q, read by viewer.js). See pose.js and poselock.js.
 import { createPulseEngine } from './engine.js';
+import { createPoseTracker } from './pose.js';
+import { mirrored } from './poselock.js';
 import { FS } from './dsp.js';
 
 const STATUS = { loading: '正在加载人脸检测…', collecting: '保持面部在画面内，正在积累数据…', measuring: '测量中，请保持静止',
@@ -19,12 +23,13 @@ hud.id = 'pxHud'; hud.hidden = true; hud.setAttribute('role', 'group'); hud.setA
 hud.innerHTML = `
   <div class="pxView"><video id="pxVideo" playsinline muted></video><canvas id="pxBox"></canvas></div>
   <div class="pxRead"><div><b id="pxBpm">—</b><span>bpm</span></div><small id="pxLevel" data-level="none"></small></div>
-  <div class="pxMid"><canvas id="pxWave" aria-label="脉搏波形"></canvas><p id="pxStatus" role="status"></p></div>
+  <div class="pxMid"><canvas id="pxWave" aria-label="脉搏波形"></canvas>
+    <div class="pxRow"><p id="pxStatus" role="status"></p><button id="pxPose" type="button" data-state="loading"></button></div></div>
   <button id="pxStop" type="button" aria-label="停止RPPG心率同步">停止</button>`;
 document.body.append(start, hud);
 
 const $ = id => document.getElementById(id);
-const el = { video: $('pxVideo'), box: $('pxBox'), bpm: $('pxBpm'), level: $('pxLevel'), wave: $('pxWave'), status: $('pxStatus'), stop: $('pxStop') };
+const el = { video: $('pxVideo'), box: $('pxBox'), bpm: $('pxBpm'), level: $('pxLevel'), wave: $('pxWave'), status: $('pxStatus'), stop: $('pxStop'), pose: $('pxPose') };
 let lastGood = 0, slow = 0, method = 'pos', methodReady = false, fellBack = false;
 
 function drive(bpm) {
@@ -64,10 +69,31 @@ const engine = createPulseEngine({
   },
 });
 
+
+// Head pose: the pill at the right of the status line shows the lock state and switches mirror following on or off.
+const POSE = { loading: '姿态模型加载中', search: '姿态：未见人脸', settling: '姿态锁定中', turned: '姿态：请正对屏幕', locked: '镜像跟随中', off: '镜像跟随已关', failed: '姿态识别不可用' };
+let mirror = new URLSearchParams(location.search).get('mirror') !== '0', poseState = { state: 'loading', progress: 0, q: null };
+function showPose(u = poseState) {
+  poseState = u;
+  const state = u.state === 'failed' ? 'failed' : !mirror ? 'off' : u.turned ? 'turned' : u.state;
+  el.pose.dataset.state = state; el.pose.disabled = state === 'failed';
+  // the carotid CFD view shows a single vessel and does not follow the head
+  const text = state === 'locked' && document.body.classList.contains('cf') ? '已锁定 · 此视图不跟随' : POSE[state] + (state === 'settling' ? ` ${Math.round(100 * u.progress)}%` : '');
+  if (el.pose.textContent !== text) el.pose.textContent = text;
+  el.pose.title = state === 'failed' ? '' : mirror ? '点击关闭镜像跟随，恢复自动旋转和拖动' : '点击重新锁定姿态并开启镜像跟随';
+  el.pose.setAttribute('aria-pressed', String(mirror));
+  // viewer.js turns the model with this rotation; without it the model goes back to slow rotation
+  if (mirror && u.state === 'locked' && u.q) globalThis.caroPose = { q: mirrored(u.q) }; else delete globalThis.caroPose;
+}
+const pose = createPoseTracker({ video: el.video, onState: showPose });
+// Switching it off also stops the pose estimates, which share the thread with the pulse sampling.
+el.pose.onclick = () => { mirror = !mirror; if (mirror) pose.start(); else { pose.stop(); showPose({ state: 'search', progress: 0, q: null }); } };
+
 async function open() {
   start.hidden = true; hud.hidden = false; el.status.textContent = STATUS.loading; el.bpm.textContent = '—'; el.bpm.classList.add('stale');
   try {
     await engine.start();
+    showPose({ state: 'search', progress: 0, q: null }); if (mirror) pose.start();
     if (!methodReady) {             // FacePhys by default when it is shipped; fetched on first use, POS if it fails to load
       methodReady = true;
       const wanted = (await engine.methods()).some(m => m.id === DEFAULT_METHOD) ? DEFAULT_METHOD : 'pos';
@@ -79,8 +105,8 @@ async function open() {
   }
 }
 function close() {
-  engine.stop(); hud.hidden = true; start.hidden = false; lastGood = 0; slow = 0;
-  delete globalThis.caroPulse; dispatchEvent(new Event('caropulse'));
+  engine.stop(); pose.stop(); hud.hidden = true; start.hidden = false; lastGood = 0; slow = 0;
+  delete globalThis.caroPulse; delete globalThis.caroPose; dispatchEvent(new Event('caropulse'));
 }
 start.onclick = open;
 

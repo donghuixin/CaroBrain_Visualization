@@ -424,7 +424,7 @@ async function init(){
  }
  function styleRange(e){e.style.setProperty('--fill',((+e.value-e.min)/(e.max-e.min)*100)+'%')}
  const model=tracks.meta.model,N=model.n;
- const sites={5:'左颈总动脉',10:'左颈外动脉',11:'左颈内动脉',12:'右颈内动脉',22:'基底动脉',23:'左大脑中动脉',24:'右大脑中动脉',25:'左大脑前动脉',26:'右大脑前动脉',32:'左大脑后动脉',33:'右大脑后动脉'};
+ const sites={5:'左颈总动脉',10:'左颈外动脉',11:'左颈内动脉',12:'右颈内动脉',17:'左椎动脉',18:'左颈内动脉 · 颅内段',22:'基底动脉',23:'左大脑中动脉',24:'右大脑中动脉',25:'左大脑前动脉',26:'右大脑前动脉',32:'左大脑后动脉',33:'右大脑后动脉'};
  for(const [k,label] of Object.entries(sites))$('site').add(new Option(label,k));
  const locator=probe.clone();locator.renderOrder=8;neuro.add(locator);
  const locations={11:[-13,-32,-22],12:[5,-32,-22],22:[-1,-35,-6],23:[-27,-22,-22],24:[18,-21,-28],25:[-10,-19,-23],26:[4,-17,-23],32:[-14,-22,-1],33:[9,-22,-2]};
@@ -592,7 +592,7 @@ async function init(){
   $('signalNote').textContent=cycle()?(isCF()?'1D 驱动 · CFD':'33 段动脉网络'):(state.phase?'舒张期':'收缩期')+' · 稳态示踪';
   if(isCF())$('detail').textContent=cycle()?'周期重建 · CFD 双场约束':'K012 左侧 · CFD 快照';
   $('site').disabled=isCF();
-  for(const opt of $('site').options)opt.hidden=isHead()?![5,10,11].includes(+opt.value):isCF()?(+opt.value!==5):!(opt.value in locations);
+  for(const opt of $('site').options)opt.hidden=isHead()?!atlas.sites().includes(+opt.value):isCF()?(+opt.value!==5):!(opt.value in locations);
   moveLocator();
   $('site').title=isCF()?'颈总动脉分叉入口':'切换周期观测血管';
   waveState();timeSeries();updateScale();
@@ -616,6 +616,8 @@ async function init(){
  $('plot').onpointermove=e=>{if($('plot').hasPointerCapture(e.pointerId))seek(e)};
  $$('input,select').forEach(e=>e.oninput=e.id==='probe'?measure:sync);
  $('clock').oninput=()=>requestPhase(Number($('clock').value)/1000);
+ // choosing a vessel to label also moves the cycle panel to that vessel's segment of the 1D model
+ $('vessel').oninput=()=>{atlas.sync();state.site=atlas.sites()[0];$('site').value=state.site;atlas.select(state.site);sync()};
  $('site').oninput=()=>{state.site=Number($('site').value);if(isHead()){atlas.select(state.site);sync()}else{moveLocator();timeSeries()}};
  $('play').onclick=()=>{state.playing=!state.playing;sync()};
  $('home').onclick=()=>{
